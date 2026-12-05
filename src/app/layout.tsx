@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Amiri, Cinzel, Montserrat } from "next/font/google";
 import "./globals.css";
+import { AnnouncementBar } from "@/components/layout/AnnouncementBar";
+import { Header } from "@/components/layout/Header";
 
 const montserrat = Montserrat({
   subsets: ["latin"],
@@ -38,6 +40,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${montserrat.variable} ${cinzel.variable} ${amiri.variable} h-full`}
     >
+      <AnnouncementBar />
+      <Header />
       <body className="flex min-h-full flex-col">{children}</body>
     </html>
   );

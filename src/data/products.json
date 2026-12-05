@@ -1,0 +1,98 @@
+[
+  {
+    "id": "SMP-001",
+    "slug": "sample-mayo-scissors-straight",
+    "name": "Mayo Scissors, Straight",
+    "sku": "SMP-001",
+    "categoryId": "cat-surgical",
+    "subcategoryId": "sub-scissors",
+    "shortDescription": "SAMPLE product for layout preview.",
+    "images": [],
+    "featured": true,
+    "status": "active"
+  },
+  {
+    "id": "SMP-002",
+    "slug": "sample-adson-tissue-forceps",
+    "name": "Adson Tissue Forceps",
+    "sku": "SMP-002",
+    "categoryId": "cat-surgical",
+    "subcategoryId": "sub-forceps",
+    "shortDescription": "SAMPLE product for layout preview.",
+    "images": [],
+    "featured": true,
+    "status": "active"
+  },
+  {
+    "id": "SMP-003",
+    "slug": "sample-extraction-forceps-upper-molar",
+    "name": "Extraction Forceps, Upper Molar",
+    "sku": "SMP-003",
+    "categoryId": "cat-dental",
+    "subcategoryId": "sub-extraction",
+    "shortDescription": "SAMPLE product for layout preview.",
+    "images": [],
+    "featured": true,
+    "status": "active"
+  },
+  {
+    "id": "SMP-004",
+    "slug": "sample-cuticle-nipper",
+    "name": "Cuticle Nipper",
+    "sku": "SMP-004",
+    "categoryId": "cat-beauty",
+    "subcategoryId": "sub-nippers",
+    "shortDescription": "SAMPLE product for layout preview.",
+    "images": [],
+    "featured": true,
+    "status": "active"
+  },
+  {
+    "id": "SMP-005",
+    "slug": "sample-weitlaner-retractor",
+    "name": "Weitlaner Retractor",
+    "sku": "SMP-005",
+    "categoryId": "cat-surgical",
+    "subcategoryId": "sub-retractors",
+    "shortDescription": "SAMPLE product for layout preview.",
+    "images": [],
+    "featured": false,
+    "status": "active"
+  },
+  {
+    "id": "SMP-006",
+    "slug": "sample-dental-mirror-handle",
+    "name": "Dental Mirror Handle",
+    "sku": "SMP-006",
+    "categoryId": "cat-dental",
+    "subcategoryId": "sub-probes",
+    "shortDescription": "SAMPLE product for layout preview.",
+    "images": [],
+    "featured": false,
+    "status": "active"
+  },
+  {
+    "id": "SMP-007",
+    "slug": "sample-bone-cutting-forceps",
+    "name": "Bone Cutting Forceps",
+    "sku": "SMP-007",
+    "categoryId": "cat-orthopedic",
+    "subcategoryId": "sub-bone-cutters",
+    "shortDescription": "SAMPLE product for layout preview.",
+    "images": [],
+    "featured": false,
+    "status": "active"
+  },
+  {
+    "id": "SMP-008",
+    "slug": "sample-kidney-tray",
+    "name": "Kidney Tray, Stainless Steel",
+    "sku": "SMP-008",
+    "categoryId": "cat-hospital",
+    "subcategoryId": "sub-trays",
+    "shortDescription": "SAMPLE product for layout preview.",
+    "images": [],
+    "featured": false,
+    "status": "active"
+  }
+]

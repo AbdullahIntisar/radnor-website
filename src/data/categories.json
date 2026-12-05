@@ -1,0 +1,89 @@
+[
+  {
+    "id": "cat-surgical",
+    "name": "Surgical Instruments",
+    "slug": "surgical-instruments",
+    "description": "SAMPLE: General surgery instruments for hospitals and clinics.",
+    "image": "",
+    "subcategories": [
+      { "id": "sub-scissors", "name": "Scissors", "slug": "scissors" },
+      { "id": "sub-forceps", "name": "Forceps", "slug": "forceps" },
+      { "id": "sub-retractors", "name": "Retractors", "slug": "retractors" }
+    ]
+  },
+  {
+    "id": "cat-dental",
+    "name": "Dental Instruments",
+    "slug": "dental-instruments",
+    "description": "SAMPLE: Instruments for dental practices and laboratories.",
+    "image": "",
+    "subcategories": [
+      {
+        "id": "sub-extraction",
+        "name": "Extraction Forceps",
+        "slug": "extraction-forceps"
+      },
+      {
+        "id": "sub-probes",
+        "name": "Probes & Mirrors",
+        "slug": "probes-mirrors"
+      }
+    ]
+  },
+  {
+    "id": "cat-beauty",
+    "name": "Beauty & Manicure",
+    "slug": "beauty-manicure",
+    "description": "SAMPLE: Professional manicure, pedicure and grooming tools.",
+    "image": "",
+    "subcategories": [
+      { "id": "sub-nippers", "name": "Nippers", "slug": "nippers" },
+      { "id": "sub-tweezers", "name": "Tweezers", "slug": "tweezers" }
+    ]
+  },
+  {
+    "id": "cat-veterinary",
+    "name": "Veterinary Instruments",
+    "slug": "veterinary-instruments",
+    "description": "SAMPLE: Instruments for veterinary surgery and care.",
+    "image": "",
+    "subcategories": [
+      {
+        "id": "sub-vet-surgery",
+        "name": "Veterinary Surgery",
+        "slug": "veterinary-surgery"
+      },
+      {
+        "id": "sub-vet-dental",
+        "name": "Veterinary Dental",
+        "slug": "veterinary-dental"
+      }
+    ]
+  },
+  {
+    "id": "cat-orthopedic",
+    "name": "Orthopedic Instruments",
+    "slug": "orthopedic-instruments",
+    "description": "SAMPLE: Bone and orthopedic surgery instruments.",
+    "image": "",
+    "subcategories": [
+      {
+        "id": "sub-bone-cutters",
+        "name": "Bone Cutters",
+        "slug": "bone-cutters"
+      },
+      { "id": "sub-rongeurs", "name": "Rongeurs", "slug": "rongeurs" }
+    ]
+  },
+  {
+    "id": "cat-hospital",
+    "name": "Hospital Supplies",
+    "slug": "hospital-supplies",
+    "description": "SAMPLE: Trays, bowls and general hospital equipment.",
+    "image": "",
+    "subcategories": [
+      { "id": "sub-trays", "name": "Trays & Bowls", "slug": "trays-bowls" },
+      { "id": "sub-holloware", "name": "Hollowware", "slug": "hollowware" }
+    ]
+  }
+]

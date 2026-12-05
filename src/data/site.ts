@@ -1,3 +1,5 @@
+import { getCategories, getCategoryHref } from "@/lib/products";
+
 // Site-wide settings. Replace every "PLACEHOLDER" value with client-provided details.
 export const siteConfig = {
   name: "Radnor General Trading",
@@ -20,15 +22,9 @@ export const siteConfig = {
     { label: "Contact", href: "/contact" },
   ],
 
-  // TEMPORARY: replaced by real categories from the client's Excel file (Phase 3)
-  productCategories: [
-    { label: "Surgical Instruments", href: "/products/surgical-instruments" },
-    { label: "Dental Instruments", href: "/products/dental-instruments" },
-    { label: "Beauty & Manicure", href: "/products/beauty-manicure" },
-    {
-      label: "Veterinary Instruments",
-      href: "/products/veterinary-instruments",
-    },
-    { label: "Hospital Supplies", href: "/products/hospital-supplies" },
-  ],
-} as const;
+  // Built from src/data/categories.json, so menus update when categories change.
+  productCategories: getCategories().map((c) => ({
+    label: c.name,
+    href: getCategoryHref(c),
+  })),
+};

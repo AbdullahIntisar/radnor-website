@@ -17,7 +17,6 @@
 
   /* Fonts (loaded in layout.tsx) */
   --font-sans: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-cinzel), Georgia, serif;
   --font-arabic: var(--font-amiri), serif;
 }
 

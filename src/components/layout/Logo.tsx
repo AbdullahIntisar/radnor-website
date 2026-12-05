@@ -16,7 +16,7 @@ export function Logo({ variant = "dark", className }: LogoProps) {
     >
       <span
         className={cn(
-          "font-display text-2xl font-bold tracking-wide",
+          "text-[1.45rem] font-bold tracking-[0.14em]",
           variant === "dark" ? "text-brand" : "text-white",
         )}
       >

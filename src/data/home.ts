@@ -39,53 +39,101 @@ export const homeContent = {
     ],
   },
 
+  // whyUs: {
+  //   eyebrow: "Why Radnor",
+  //   title: "Why buyers choose us",
+  //   items: [
+  //     {
+  //       icon: "factory",
+  //       title: "Manufacturing expertise",
+  //       text: "Products made by skilled craftsmen using proven manufacturing processes.",
+  //     },
+  //     {
+  //       icon: "shield",
+  //       title: "Consistent quality",
+  //       text: "Every batch is inspected before it is packed and shipped.",
+  //     },
+  //     {
+  //       icon: "truck",
+  //       title: "Reliable supply",
+  //       text: "Dependable lead times and delivery for repeat and bulk orders.",
+  //     },
+  //     {
+  //       icon: "globe",
+  //       title: "International support",
+  //       text: "Responsive communication for buyers in the UAE, Europe and worldwide.",
+  //     },
+  //   ],
+  // },
+
+  // manufacturing: {
+  //   eyebrow: "Manufacturing & Quality",
+  //   title: "From raw material to final inspection",
+  //   text: "A controlled process keeps every product consistent, batch after batch.",
+  //   steps: [
+  //     {
+  //       title: "Material selection",
+  //       text: "Medical-grade stainless steel sourced from trusted suppliers.",
+  //     },
+  //     {
+  //       title: "Forging & machining",
+  //       text: "Shaped and machined by experienced technicians.",
+  //     },
+  //     {
+  //       title: "Finishing",
+  //       text: "Polished, satin or mirror finish to customer requirements.",
+  //     },
+  //     {
+  //       title: "Inspection & packing",
+  //       text: "Checked for function and finish, then packed for export.",
+  //     },
+  //   ],
+  // },
+
   whyUs: {
     eyebrow: "Why Radnor",
-    title: "Why buyers choose us",
+    title: "What our buyers can expect",
+    text: "We work directly with distributors and procurement teams, so you deal with the people who make and inspect your order.",
     items: [
       {
-        icon: "factory",
-        title: "Manufacturing expertise",
-        text: "Products made by skilled craftsmen using proven manufacturing processes.",
+        title: "Direct from the workshop",
+        text: "No middlemen. Orders are produced and finished in Sialkot and shipped from source.",
       },
       {
-        icon: "shield",
-        title: "Consistent quality",
-        text: "Every batch is inspected before it is packed and shipped.",
+        title: "Inspected before dispatch",
+        text: "Each batch is checked for function and finish before it is packed.",
       },
       {
-        icon: "truck",
-        title: "Reliable supply",
-        text: "Dependable lead times and delivery for repeat and bulk orders.",
+        title: "Bulk and repeat orders",
+        text: "Consistent lead times for distributors who reorder the same lines.",
       },
       {
-        icon: "globe",
-        title: "International support",
-        text: "Responsive communication for buyers in the UAE, Europe and worldwide.",
+        title: "Clear communication",
+        text: "Quotes, samples and updates by email or WhatsApp, in English.",
       },
     ],
   },
 
   manufacturing: {
     eyebrow: "Manufacturing & Quality",
-    title: "From raw material to final inspection",
-    text: "A controlled process keeps every product consistent, batch after batch.",
+    title: "How our products are made",
+    text: "Every instrument passes through the same controlled steps in our Sialkot facility.",
     steps: [
       {
-        title: "Material selection",
-        text: "Medical-grade stainless steel sourced from trusted suppliers.",
+        title: "Forging",
+        text: "Stainless steel blanks shaped to the instrument pattern.",
       },
       {
-        title: "Forging & machining",
-        text: "Shaped and machined by experienced technicians.",
+        title: "Machining & assembly",
+        text: "Joints, serrations and ratchets cut and fitted by hand.",
       },
       {
         title: "Finishing",
-        text: "Polished, satin or mirror finish to customer requirements.",
+        text: "Satin, mirror or matte finish to your requirement.",
       },
       {
         title: "Inspection & packing",
-        text: "Checked for function and finish, then packed for export.",
+        text: "Function and finish checked, then packed for export.",
       },
     ],
   },

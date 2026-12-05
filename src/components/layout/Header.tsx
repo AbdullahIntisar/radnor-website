@@ -2,6 +2,7 @@ import NextLink from "next/link";
 import { ChevronDown, ClipboardList } from "lucide-react";
 import { ButtonLink } from "@/components/common/Button";
 import { Container } from "@/components/common/Container";
+import { QuoteCount } from "@/components/quotation/QuoteCount";
 import { siteConfig } from "@/data/site";
 import { Logo } from "./Logo";
 import { MobileMenu } from "./MobileMenu";
@@ -55,10 +56,7 @@ export function Header() {
                 </li>
               ) : (
                 <li key={item.href}>
-                  <NextLink
-                    href={item.href}
-                    className="py-7 transition-colors hover:text-brand"
-                  >
+                  <NextLink href={item.href} className="py-7 transition-colors hover:text-brand">
                     {item.label}
                   </NextLink>
                 </li>
@@ -75,10 +73,7 @@ export function Header() {
             className="relative inline-flex size-11 items-center justify-center rounded-md text-ink transition-colors hover:bg-surface hover:text-brand"
           >
             <ClipboardList className="size-5" aria-hidden />
-            {/* Count is static for now; wired to the quote cart in Phase 4 */}
-            <span className="absolute right-1 top-1 flex size-4 items-center justify-center rounded-full bg-gold text-[0.6rem] font-bold text-navy">
-              0
-            </span>
+            <QuoteCount />
           </NextLink>
           <ButtonLink href="/quote" size="sm" className="hidden sm:inline-flex">
             Get a Quote

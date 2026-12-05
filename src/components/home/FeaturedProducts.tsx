@@ -4,8 +4,7 @@ import { Container } from "@/components/common/Container";
 import { SectionHeading } from "@/components/common/SectionHeading";
 import { ProductCard } from "@/components/products/ProductCard";
 import { homeContent } from "@/data/home";
-import { getFeaturedProducts } from "@/lib/products";
-
+import { getFeaturedProducts, toListItem } from "@/lib/products";
 export function FeaturedProducts() {
   const products = getFeaturedProducts(4);
   if (products.length === 0) return null;
@@ -25,7 +24,7 @@ export function FeaturedProducts() {
         </div>
         <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {products.map((product) => (
-            <ProductCard key={product.id} product={product} />
+            <ProductCard key={product.id} item={toListItem(product)} />
           ))}
         </div>
       </Container>

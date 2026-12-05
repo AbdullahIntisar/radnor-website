@@ -39,3 +39,15 @@ export type Category = {
   image?: string;
   subcategories: Subcategory[];
 };
+
+/** Lightweight product shape used by cards and the catalogue browser. */
+export type ProductListItem = {
+  id: string;
+  name: string;
+  sku: string;
+  image?: string;
+  href: string;
+  categoryId: string;
+  categoryName: string;
+  subcategoryId?: string;
+};

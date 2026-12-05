@@ -7,6 +7,12 @@
     "categoryId": "cat-surgical",
     "subcategoryId": "sub-scissors",
     "shortDescription": "SAMPLE product for layout preview.",
+    "description": "SAMPLE description. Real descriptions come from the client's Excel file.",
+    "specifications": [
+      { "label": "Length", "value": "SAMPLE: 14 cm / 5.5 in" },
+      { "label": "Material", "value": "SAMPLE: Stainless steel" },
+      { "label": "Finish", "value": "SAMPLE: Satin" }
+    ],
     "images": [],
     "featured": true,
     "status": "active"

@@ -9,6 +9,12 @@ export type ProductDocument = {
   type: string;
 };
 
+/** One orderable item code under a product picture (e.g. a size or pattern). */
+export type ProductVariant = {
+  sku: string;
+  description?: string;
+};
+
 export type Product = {
   id: string;
   slug: string;
@@ -21,6 +27,8 @@ export type Product = {
   /** Short bullet points shown as "Key features". */
   features?: string[];
   images: string[];
+  /** Several item codes sharing one picture. Empty or missing = the product's own sku is the only code. */
+  variants?: ProductVariant[];
   specifications?: ProductSpecification[];
   documents?: ProductDocument[];
   featured: boolean;
@@ -54,4 +62,8 @@ export type ProductListItem = {
   categoryId: string;
   categoryName: string;
   subcategoryId?: string;
+  /** Number of item codes (1 when the product has no variants). */
+  codeCount: number;
+  /** All item codes, used by search. */
+  codes: string[];
 };

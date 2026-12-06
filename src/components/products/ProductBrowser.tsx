@@ -38,7 +38,7 @@ export function ProductBrowser({
       if (categoryId !== ALL && item.categoryId !== categoryId) return false;
       if (subcategoryId !== ALL && item.subcategoryId !== subcategoryId) return false;
       if (!q) return true;
-      return item.name.toLowerCase().includes(q) || item.sku.toLowerCase().includes(q);
+      return item.name.toLowerCase().includes(q) || item.codes.some((code) => code.toLowerCase().includes(q));
     });
   }, [items, query, categoryId, subcategoryId]);
 

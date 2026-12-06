@@ -1,135 +1,43 @@
 [
   {
-    "id": "SMP-001",
-    "slug": "sample-mayo-scissors-straight",
-    "name": "Mayo Scissors, Straight",
-    "sku": "SMP-001",
+    "id": "06-201",
+    "slug": "mayo-scissors",
+    "name": "Mayo Scissors",
+    "sku": "06-201",
     "categoryId": "cat-scissors",
     "subcategoryId": "scissors--operating-scissors",
-    "shortDescription": "SAMPLE product for layout preview.",
-    "images": [
-      "/radnor/products/surgical-instruments/SMP-001.webp",
-      "/radnor/products/surgical-instruments/SMP-001-01.webp"
-    ],
-    "featured": true,
-    "status": "active",
-    "description": "SAMPLE description. Real descriptions come from the client's Excel file.",
-    "specifications": [
+    "images": [],
+    "variants": [
       {
-        "label": "Length",
-        "value": "SAMPLE: 14 cm / 5.5 in"
+        "sku": "06-201",
+        "description": "Straight, 14 cm"
       },
       {
-        "label": "Material",
-        "value": "SAMPLE: Stainless steel"
+        "sku": "06-202",
+        "description": "Straight, 17 cm"
       },
       {
-        "label": "Finish",
-        "value": "SAMPLE: Satin"
+        "sku": "06-203",
+        "description": "Curved, 14 cm"
       }
     ],
-    "features": [
-      "SAMPLE: Satin finish, reduces glare",
-      "SAMPLE: Blunt/blunt tips",
-      "SAMPLE: Reusable and fully autoclavable",
-      "SAMPLE: Laser marking available"
-    ]
-  },
-  {
-    "id": "SMP-009",
-    "slug": "sample-mayo-scissors-curved",
-    "name": "Mayo Scissors, Curved",
-    "sku": "SMP-009",
-    "categoryId": "cat-scissors",
-    "subcategoryId": "scissors--operating-scissors",
-    "shortDescription": "SAMPLE product for layout preview.",
-    "images": [],
+    "specifications": [
+      {
+        "label": "Finish",
+        "value": "Satin"
+      }
+    ],
     "featured": false,
     "status": "active"
   },
   {
-    "id": "SMP-002",
-    "slug": "sample-adson-tissue-forceps",
-    "name": "Adson Tissue Forceps",
-    "sku": "SMP-002",
-    "categoryId": "cat-dissecting-and-tissue-forceps",
-    "subcategoryId": "dissecting-and-tissue-forceps--tissue-forceps",
-    "shortDescription": "SAMPLE product for layout preview.",
-    "images": [],
-    "featured": true,
-    "status": "active"
-  },
-  {
-    "id": "SMP-003",
-    "slug": "sample-kocher-haemostatic-forceps",
-    "name": "Kocher Haemostatic Forceps, Straight",
-    "sku": "SMP-003",
-    "categoryId": "cat-haemostatic-forceps",
-    "subcategoryId": "haemostatic-forceps--haemostatic-forceps",
-    "shortDescription": "SAMPLE: Straight 1×2 teeth haemostatic forceps for grasping tough tissue.",
-    "images": [],
-    "featured": true,
-    "status": "active",
-    "specifications": []
-  },
-  {
-    "id": "SMP-004",
-    "slug": "sample-mayo-hegar-needle-holder",
-    "name": "Mayo-Hegar Needle Holder",
-    "sku": "SMP-004",
-    "categoryId": "cat-needle-holders",
-    "subcategoryId": "needle-holders--needle-holders",
-    "shortDescription": "SAMPLE: General purpose needle holder with serrated jaws.",
-    "images": [],
-    "featured": true,
-    "status": "active",
-    "specifications": []
-  },
-  {
-    "id": "SMP-005",
-    "slug": "sample-weitlaner-retractor",
-    "name": "Weitlaner Retractor",
-    "sku": "SMP-005",
-    "categoryId": "cat-self-retaining-retractors",
-    "subcategoryId": "self-retaining-retractors--self-retaining-retractors",
-    "shortDescription": "SAMPLE product for layout preview.",
-    "images": [],
-    "featured": false,
-    "status": "active"
-  },
-  {
-    "id": "SMP-006",
-    "slug": "sample-laryngeal-mirror",
-    "name": "Laryngeal Mirror with Handle",
-    "sku": "SMP-006",
-    "categoryId": "cat-ent-instruments",
-    "subcategoryId": "ent-instruments--laryngeal-mirrors",
-    "shortDescription": "SAMPLE: Autoclavable laryngeal mirror with knurled handle.",
-    "images": [],
-    "featured": false,
-    "status": "active",
-    "specifications": []
-  },
-  {
-    "id": "SMP-007",
-    "slug": "sample-bone-cutting-forceps",
-    "name": "Bone Cutting Forceps",
-    "sku": "SMP-007",
-    "categoryId": "cat-rib-and-thoracic",
-    "subcategoryId": "rib-and-thoracic--bone-cutting-forceps",
-    "shortDescription": "SAMPLE product for layout preview.",
-    "images": [],
-    "featured": false,
-    "status": "active"
-  },
-  {
-    "id": "SMP-008",
-    "slug": "sample-kidney-tray",
-    "name": "Kidney Tray, Stainless Steel",
-    "sku": "SMP-008",
-    "categoryId": "cat-hollowware",
-    "subcategoryId": "hollowware--kidney-trays-bowls-and-cups",
-    "shortDescription": "SAMPLE product for layout preview.",
+    "id": "01-101",
+    "slug": "troemner-percussion-hammer",
+    "name": "Troemner Percussion Hammer",
+    "sku": "01-101",
+    "categoryId": "cat-diagnostic-instruments",
+    "subcategoryId": "diagnostic-instruments--percussion-hammers-and-aesthesiometers",
+    "shortDescription": "245 mm",
     "images": [],
     "featured": false,
     "status": "active"

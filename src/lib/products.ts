@@ -93,5 +93,35 @@ export function toListItem(product: Product): ProductListItem {
     categoryId: product.categoryId,
     categoryName: getCategoryById(product.categoryId)?.name ?? "",
     subcategoryId: product.subcategoryId,
+    codeCount: getItemCodes(product).length,
+    codes: getItemCodes(product).map((v) => v.sku),
   };
+}
+
+/** Every orderable item code of a product (its variants, or the product itself). */
+export function getItemCodes(product: Product): { sku: string; description?: string }[] {
+  return product.variants && product.variants.length > 0
+    ? product.variants
+    : [{ sku: product.sku, description: undefined }];
+}
+
+/**
+ * Resolves a quote list id to a real catalogue line. Quote ids are item codes:
+ * a variant's sku, or the product id for products without variants.
+ */
+export function getQuoteLine(id: string): { name: string; sku: string } | undefined {
+  for (const product of products) {
+    if (product.variants && product.variants.length > 0) {
+      const variant = product.variants.find((v) => v.sku === id);
+      if (variant) {
+        return {
+          name: variant.description ? `${product.name}, ${variant.description}` : product.name,
+          sku: variant.sku,
+        };
+      }
+    } else if (product.id === id) {
+      return { name: product.name, sku: product.sku };
+    }
+  }
+  return undefined;
 }

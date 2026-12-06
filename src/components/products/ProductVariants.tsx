@@ -28,7 +28,13 @@ export function ProductVariants({ items }: { items: ProductListItem[] }) {
               </NextLink>
               <p className="text-xs text-muted">{item.sku}</p>
             </div>
-            <AddToQuoteButton item={item} size="sm" label="Quote" className="h-8 shrink-0 gap-1 px-2.5 text-xs" />
+            {item.codeCount > 1 ? (
+              <NextLink href={item.href} className="shrink-0 text-xs font-semibold text-brand hover:underline">
+                {item.codeCount} codes
+              </NextLink>
+            ) : (
+              <AddToQuoteButton item={item} size="sm" label="Quote" className="h-8 shrink-0 gap-1 px-2.5 text-xs" />
+            )}
           </li>
         ))}
       </ul>

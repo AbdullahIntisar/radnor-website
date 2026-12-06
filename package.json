@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "catalogue": "node scripts/import-catalogue.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^7.0.12",
@@ -29,6 +30,7 @@
     "@types/react-dom": "^19",
     "eslint": "^10",
     "eslint-config-next": "16.5.0",
+    "read-excel-file": "^9.3.24",
     "tailwindcss": "4.3.3",
     "typescript": "^5"
   }

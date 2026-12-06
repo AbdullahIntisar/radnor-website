@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+
+/catalogue/images/*
+!/catalogue/images/.gitkeep
+/catalogue/backup/
+/catalogue/import-report.md

@@ -6,6 +6,7 @@ import { FileText, Globe2, PenLine, Tag, Factory } from "lucide-react";
 import { Breadcrumbs } from "@/components/common/Breadcrumbs";
 import { Container } from "@/components/common/Container";
 import { CustomOrderCTA } from "@/components/common/CustomOrderCTA";
+import { ItemCodeTable } from "@/components/products/ItemCodeTable";
 import { ProductCard } from "@/components/products/ProductCard";
 import { ProductEnquiry } from "@/components/products/ProductEnquiry";
 import { ProductGallery } from "@/components/products/ProductGallery";
@@ -73,6 +74,8 @@ async function ProductDetail({ params }: { params: Params }) {
   const related = getRelatedProducts(product);
   const specs = product.specifications ?? [];
   const features = product.features ?? [];
+  const variants = product.variants ?? [];
+  const hasVariants = variants.length > 0;
 
   return (
     <>
@@ -96,7 +99,15 @@ async function ProductDetail({ params }: { params: Params }) {
 
             <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm">
               <span className="rounded-md bg-surface px-2.5 py-1 text-muted ring-1 ring-line">
-                Item code <span className="font-semibold text-ink">{product.sku}</span>
+                {hasVariants ? (
+                  <>
+                    <span className="font-semibold text-ink">{variants.length}</span> item codes
+                  </>
+                ) : (
+                  <>
+                    Item code <span className="font-semibold text-ink">{product.sku}</span>
+                  </>
+                )}
               </span>
               {category && (
                 <NextLink href={getCategoryHref(category)} className="text-muted underline underline-offset-2 hover:text-brand">
@@ -111,7 +122,11 @@ async function ProductDetail({ params }: { params: Params }) {
             )}
 
             <div className="mt-6">
-              <ProductEnquiry item={toListItem(product)} />
+              {hasVariants ? (
+                <ItemCodeTable product={toListItem(product)} variants={variants} />
+              ) : (
+                <ProductEnquiry item={toListItem(product)} />
+              )}
             </div>
 
             <ProductVariants items={siblings} />
@@ -165,8 +180,12 @@ async function ProductDetail({ params }: { params: Params }) {
                 <table className="w-full text-left text-sm">
                   <tbody className="divide-y divide-line">
                     <tr className="bg-surface">
-                      <th scope="row" className="w-1/3 px-4 py-3 font-semibold text-ink">Item code</th>
-                      <td className="px-4 py-3 font-semibold text-ink">{product.sku}</td>
+                      <th scope="row" className="w-1/3 px-4 py-3 align-top font-semibold text-ink">
+                        {hasVariants ? "Item codes" : "Item code"}
+                      </th>
+                      <td className="px-4 py-3 font-semibold text-ink">
+                        {hasVariants ? variants.map((v) => v.sku).join(", ") : product.sku}
+                      </td>
                     </tr>
                     {specs.map((spec) => (
                       <tr key={spec.label}>

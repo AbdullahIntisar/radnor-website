@@ -1,6 +1,7 @@
 import NextLink from "next/link";
 import { Eye } from "lucide-react";
 import { ProductImage } from "@/components/media/ProductImage";
+import { ButtonLink } from "@/components/common/Button";
 import { AddToQuoteButton } from "@/components/quotation/AddToQuoteButton";
 import { productAlt } from "@/lib/imagekit";
 import type { ProductListItem } from "@/types/product";
@@ -34,7 +35,9 @@ export function ProductCard({ item, priority = false }: ProductCardProps) {
             {item.name}
           </NextLink>
         </h3>
-        <p className="mt-1 text-xs text-muted">Item code {item.sku}</p>
+        <p className="mt-1 text-xs text-muted">
+          {item.codeCount > 1 ? `${item.codeCount} item codes · ${item.sku} …` : `Item code ${item.sku}`}
+        </p>
 
         <div className="mt-auto flex gap-2 pt-5">
           <NextLink
@@ -44,7 +47,14 @@ export function ProductCard({ item, priority = false }: ProductCardProps) {
           >
             <Eye className="size-4" aria-hidden />
           </NextLink>
-          <AddToQuoteButton item={item} size="sm" className="flex-1 gap-1.5 px-2" />
+          {item.codeCount > 1 ? (
+            // Several item codes: the customer picks sizes on the product page.
+            <ButtonLink href={item.href} size="sm" className="flex-1 gap-1.5 px-2">
+              Choose item code
+            </ButtonLink>
+          ) : (
+            <AddToQuoteButton item={item} size="sm" className="flex-1 gap-1.5 px-2" />
+          )}
         </div>
       </div>
     </article>

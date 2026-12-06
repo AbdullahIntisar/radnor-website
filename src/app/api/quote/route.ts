@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { readJsonBody } from "@/lib/api";
 import { buildQuoteEmail, type QuoteEmailLine } from "@/lib/email/quote-email";
 import { getEmailConfig } from "@/lib/email/resend";
-import { getProductById } from "@/lib/products";
+import { getQuoteLine } from "@/lib/products";
 import { quoteRequestSchema, type QuoteApiResponse } from "@/lib/validations";
 
 const MAX_BODY_BYTES = 32 * 1024; // a 200-line quote is well under 20 KB
@@ -41,15 +41,15 @@ export async function POST(request: Request) {
 
   const lines: QuoteEmailLine[] = [];
   for (const [productId, quantity] of quantities) {
-    const product = getProductById(productId);
-    if (!product) {
+    const line = getQuoteLine(productId);
+    if (!line) {
       return reply(
         422,
         false,
         "One or more products in your list are no longer available. Please review your quote list.",
       );
     }
-    lines.push({ name: product.name, sku: product.sku, quantity });
+    lines.push({ ...line, quantity });
   }
 
   // 5. Email configuration

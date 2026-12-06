@@ -7,32 +7,30 @@ import { QuantityInput } from "@/components/quotation/QuantityInput";
 import { whatsappUrl } from "@/lib/whatsapp";
 import type { ProductListItem } from "@/types/product";
 
-/** Quantity picker, Add to Quote and WhatsApp enquiry on the product page. */
+/** Quantity + Add to Quote box on the product page. Adding opens the quote list drawer. */
 export function ProductEnquiry({ item }: { item: ProductListItem }) {
-  const [quantity, setQuantity] = useState(1);
+  const [quantity, setQuantity] = useState(100);
 
-  const message = `Hello Radnor, I would like a quotation for:\n\n${item.name} (SKU: ${item.sku})\nQuantity: ${quantity}\n\nPlease share price and lead time.`;
+  const message = `Hello Radnor, I would like a quotation for:\n\n${item.name} (Item code: ${item.sku})\nQuantity: ${quantity}\n\nPlease share price and lead time.`;
 
   return (
     <div className="rounded-lg border border-line bg-surface p-5">
-      <label htmlFor="quantity" className="text-sm font-semibold text-ink">
-        Quantity
-      </label>
-      <div className="mt-2 flex flex-wrap gap-3">
-        <QuantityInput id="quantity" value={quantity} onChange={setQuantity} />
-        <AddToQuoteButton item={item} quantity={quantity} className="flex-1" />
+      <div className="flex flex-col gap-3 sm:flex-row">
+        <QuantityInput id="quantity" label="Quantity" value={quantity} onChange={setQuantity} />
+        <AddToQuoteButton item={item} quantity={quantity} openList size="lg" label="Add to quote" className="flex-1" />
       </div>
-
+      <p className="mt-3 text-xs leading-relaxed text-muted">
+        Quantity in pieces. Prices depend on quantity, packaging and destination; we reply with a full quotation.
+      </p>
       <a
         href={whatsappUrl(message)}
         target="_blank"
         rel="noopener noreferrer"
-        className="mt-3 inline-flex h-11 w-full items-center justify-center gap-2 rounded-md border border-[#25D366] text-sm font-semibold text-[#128C7E] transition-colors hover:bg-[#25D366] hover:text-white"
+        className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-[#128C7E] hover:underline"
       >
         <MessageCircle className="size-4" aria-hidden />
-        Enquire on WhatsApp
+        Ask about this product on WhatsApp
       </a>
-      <p className="mt-3 text-xs text-muted">Prices are shared on quotation. No payment is taken online.</p>
     </div>
   );
 }

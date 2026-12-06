@@ -1,6 +1,7 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
+import { quoteDrawer } from "@/lib/quote-drawer";
 import { quoteStore } from "@/lib/quote-store";
 
 /** Current quote list plus actions. Re-renders whenever the list changes. */
@@ -27,4 +28,14 @@ const noopSubscribe = () => () => {};
 /** False during server render and hydration, true once running in the browser. */
 export function useHydrated() {
   return useSyncExternalStore(noopSubscribe, () => true, () => false);
+}
+
+/** Whether the quote list drawer is open, plus open/close actions. */
+export function useQuoteDrawer() {
+  const isOpen = useSyncExternalStore(
+    quoteDrawer.subscribe,
+    quoteDrawer.getSnapshot,
+    quoteDrawer.getServerSnapshot,
+  );
+  return { isOpen, open: quoteDrawer.open, close: quoteDrawer.close };
 }

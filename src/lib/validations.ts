@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { BUYER_TYPES, QUOTE_INTERESTS, TIMELINES } from "@/data/quote";
 import { MAX_QUANTITY } from "@/lib/quote-store";
 
 /**
@@ -28,7 +29,11 @@ export const customerSchema = z.object({
     .max(200, "Website is too long")
     .refine((v) => v === "" || /^https?:\/\/\S+\.\S+$/i.test(v), "Enter a full URL, e.g. https://example.com")
     .optional(),
+  buyerType: z.union([z.enum(BUYER_TYPES), z.literal("")]).optional(),
+  timeline: z.union([z.enum(TIMELINES), z.literal("")]).optional(),
+  interests: z.array(z.enum(QUOTE_INTERESTS)).max(QUOTE_INTERESTS.length).optional(),
   message: z.string().trim().max(2000, "Message is too long (2,000 characters max)").optional(),
+  consent: z.boolean().refine((v) => v === true, "Please agree so we can reply to your request"),
 });
 
 export const quoteItemSchema = z.object({

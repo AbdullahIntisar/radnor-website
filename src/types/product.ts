@@ -18,6 +18,8 @@ export type Product = {
   subcategoryId?: string;
   shortDescription?: string;
   description?: string;
+  /** Short bullet points shown as "Key features". */
+  features?: string[];
   images: string[];
   specifications?: ProductSpecification[];
   documents?: ProductDocument[];

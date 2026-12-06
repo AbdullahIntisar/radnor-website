@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { Check, Plus } from "lucide-react";
 import { Button } from "@/components/common/Button";
-import { useQuote } from "@/hooks/useQuote";
+import { useQuote, useQuoteDrawer } from "@/hooks/useQuote";
 import { cn } from "@/lib/utils";
 import type { ProductListItem } from "@/types/product";
 
@@ -12,11 +12,22 @@ type AddToQuoteButtonProps = {
   quantity?: number;
   size?: "sm" | "md" | "lg";
   className?: string;
+  /** Open the quote list drawer after adding (used on the product page). */
+  openList?: boolean;
+  label?: string;
 };
 
 /** Adds a product to the quote list and briefly confirms with "Added". */
-export function AddToQuoteButton({ item, quantity = 1, size = "md", className }: AddToQuoteButtonProps) {
+export function AddToQuoteButton({
+  item,
+  quantity = 1,
+  size = "md",
+  className,
+  openList = false,
+  label = "Add to Quote",
+}: AddToQuoteButtonProps) {
   const { add } = useQuote();
+  const drawer = useQuoteDrawer();
   const [added, setAdded] = useState(false);
 
   useEffect(() => {
@@ -31,6 +42,7 @@ export function AddToQuoteButton({ item, quantity = 1, size = "md", className }:
       quantity,
     );
     setAdded(true);
+    if (openList) drawer.open();
   }
 
   return (
@@ -41,7 +53,7 @@ export function AddToQuoteButton({ item, quantity = 1, size = "md", className }:
       className={cn("whitespace-nowrap", added && "bg-green-700 hover:bg-green-700", className)}
     >
       {added ? <Check className="size-4" aria-hidden /> : <Plus className="size-4" aria-hidden />}
-      {added ? "Added" : "Add to Quote"}
+      {added ? "Added" : label}
     </Button>
   );
 }

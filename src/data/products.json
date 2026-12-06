@@ -27,7 +27,25 @@
         "label": "Finish",
         "value": "SAMPLE: Satin"
       }
+    ],
+    "features": [
+      "SAMPLE: Satin finish, reduces glare",
+      "SAMPLE: Blunt/blunt tips",
+      "SAMPLE: Reusable and fully autoclavable",
+      "SAMPLE: Laser marking available"
     ]
+  },
+  {
+    "id": "SMP-009",
+    "slug": "sample-mayo-scissors-curved",
+    "name": "Mayo Scissors, Curved",
+    "sku": "SMP-009",
+    "categoryId": "cat-scissors",
+    "subcategoryId": "scissors--operating-scissors",
+    "shortDescription": "SAMPLE product for layout preview.",
+    "images": [],
+    "featured": false,
+    "status": "active"
   },
   {
     "id": "SMP-002",

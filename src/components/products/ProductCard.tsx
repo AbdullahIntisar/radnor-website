@@ -34,7 +34,7 @@ export function ProductCard({ item, priority = false }: ProductCardProps) {
             {item.name}
           </NextLink>
         </h3>
-        <p className="mt-1 text-xs text-muted">SKU: {item.sku}</p>
+        <p className="mt-1 text-xs text-muted">Item code {item.sku}</p>
 
         <div className="mt-auto flex gap-2 pt-5">
           <NextLink

@@ -56,7 +56,20 @@ export function getFeaturedProducts(limit = 4): Product[] {
 
 export function getRelatedProducts(product: Product, limit = 4): Product[] {
   return products
-    .filter((p) => p.categoryId === product.categoryId && p.id !== product.id)
+    .filter(
+      (p) =>
+        p.categoryId === product.categoryId &&
+        p.id !== product.id &&
+        (!product.subcategoryId || p.subcategoryId !== product.subcategoryId),
+    )
+    .slice(0, limit);
+}
+
+/** Other products in the same subcategory: shown as "Other sizes and versions". */
+export function getSiblingProducts(product: Product, limit = 6): Product[] {
+  if (!product.subcategoryId) return [];
+  return products
+    .filter((p) => p.subcategoryId === product.subcategoryId && p.id !== product.id)
     .slice(0, limit);
 }
 

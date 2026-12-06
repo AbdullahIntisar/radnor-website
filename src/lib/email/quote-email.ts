@@ -23,6 +23,9 @@ export function buildQuoteEmail({ customer, lines, submittedAt, siteUrl }: Quote
     ["Country", customer.country],
     ["Phone", customer.phone],
     ...(customer.website ? [["Website", customer.website] as [string, string]] : []),
+    ...(customer.buyerType ? [["Buyer type", customer.buyerType] as [string, string]] : []),
+    ...(customer.timeline ? [["Needed", customer.timeline] as [string, string]] : []),
+    ...(customer.interests?.length ? [["Interested in", customer.interests.join(", ")] as [string, string]] : []),
   ];
 
   const productRows = lines
@@ -37,7 +40,7 @@ export function buildQuoteEmail({ customer, lines, submittedAt, siteUrl }: Quote
     .join("");
 
   const messageHtml = customer.message
-    ? `<h2 style="margin:28px 0 8px;font-size:15px;color:${c.navy};">Additional requirements</h2>
+    ? `<h2 style="margin:28px 0 8px;font-size:15px;color:${c.navy};">Notes</h2>
        <div style="padding:14px 16px;background:${c.surface};border-left:3px solid ${c.gold};font-size:14px;line-height:1.6;color:${c.navy};white-space:pre-wrap;">${esc(customer.message)}</div>`
     : "";
 
@@ -75,7 +78,7 @@ export function buildQuoteEmail({ customer, lines, submittedAt, siteUrl }: Quote
     "",
     "Requested products",
     ...lines.map((l, i) => `${i + 1}. ${l.name} | SKU ${l.sku} | Qty ${l.quantity}`),
-    ...(customer.message ? ["", "Additional requirements", customer.message] : []),
+    ...(customer.message ? ["", "Notes", customer.message] : []),
     "",
     `Submitted: ${when}`,
     "Source: RADNOR website",

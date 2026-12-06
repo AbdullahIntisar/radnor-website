@@ -1,8 +1,8 @@
 import NextLink from "next/link";
-import { ChevronDown, ClipboardList } from "lucide-react";
+import { ChevronDown } from "lucide-react";
 import { ButtonLink } from "@/components/common/Button";
 import { Container } from "@/components/common/Container";
-import { QuoteCount } from "@/components/quotation/QuoteCount";
+import { QuoteButton } from "@/components/quotation/QuoteButton";
 import { siteConfig } from "@/data/site";
 import { Logo } from "./Logo";
 import { MobileMenu } from "./MobileMenu";
@@ -67,14 +67,7 @@ export function Header() {
 
         {/* Right side: quote list, CTA, mobile menu */}
         <div className="flex items-center gap-2">
-          <NextLink
-            href="/quote"
-            aria-label="Quotation list"
-            className="relative inline-flex size-11 items-center justify-center rounded-md text-ink transition-colors hover:bg-surface hover:text-brand"
-          >
-            <ClipboardList className="size-5" aria-hidden />
-            <QuoteCount />
-          </NextLink>
+          <QuoteButton />
           <ButtonLink href="/quote" size="sm" className="hidden sm:inline-flex">
             Get a Quote
           </ButtonLink>

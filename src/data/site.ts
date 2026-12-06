@@ -1,4 +1,8 @@
-import { getCategories, getCategoryHref } from "@/lib/products";
+import {
+  getCategories,
+  getCategoryHref,
+  getFeaturedCategories,
+} from "@/lib/products";
 
 // Site-wide settings. Replace every "PLACEHOLDER" value with client-provided details.
 export const siteConfig = {
@@ -10,8 +14,8 @@ export const siteConfig = {
 
   contact: {
     email: "info@radnor.ae", // PLACEHOLDER
-    phone: "+92 300 0000000", // PLACEHOLDER
-    whatsapp: "923000000000", // PLACEHOLDER: digits only, used in wa.me links
+    phone: "+92 3224472322", // PLACEHOLDER
+    whatsapp: "923224472322", // PLACEHOLDER: digits only, used in wa.me links
     address: "Sialkot, Pakistan", // PLACEHOLDER: full address later
   },
 
@@ -24,6 +28,12 @@ export const siteConfig = {
 
   // Built from src/data/categories.json, so menus update when categories change.
   productCategories: getCategories().map((c) => ({
+    label: c.name,
+    href: getCategoryHref(c),
+  })),
+
+  // Short list for the footer (categories with "featured": true).
+  featuredCategories: getFeaturedCategories().map((c) => ({
     label: c.name,
     href: getCategoryHref(c),
   })),

@@ -36,13 +36,9 @@ export function ProductBrowser({
     const q = query.trim().toLowerCase();
     return items.filter((item) => {
       if (categoryId !== ALL && item.categoryId !== categoryId) return false;
-      if (subcategoryId !== ALL && item.subcategoryId !== subcategoryId)
-        return false;
+      if (subcategoryId !== ALL && item.subcategoryId !== subcategoryId) return false;
       if (!q) return true;
-      return (
-        item.name.toLowerCase().includes(q) ||
-        item.sku.toLowerCase().includes(q)
-      );
+      return item.name.toLowerCase().includes(q) || item.sku.toLowerCase().includes(q);
     });
   }, [items, query, categoryId, subcategoryId]);
 
@@ -70,19 +66,20 @@ export function ProductBrowser({
     setVisible(pageSize);
   };
 
-  const hasFilters =
-    query !== "" ||
-    subcategoryId !== ALL ||
-    (!lockedCategoryId && categoryId !== ALL);
+  const hasFilters = query !== "" || subcategoryId !== ALL || (!lockedCategoryId && categoryId !== ALL);
   const shown = filtered.slice(0, visible);
 
+  // Only offer subcategories that actually contain products.
+  const subcategories = useMemo(
+    () =>
+      activeCategory?.subcategories.filter((sub) =>
+        items.some((i) => i.categoryId === activeCategory.id && i.subcategoryId === sub.id),
+      ) ?? [],
+    [activeCategory, items],
+  );
+
   return (
-    <div
-      className={cn(
-        "grid gap-8",
-        !lockedCategoryId && "lg:grid-cols-[15rem_1fr]",
-      )}
-    >
+    <div className={cn("grid gap-8", !lockedCategoryId && "lg:grid-cols-[15rem_1fr]")}>
       {/* Category list (desktop sidebar) */}
       {!lockedCategoryId && (
         <aside className="hidden lg:block">
@@ -96,19 +93,14 @@ export function ProductBrowser({
                   type="button"
                   onClick={() => changeCategory(cat.id)}
                   className={cn(
-                    "flex w-full items-center justify-between rounded-md px-3 py-2 text-left text-sm transition-colors",
+                    "flex w-full items-center justify-between gap-3 rounded-md px-3 py-1.5 text-left text-sm transition-colors",
                     categoryId === cat.id
                       ? "bg-brand font-semibold text-white"
                       : "text-ink hover:bg-surface hover:text-brand",
                   )}
                 >
                   {cat.name}
-                  <span
-                    className={cn(
-                      "text-xs",
-                      categoryId === cat.id ? "text-white/70" : "text-muted",
-                    )}
-                  >
+                  <span className={cn("text-xs", categoryId === cat.id ? "text-white/70" : "text-muted")}>
                     {countFor(cat.id)}
                   </span>
                 </button>
@@ -123,10 +115,7 @@ export function ProductBrowser({
         <div className="flex flex-col gap-3 sm:flex-row">
           <label className="relative flex-1">
             <span className="sr-only">Search products</span>
-            <Search
-              className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-muted"
-              aria-hidden
-            />
+            <Search className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-muted" aria-hidden />
             <input
               type="search"
               value={query}
@@ -156,33 +145,30 @@ export function ProductBrowser({
         </div>
 
         {/* Subcategory chips */}
-        {activeCategory && activeCategory.subcategories.length > 0 && (
+        {subcategories.length > 1 && (
           <div className="mt-4 flex flex-wrap gap-2">
-            {[{ id: ALL, name: "All" }, ...activeCategory.subcategories].map(
-              (sub) => (
-                <button
-                  key={sub.id}
-                  type="button"
-                  onClick={() => changeSubcategory(sub.id)}
-                  className={cn(
-                    "rounded-full border px-3.5 py-1.5 text-xs font-semibold transition-colors",
-                    subcategoryId === sub.id
-                      ? "border-brand bg-brand text-white"
-                      : "border-line bg-white text-ink hover:border-brand hover:text-brand",
-                  )}
-                >
-                  {sub.name}
-                </button>
-              ),
-            )}
+            {[{ id: ALL, name: "All" }, ...subcategories].map((sub) => (
+              <button
+                key={sub.id}
+                type="button"
+                onClick={() => changeSubcategory(sub.id)}
+                className={cn(
+                  "rounded-full border px-3.5 py-1.5 text-xs font-semibold transition-colors",
+                  subcategoryId === sub.id
+                    ? "border-brand bg-brand text-white"
+                    : "border-line bg-white text-ink hover:border-brand hover:text-brand",
+                )}
+              >
+                {sub.name}
+              </button>
+            ))}
           </div>
         )}
 
         {/* Result count */}
         <div className="mt-5 flex items-center justify-between text-sm text-muted">
           <p>
-            Showing{" "}
-            <span className="font-semibold text-ink">{shown.length}</span> of{" "}
+            Showing <span className="font-semibold text-ink">{shown.length}</span> of{" "}
             {filtered.length} products
           </p>
           {hasFilters && (
@@ -202,13 +188,11 @@ export function ProductBrowser({
           <div
             className={cn(
               "mt-5 grid gap-6 sm:grid-cols-2",
-              lockedCategoryId
-                ? "lg:grid-cols-3 xl:grid-cols-4"
-                : "xl:grid-cols-3",
+              lockedCategoryId ? "lg:grid-cols-3 xl:grid-cols-4" : "xl:grid-cols-3",
             )}
           >
-            {shown.map((item) => (
-              <ProductCard key={item.id} item={item} />
+            {shown.map((item, index) => (
+              <ProductCard key={item.id} item={item} priority={index < 3} />
             ))}
           </div>
         ) : (
@@ -229,10 +213,7 @@ export function ProductBrowser({
         {/* Show more */}
         {filtered.length > visible && (
           <div className="mt-10 text-center">
-            <Button
-              variant="outline"
-              onClick={() => setVisible((v) => v + pageSize)}
-            >
+            <Button variant="outline" onClick={() => setVisible((v) => v + pageSize)}>
               Show more products ({filtered.length - visible} more)
             </Button>
           </div>

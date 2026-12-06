@@ -37,6 +37,8 @@ export type Category = {
   slug: string;
   description?: string;
   image?: string;
+  /** Shown on the home page and in the footer (max 6 used). */
+  featured?: boolean;
   subcategories: Subcategory[];
 };
 

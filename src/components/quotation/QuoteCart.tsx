@@ -1,11 +1,10 @@
 "use client";
 
 import NextLink from "next/link";
-import NextImage from "next/image";
 import { ArrowLeft, ClipboardList, MessageCircle, Trash2 } from "lucide-react";
 import { Button, ButtonLink } from "@/components/common/Button";
 import { EmptyState } from "@/components/common/EmptyState";
-import { ImagePlaceholder } from "@/components/common/ImagePlaceholder";
+import { ProductImage } from "@/components/media/ProductImage";
 import { useHydrated, useQuote } from "@/hooks/useQuote";
 import { quoteWhatsappMessage } from "@/lib/quotation";
 import { whatsappUrl } from "@/lib/whatsapp";
@@ -59,11 +58,7 @@ export function QuoteCart() {
                 href={item.href}
                 className="relative size-20 shrink-0 overflow-hidden rounded-md border border-line bg-surface sm:size-24"
               >
-                {item.image ? (
-                  <NextImage src={item.image} alt={item.name} fill sizes="96px" className="object-contain p-2" />
-                ) : (
-                  <ImagePlaceholder className="h-full w-full [&>svg]:size-5" />
-                )}
+                <ProductImage src={item.image} alt={item.name} sizes="96px" className="p-2" />
               </NextLink>
 
               <div className="flex min-w-0 flex-1 flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
@@ -121,12 +116,14 @@ export function QuoteCart() {
           No prices or payment online. We reply with pricing, lead times and shipping options.
         </p>
 
-        {/* "Request Quotation" form button is added in Phase 5 */}
+        <ButtonLink href="/quote/request" size="lg" className="mt-5 w-full">
+          Request Quotation
+        </ButtonLink>
         <a
           href={whatsappUrl(quoteWhatsappMessage(items))}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-5 inline-flex h-11 w-full items-center justify-center gap-2 rounded-md bg-[#25D366] text-sm font-semibold text-white transition-colors hover:bg-[#1ebe5b]"
+          className="mt-3 inline-flex h-11 w-full items-center justify-center gap-2 rounded-md bg-[#25D366] text-sm font-semibold text-white transition-colors hover:bg-[#1ebe5b]"
         >
           <MessageCircle className="size-4" aria-hidden />
           Send list on WhatsApp

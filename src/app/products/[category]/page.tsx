@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { Container } from "@/components/common/Container";
 import { PageHeader } from "@/components/common/PageHeader";
 import { ProductBrowser } from "@/components/products/ProductBrowser";
+import { CategoryPageSkeleton } from "@/components/products/Skeletons";
 import {
   getCategories,
   getCategoryBySlug,
@@ -22,15 +24,24 @@ export async function generateMetadata({
   if (!category) return {};
   return {
     title: category.name,
-    description:
-      category.description ??
-      `${category.name} available for B2B quotation from Radnor.`,
+    description: category.description ?? `${category.name} available for B2B quotation from Radnor.`,
   };
 }
 
-export default async function CategoryPage({
-  params,
-}: PageProps<"/products/[category]">) {
+type Params = PageProps<"/products/[category]">["params"];
+
+export default function CategoryPage({ params }: PageProps<"/products/[category]">) {
+  // Suspense lets Next.js show the layout instantly while the category is resolved from the URL.
+  return (
+    <main className="flex-1">
+      <Suspense fallback={<CategoryPageSkeleton />}>
+        <CategoryContent params={params} />
+      </Suspense>
+    </main>
+  );
+}
+
+async function CategoryContent({ params }: { params: Params }) {
   const { category: slug } = await params;
   const category = getCategoryBySlug(slug);
   if (!category) notFound();
@@ -38,7 +49,7 @@ export default async function CategoryPage({
   const items = getProductsByCategory(category.id).map(toListItem);
 
   return (
-    <main className="flex-1">
+    <>
       <PageHeader
         title={category.name}
         text={category.description}
@@ -55,6 +66,6 @@ export default async function CategoryPage({
           lockedCategoryId={category.id}
         />
       </Container>
-    </main>
+    </>
   );
 }

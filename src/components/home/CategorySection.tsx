@@ -3,10 +3,11 @@ import { Container } from "@/components/common/Container";
 import { SectionHeading } from "@/components/common/SectionHeading";
 import { CategoryCard } from "@/components/products/CategoryCard";
 import { homeContent } from "@/data/home";
-import { getCategories } from "@/lib/products";
+import { getCategories, getFeaturedCategories } from "@/lib/products";
 
 export function CategorySection() {
-  const categories = getCategories();
+  const categories = getFeaturedCategories();
+  const total = getCategories().length;
 
   return (
     <section className="py-20 lg:py-24">
@@ -19,7 +20,7 @@ export function CategorySection() {
         </div>
         <div className="mt-12 text-center">
           <ButtonLink href="/products" variant="outline">
-            View All Products
+            View All {total} Categories
           </ButtonLink>
         </div>
       </Container>

@@ -4,26 +4,38 @@
     "slug": "sample-mayo-scissors-straight",
     "name": "Mayo Scissors, Straight",
     "sku": "SMP-001",
-    "categoryId": "cat-surgical",
-    "subcategoryId": "sub-scissors",
+    "categoryId": "cat-scissors",
+    "subcategoryId": "scissors--operating-scissors",
     "shortDescription": "SAMPLE product for layout preview.",
+    "images": [
+      "/radnor/products/surgical-instruments/SMP-001.webp",
+      "/radnor/products/surgical-instruments/SMP-001-01.webp"
+    ],
+    "featured": true,
+    "status": "active",
     "description": "SAMPLE description. Real descriptions come from the client's Excel file.",
     "specifications": [
-      { "label": "Length", "value": "SAMPLE: 14 cm / 5.5 in" },
-      { "label": "Material", "value": "SAMPLE: Stainless steel" },
-      { "label": "Finish", "value": "SAMPLE: Satin" }
-    ],
-    "images": [],
-    "featured": true,
-    "status": "active"
+      {
+        "label": "Length",
+        "value": "SAMPLE: 14 cm / 5.5 in"
+      },
+      {
+        "label": "Material",
+        "value": "SAMPLE: Stainless steel"
+      },
+      {
+        "label": "Finish",
+        "value": "SAMPLE: Satin"
+      }
+    ]
   },
   {
     "id": "SMP-002",
     "slug": "sample-adson-tissue-forceps",
     "name": "Adson Tissue Forceps",
     "sku": "SMP-002",
-    "categoryId": "cat-surgical",
-    "subcategoryId": "sub-forceps",
+    "categoryId": "cat-dissecting-and-tissue-forceps",
+    "subcategoryId": "dissecting-and-tissue-forceps--tissue-forceps",
     "shortDescription": "SAMPLE product for layout preview.",
     "images": [],
     "featured": true,
@@ -31,35 +43,37 @@
   },
   {
     "id": "SMP-003",
-    "slug": "sample-extraction-forceps-upper-molar",
-    "name": "Extraction Forceps, Upper Molar",
+    "slug": "sample-kocher-haemostatic-forceps",
+    "name": "Kocher Haemostatic Forceps, Straight",
     "sku": "SMP-003",
-    "categoryId": "cat-dental",
-    "subcategoryId": "sub-extraction",
-    "shortDescription": "SAMPLE product for layout preview.",
+    "categoryId": "cat-haemostatic-forceps",
+    "subcategoryId": "haemostatic-forceps--haemostatic-forceps",
+    "shortDescription": "SAMPLE: Straight 1×2 teeth haemostatic forceps for grasping tough tissue.",
     "images": [],
     "featured": true,
-    "status": "active"
+    "status": "active",
+    "specifications": []
   },
   {
     "id": "SMP-004",
-    "slug": "sample-cuticle-nipper",
-    "name": "Cuticle Nipper",
+    "slug": "sample-mayo-hegar-needle-holder",
+    "name": "Mayo-Hegar Needle Holder",
     "sku": "SMP-004",
-    "categoryId": "cat-beauty",
-    "subcategoryId": "sub-nippers",
-    "shortDescription": "SAMPLE product for layout preview.",
+    "categoryId": "cat-needle-holders",
+    "subcategoryId": "needle-holders--needle-holders",
+    "shortDescription": "SAMPLE: General purpose needle holder with serrated jaws.",
     "images": [],
     "featured": true,
-    "status": "active"
+    "status": "active",
+    "specifications": []
   },
   {
     "id": "SMP-005",
     "slug": "sample-weitlaner-retractor",
     "name": "Weitlaner Retractor",
     "sku": "SMP-005",
-    "categoryId": "cat-surgical",
-    "subcategoryId": "sub-retractors",
+    "categoryId": "cat-self-retaining-retractors",
+    "subcategoryId": "self-retaining-retractors--self-retaining-retractors",
     "shortDescription": "SAMPLE product for layout preview.",
     "images": [],
     "featured": false,
@@ -67,23 +81,24 @@
   },
   {
     "id": "SMP-006",
-    "slug": "sample-dental-mirror-handle",
-    "name": "Dental Mirror Handle",
+    "slug": "sample-laryngeal-mirror",
+    "name": "Laryngeal Mirror with Handle",
     "sku": "SMP-006",
-    "categoryId": "cat-dental",
-    "subcategoryId": "sub-probes",
-    "shortDescription": "SAMPLE product for layout preview.",
+    "categoryId": "cat-ent-instruments",
+    "subcategoryId": "ent-instruments--laryngeal-mirrors",
+    "shortDescription": "SAMPLE: Autoclavable laryngeal mirror with knurled handle.",
     "images": [],
     "featured": false,
-    "status": "active"
+    "status": "active",
+    "specifications": []
   },
   {
     "id": "SMP-007",
     "slug": "sample-bone-cutting-forceps",
     "name": "Bone Cutting Forceps",
     "sku": "SMP-007",
-    "categoryId": "cat-orthopedic",
-    "subcategoryId": "sub-bone-cutters",
+    "categoryId": "cat-rib-and-thoracic",
+    "subcategoryId": "rib-and-thoracic--bone-cutting-forceps",
     "shortDescription": "SAMPLE product for layout preview.",
     "images": [],
     "featured": false,
@@ -94,8 +109,8 @@
     "slug": "sample-kidney-tray",
     "name": "Kidney Tray, Stainless Steel",
     "sku": "SMP-008",
-    "categoryId": "cat-hospital",
-    "subcategoryId": "sub-trays",
+    "categoryId": "cat-hollowware",
+    "subcategoryId": "hollowware--kidney-trays-bowls-and-cups",
     "shortDescription": "SAMPLE product for layout preview.",
     "images": [],
     "featured": false,

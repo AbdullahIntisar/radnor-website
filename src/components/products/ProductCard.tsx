@@ -1,25 +1,26 @@
 import NextLink from "next/link";
-import NextImage from "next/image";
 import { Eye } from "lucide-react";
-import { ImagePlaceholder } from "@/components/common/ImagePlaceholder";
+import { ProductImage } from "@/components/media/ProductImage";
 import { AddToQuoteButton } from "@/components/quotation/AddToQuoteButton";
+import { productAlt } from "@/lib/imagekit";
 import type { ProductListItem } from "@/types/product";
 
-export function ProductCard({ item }: { item: ProductListItem }) {
+type ProductCardProps = {
+  item: ProductListItem;
+  /** Load this card's image immediately (first row of a grid, above the fold). */
+  priority?: boolean;
+};
+
+export function ProductCard({ item, priority = false }: ProductCardProps) {
   return (
     <article className="group flex flex-col overflow-hidden rounded-lg border border-line bg-white transition hover:border-brand/30 hover:shadow-lg">
       <NextLink href={item.href} className="relative block aspect-square overflow-hidden bg-surface">
-        {item.image ? (
-          <NextImage
-            src={item.image}
-            alt={item.name}
-            fill
-            sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
-            className="object-contain p-6 transition-transform duration-300 group-hover:scale-105"
-          />
-        ) : (
-          <ImagePlaceholder label="Product image" className="h-full w-full" />
-        )}
+        <ProductImage
+          src={item.image}
+          alt={productAlt(item.name, item.sku)}
+          priority={priority}
+          className="p-6 transition-transform duration-300 group-hover:scale-105"
+        />
       </NextLink>
 
       <div className="flex flex-1 flex-col p-5">

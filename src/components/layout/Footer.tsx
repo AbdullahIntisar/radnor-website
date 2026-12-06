@@ -20,11 +20,7 @@ export async function Footer() {
         <div className="space-y-4">
           <Logo variant="light" />
           <p className="max-w-xs leading-relaxed">{siteConfig.description}</p>
-          <p
-            dir="rtl"
-            lang="ar"
-            className="text-left font-arabic text-lg text-gold"
-          >
+          <p dir="rtl" lang="ar" className="text-left font-arabic text-lg text-gold">
             رادنور للتجارة العامة
           </p>
         </div>
@@ -37,19 +33,13 @@ export async function Footer() {
           <ul className="space-y-2.5">
             {siteConfig.nav.map((item) => (
               <li key={item.href}>
-                <NextLink
-                  href={item.href}
-                  className="transition-colors hover:text-white"
-                >
+                <NextLink href={item.href} className="transition-colors hover:text-white">
                   {item.label}
                 </NextLink>
               </li>
             ))}
             <li>
-              <NextLink
-                href="/quote"
-                className="transition-colors hover:text-white"
-              >
+              <NextLink href="/quote" className="transition-colors hover:text-white">
                 Request a Quote
               </NextLink>
             </li>
@@ -62,16 +52,18 @@ export async function Footer() {
             Products
           </h2>
           <ul className="space-y-2.5">
-            {siteConfig.productCategories.map((cat) => (
+            {siteConfig.featuredCategories.map((cat) => (
               <li key={cat.href}>
-                <NextLink
-                  href={cat.href}
-                  className="transition-colors hover:text-white"
-                >
+                <NextLink href={cat.href} className="transition-colors hover:text-white">
                   {cat.label}
                 </NextLink>
               </li>
             ))}
+            <li>
+              <NextLink href="/products" className="font-semibold text-gold transition-colors hover:text-white">
+                All {siteConfig.productCategories.length} categories →
+              </NextLink>
+            </li>
           </ul>
         </div>
 
@@ -82,10 +74,7 @@ export async function Footer() {
           </h2>
           <ul className="space-y-3">
             <li className="flex gap-2.5">
-              <MapPin
-                className="mt-0.5 size-4 shrink-0 text-gold"
-                aria-hidden
-              />
+              <MapPin className="mt-0.5 size-4 shrink-0 text-gold" aria-hidden />
               {address}
             </li>
             <li>
@@ -93,10 +82,7 @@ export async function Footer() {
                 href={`tel:${phone.replace(/\s/g, "")}`}
                 className="flex gap-2.5 transition-colors hover:text-white"
               >
-                <Phone
-                  className="mt-0.5 size-4 shrink-0 text-gold"
-                  aria-hidden
-                />
+                <Phone className="mt-0.5 size-4 shrink-0 text-gold" aria-hidden />
                 {phone}
               </a>
             </li>
@@ -107,10 +93,7 @@ export async function Footer() {
                 rel="noopener noreferrer"
                 className="flex gap-2.5 transition-colors hover:text-white"
               >
-                <MessageCircle
-                  className="mt-0.5 size-4 shrink-0 text-gold"
-                  aria-hidden
-                />
+                <MessageCircle className="mt-0.5 size-4 shrink-0 text-gold" aria-hidden />
                 WhatsApp us
               </a>
             </li>
@@ -119,10 +102,7 @@ export async function Footer() {
                 href={`mailto:${email}`}
                 className="flex gap-2.5 transition-colors hover:text-white"
               >
-                <Mail
-                  className="mt-0.5 size-4 shrink-0 text-gold"
-                  aria-hidden
-                />
+                <Mail className="mt-0.5 size-4 shrink-0 text-gold" aria-hidden />
                 {email}
               </a>
             </li>
@@ -136,10 +116,7 @@ export async function Footer() {
           <p>
             © {year} {siteConfig.name}. All rights reserved.
           </p>
-          <NextLink
-            href="/privacy-policy"
-            className="transition-colors hover:text-white"
-          >
+          <NextLink href="/privacy-policy" className="transition-colors hover:text-white">
             Privacy Policy
           </NextLink>
         </Container>

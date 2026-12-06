@@ -7,7 +7,7 @@ import type { QuoteItem } from "@/types/quotation";
 
 const STORAGE_KEY = "radnor-quote-v1";
 export const MIN_QUANTITY = 1;
-export const MAX_QUANTITY = 100000;
+export const MAX_QUANTITY = 10000;
 const MAX_ITEMS = 200;
 
 const EMPTY: QuoteItem[] = [];

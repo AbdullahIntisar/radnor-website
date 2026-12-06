@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import { FileText } from "lucide-react";
 import { Breadcrumbs } from "@/components/common/Breadcrumbs";
@@ -7,6 +8,7 @@ import { SectionHeading } from "@/components/common/SectionHeading";
 import { ProductCard } from "@/components/products/ProductCard";
 import { ProductEnquiry } from "@/components/products/ProductEnquiry";
 import { ProductGallery } from "@/components/products/ProductGallery";
+import { ProductPageSkeleton } from "@/components/products/Skeletons";
 import {
   getCategoryById,
   getCategoryHref,
@@ -37,7 +39,20 @@ export async function generateMetadata({
   };
 }
 
-export default async function ProductPage({ params }: PageProps<"/products/[category]/[slug]">) {
+type Params = PageProps<"/products/[category]/[slug]">["params"];
+
+export default function ProductPage({ params }: PageProps<"/products/[category]/[slug]">) {
+  // Suspense lets Next.js show the layout instantly while the product is resolved from the URL.
+  return (
+    <main className="flex-1">
+      <Suspense fallback={<ProductPageSkeleton />}>
+        <ProductDetail params={params} />
+      </Suspense>
+    </main>
+  );
+}
+
+async function ProductDetail({ params }: { params: Params }) {
   const { category: categorySlug, slug } = await params;
   const product = getProductBySlug(categorySlug, slug);
   if (!product) notFound();
@@ -47,7 +62,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[cate
   const related = getRelatedProducts(product);
 
   return (
-    <main className="flex-1">
+    <>
       <Container className="py-8 lg:py-12">
         <Breadcrumbs
           items={[
@@ -59,7 +74,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[cate
         />
 
         <div className="mt-8 grid gap-10 lg:grid-cols-2 lg:gap-14">
-          <ProductGallery images={product.images} name={product.name} />
+          <ProductGallery images={product.images} name={product.name} sku={product.sku} />
 
           <div>
             {category && (
@@ -142,6 +157,6 @@ export default async function ProductPage({ params }: PageProps<"/products/[cate
           </Container>
         </section>
       )}
-    </main>
+    </>
   );
 }

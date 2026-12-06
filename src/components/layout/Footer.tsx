@@ -18,11 +18,8 @@ export async function Footer() {
       <Container className="grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
         {/* Brand */}
         <div className="space-y-4">
-          <Logo variant="light" />
+          <Logo variant="light" className="h-16" />
           <p className="max-w-xs leading-relaxed">{siteConfig.description}</p>
-          <p dir="rtl" lang="ar" className="text-left font-arabic text-lg text-gold">
-            رادنور للتجارة العامة
-          </p>
         </div>
 
         {/* Quick links */}

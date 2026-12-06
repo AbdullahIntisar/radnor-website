@@ -11,7 +11,7 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-line bg-white">
       <Container className="flex h-20 items-center justify-between gap-6">
-        <Logo />
+        <Logo priority className="h-12 sm:h-14" />
 
         {/* Desktop navigation */}
         <nav aria-label="Main" className="hidden lg:block">

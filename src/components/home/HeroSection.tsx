@@ -15,7 +15,7 @@ export function HeroSection() {
         className="pointer-events-none absolute -right-40 -top-40 size-[36rem] rounded-full bg-brand/40 blur-3xl"
       />
 
-      <Container className="relative grid items-center gap-12 py-20 lg:grid-cols-2 lg:py-28">
+      <Container className="relative grid items-center gap-12 py-20 lg:grid-cols-2 lg:py-15">
         <div>
           <p className="mb-5 text-xs font-semibold uppercase tracking-[0.25em] text-gold">
             {eyebrow}

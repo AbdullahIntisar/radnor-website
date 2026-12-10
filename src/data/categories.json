@@ -4,7 +4,7 @@
     "name": "Diagnostics",
     "slug": "diagnostics",
     "description": "Percussion hammers, tongue depressors, mouth gags, laryngoscope sets, mallets and measuring instruments for examination and diagnosis.",
-    "image": "",
+    "image": "/products/diagnostics/R01-157.webp",
     "featured": false,
     "subcategories": [
       {
@@ -49,7 +49,7 @@
     "name": "Scalpels & Knives",
     "slug": "scalpels-and-knives",
     "description": "Scalpels, scalpel handles, dissecting, amputating, autopsy and skin grafting knives, dermatomes and razor blade holders.",
-    "image": "",
+    "image": "/products/scalpels-and-knives/R02-101.webp",
     "featured": false,
     "subcategories": [
       {
@@ -114,7 +114,7 @@
     "name": "Probes & Applicators",
     "slug": "probes-and-applicators",
     "description": "Probes, cotton applicators, clip applying forceps, Redon guide needles and vein strippers.",
-    "image": "",
+    "image": "/products/probes-and-applicators/R03-188.webp",
     "featured": false,
     "subcategories": [
       {
@@ -154,7 +154,7 @@
     "name": "Anaesthesia & Suction",
     "slug": "anaesthesia-and-suction",
     "description": "Suction tubes and cannulas, combined suction and irrigation cannulas and vacuum curettes for aspiration lipectomy.",
-    "image": "",
+    "image": "/products/anaesthesia-and-suction/R04-164.webp",
     "featured": false,
     "subcategories": [
       {
@@ -179,7 +179,7 @@
     "name": "Dissecting & Tissue Forceps",
     "slug": "dissecting-and-tissue-forceps",
     "description": "Dissecting, tissue, micro, bayonet, splinter and DeBakey forceps, including versions with tungsten carbide inserts.",
-    "image": "",
+    "image": "/products/dissecting-and-tissue-forceps/R05-218.webp",
     "featured": true,
     "subcategories": [
       {
@@ -259,7 +259,7 @@
     "name": "Scissors",
     "slug": "scissors",
     "description": "Operating, dissecting, delicate, vessel, ligature, bandage and wire scissors, with tungsten carbide and Super-Cut versions.",
-    "image": "",
+    "image": "/products/scissors/R06-205.webp",
     "featured": true,
     "subcategories": [
       {
@@ -344,7 +344,7 @@
     "name": "Haemostatic Forceps",
     "slug": "haemostatic-forceps",
     "description": "Haemostatic, delicate haemostatic, ligature, peritoneum and hysterectomy forceps, vaginal clamps and tubing clamps.",
-    "image": "",
+    "image": "/products/haemostatic-forceps/R07-101.webp",
     "featured": true,
     "subcategories": [
       {
@@ -389,7 +389,7 @@
     "name": "Needle Holders",
     "slug": "needle-holders",
     "description": "Needle holders in standard patterns and with tungsten carbide inserts, in a full range of lengths.",
-    "image": "",
+    "image": "/products/needle-holders/R08-224.webp",
     "featured": true,
     "subcategories": [
       {
@@ -409,7 +409,7 @@
     "name": "Atraumatic DeBakey Clamps",
     "slug": "atraumatic-debakey-clamps",
     "description": "Atraumatic DeBakey clamps: bulldog, anastomosis, vena cava, aorta, aneurysm, peripheral vascular and multi-purpose clamps.",
-    "image": "",
+    "image": "/products/atraumatic-debakey-clamps/R09-353.webp",
     "featured": false,
     "subcategories": [
       {
@@ -484,7 +484,7 @@
     "name": "Dressing & Sponge Forceps",
     "slug": "dressing-and-sponge-forceps",
     "description": "Sponge and dressing forceps, organ and tissue grasping forceps, towel clamps and tendon seizing forceps.",
-    "image": "",
+    "image": "/products/dressing-and-sponge-forceps/R10-142.webp",
     "featured": false,
     "subcategories": [
       {
@@ -514,7 +514,7 @@
     "name": "Micro Instruments",
     "slug": "micro-instruments",
     "description": "Micro spring scissors, micro forceps, micro needle holders and micro eye instruments for fine and microsurgical work.",
-    "image": "",
+    "image": "/products/micro-instruments/R11-277.webp",
     "featured": false,
     "subcategories": [
       {
@@ -554,7 +554,7 @@
     "name": "ENT Instruments",
     "slug": "ent-instruments",
     "description": "Ear, nose and throat instruments: specula, curettes, ear and nasal forceps, septum elevators, rasps, mouth gags, laryngeal mirrors and tonsil instruments.",
-    "image": "",
+    "image": "/products/ent-instruments/R12-261.webp",
     "featured": false,
     "subcategories": [
       {
@@ -659,7 +659,7 @@
     "name": "Trocars",
     "slug": "trocars",
     "description": "Trocars and antrum trocars for puncture and drainage.",
-    "image": "",
+    "image": "/products/trocars/R13-111.webp",
     "featured": false,
     "subcategories": [
       {
@@ -674,7 +674,7 @@
     "name": "Suture Instruments",
     "slug": "suture-instruments",
     "description": "Reverdin and ligature needles and guiding probes for suturing.",
-    "image": "",
+    "image": "/products/suture-instruments/R14-121.webp",
     "featured": false,
     "subcategories": [
       {
@@ -699,7 +699,7 @@
     "name": "Bone Surgery & Orthopaedics",
     "slug": "bone-surgery-and-orthopaedics",
     "description": "Bone punches and rongeurs, saws, hand drills, bone levers, raspatories, bone curettes, bone holding forceps, osteotomes, chisels and gouges.",
-    "image": "",
+    "image": "/products/bone-surgery-and-orthopaedics/R15-687.webp",
     "featured": true,
     "subcategories": [
       {
@@ -779,7 +779,7 @@
     "name": "Hand Held Retractors",
     "slug": "hand-held-retractors",
     "description": "Hand held wound, vein, bone, deep surgery and abdominal retractors, hooklets and intestinal spatulas.",
-    "image": "",
+    "image": "/products/hand-held-retractors/R16-289.webp",
     "featured": true,
     "subcategories": [
       {
@@ -839,7 +839,7 @@
     "name": "Self-Retaining & Abdominal Retractors",
     "slug": "self-retaining-and-abdominal-retractors",
     "description": "Self-retaining, abdominal, laminectomy and cervical spine retractors, wound spreaders and lamina spreaders.",
-    "image": "",
+    "image": "/products/self-retaining-and-abdominal-retractors/R17-138.webp",
     "featured": false,
     "subcategories": [
       {
@@ -879,7 +879,7 @@
     "name": "Obstetrics",
     "slug": "obstetrics",
     "description": "Pelvimeters, obstetric forceps, placenta and ovum forceps, cranioclasts, placenta scoops and umbilical cord clamps.",
-    "image": "",
+    "image": "/products/obstetrics/R18-137.webp",
     "featured": false,
     "subcategories": [
       {
@@ -914,7 +914,7 @@
     "name": "Tracheal Hooks & Dilators",
     "slug": "tracheal-hooks-and-dilators",
     "description": "Tracheal hooks, tracheal dilators and cleaning brushes for tracheotomy.",
-    "image": "",
+    "image": "/products/tracheal-hooks-and-dilators/R19-105.webp",
     "featured": false,
     "subcategories": [
       {
@@ -929,7 +929,7 @@
     "name": "Vaginal Specula",
     "slug": "vaginal-specula",
     "description": "Vaginal specula, speculum blades and sets, and vaginal retractors.",
-    "image": "",
+    "image": "/products/vaginal-specula/R20-130.webp",
     "featured": false,
     "subcategories": [
       {
@@ -954,7 +954,7 @@
     "name": "Uterine Dilators & Biopsy",
     "slug": "uterine-dilators-and-biopsy",
     "description": "Uterine dilators, probes, tenaculum and dressing forceps, uterine curettes and biopsy forceps.",
-    "image": "",
+    "image": "/products/uterine-dilators-and-biopsy/R21-101.webp",
     "featured": false,
     "subcategories": [
       {
@@ -989,7 +989,7 @@
     "name": "Gall Bladder, Kidney & Urology",
     "slug": "gall-bladder-kidney-and-urology",
     "description": "Gall stone and kidney stone forceps, bladder and prostatic retractors, gall duct probes, dilators and scoops.",
-    "image": "",
+    "image": "/products/gall-bladder-kidney-and-urology/R22-148.webp",
     "featured": false,
     "subcategories": [
       {
@@ -1014,7 +1014,7 @@
     "name": "Plaster Instruments",
     "slug": "plaster-instruments",
     "description": "Wire cutters and pliers, plaster shears, rib shears, plaster spreaders and breakers.",
-    "image": "",
+    "image": "/products/plaster-instruments/R23-104.webp",
     "featured": false,
     "subcategories": [
       {
@@ -1039,7 +1039,7 @@
     "name": "Neurosurgery & Laminectomy",
     "slug": "neurosurgery-and-laminectomy",
     "description": "Nerve and dura hooks, dura dissectors, nerve root and brain retractors, brain spatulas, cervical spine instruments and the Leyla fixation system.",
-    "image": "",
+    "image": "/products/neurosurgery-and-laminectomy/R24-200.webp",
     "featured": false,
     "subcategories": [
       {
@@ -1084,7 +1084,7 @@
     "name": "Intestinal & Rectal",
     "slug": "intestinal-and-rectal",
     "description": "Intestinal and tissue grasping forceps, intestinal, stomach and kidney clamps, anastomosis forceps, rectal specula, anuscopes and gall duct forceps.",
-    "image": "",
+    "image": "/products/intestinal-and-rectal/R25-143.webp",
     "featured": false,
     "subcategories": [
       {
@@ -1144,7 +1144,7 @@
     "name": "Cardiovascular & Aortic",
     "slug": "cardiovascular-and-aortic",
     "description": "Vascular and aortic dilators, vascular and intima spatulas, hooklets and tourniquets.",
-    "image": "",
+    "image": "/products/cardiovascular-and-aortic/R26-106.webp",
     "featured": false,
     "subcategories": [
       {
@@ -1169,7 +1169,7 @@
     "name": "Rib & Thoracic",
     "slug": "rib-and-thoracic",
     "description": "Rib spreaders, sternum spreaders, rib and thoracic retractors, rib shears, rib holding forceps and rib raspatories.",
-    "image": "",
+    "image": "/products/rib-and-thoracic/R27-162.webp",
     "featured": false,
     "subcategories": [
       {
@@ -1204,7 +1204,7 @@
     "name": "Holloware",
     "slug": "holloware",
     "description": "Stainless steel holloware: kidney trays, bowls, dressing jars, instrument trays and boxes, boilers, sterilizing drums and baskets.",
-    "image": "",
+    "image": "/products/holloware/R28-448.webp",
     "featured": false,
     "subcategories": [
       {

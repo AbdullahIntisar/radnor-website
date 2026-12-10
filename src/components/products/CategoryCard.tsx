@@ -14,12 +14,12 @@ export function CategoryCard({ category }: { category: Category }) {
       className="group flex flex-col overflow-hidden rounded-lg border border-line bg-white transition hover:-translate-y-0.5 hover:border-brand/30 hover:shadow-lg"
     >
       {category.image ? (
-        <div className="relative aspect-[4/3] bg-surface">
+        <div className="relative aspect-[4/3] bg-white">
           <ProductImage
             src={category.image}
             alt={`${category.name} — RADNOR`}
             sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-            className="object-cover"
+            className="object-contain p-5 transition-transform duration-300 group-hover:scale-[1.03]"
           />
         </div>
       ) : (

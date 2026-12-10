@@ -1,7 +1,8 @@
-import { MessageCircle, PenLine } from "lucide-react";
+import { PenLine } from "lucide-react";
 import { ButtonLink } from "@/components/common/Button";
 import { Container } from "@/components/common/Container";
 import { whatsappUrl } from "@/lib/whatsapp";
+import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
 
 const steps = [
   {
@@ -42,7 +43,7 @@ export function CustomOrderCTA() {
               rel="noopener noreferrer"
               className="inline-flex h-11 items-center gap-2 rounded-md border border-[#25D366]/50 bg-white px-5 text-sm font-semibold text-[#128C7E] transition-colors hover:bg-[#25D366]/10"
             >
-              <MessageCircle className="size-4" aria-hidden />
+              <WhatsAppIcon className="size-4" />
               Discuss on WhatsApp
             </a>
           </div>

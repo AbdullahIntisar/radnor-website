@@ -27,11 +27,7 @@ export default function AboutPage() {
       <section className="py-16 lg:py-20">
         <Container className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
           <div>
-            <SectionHeading
-              eyebrow={intro.eyebrow}
-              title={intro.title}
-              align="left"
-            />
+            <SectionHeading eyebrow={intro.eyebrow} title={intro.title} align="left" />
             <div className="mt-6 space-y-4 leading-relaxed text-muted">
               {intro.paragraphs.map((p) => (
                 <p key={p}>{p}</p>
@@ -54,9 +50,7 @@ export default function AboutPage() {
                 <dt className="text-xs font-semibold uppercase tracking-[0.2em] text-gold-text">
                   {fact.label}
                 </dt>
-                <dd className="mt-2 text-lg font-semibold text-ink">
-                  {fact.value}
-                </dd>
+                <dd className="mt-2 text-lg font-semibold text-ink">{fact.value}</dd>
               </div>
             ))}
           </dl>
@@ -67,19 +61,13 @@ export default function AboutPage() {
       <section className="py-16 lg:py-20">
         <Container className="grid gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-4">
-            <SectionHeading
-              eyebrow={capabilities.eyebrow}
-              title={capabilities.title}
-              align="left"
-            />
+            <SectionHeading eyebrow={capabilities.eyebrow} title={capabilities.title} align="left" />
           </div>
           <dl className="grid gap-x-10 sm:grid-cols-2 lg:col-span-8">
             {capabilities.items.map((item) => (
               <div key={item.title} className="border-t border-line py-6">
                 <dt className="font-semibold text-ink">{item.title}</dt>
-                <dd className="mt-2 text-sm leading-relaxed text-muted">
-                  {item.text}
-                </dd>
+                <dd className="mt-2 text-sm leading-relaxed text-muted">{item.text}</dd>
               </div>
             ))}
           </dl>
@@ -92,11 +80,7 @@ export default function AboutPage() {
           <SectionHeading
             eyebrow={certifications.eyebrow}
             title={certifications.title}
-            text={
-              certifications.items.length === 0
-                ? certifications.text
-                : undefined
-            }
+            text={certifications.items.length === 0 ? certifications.text : undefined}
             align="left"
           />
           {certifications.items.length > 0 && (
@@ -106,17 +90,9 @@ export default function AboutPage() {
                   key={cert.title}
                   className="flex items-center gap-3 rounded-md border border-line bg-white p-4"
                 >
-                  <FileCheck2
-                    className="size-5 shrink-0 text-brand"
-                    aria-hidden
-                  />
+                  <FileCheck2 className="size-5 shrink-0 text-brand" aria-hidden />
                   {cert.url ? (
-                    <a
-                      href={cert.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="font-semibold text-ink hover:text-brand"
-                    >
+                    <a href={cert.url} target="_blank" rel="noopener noreferrer" className="font-semibold text-ink hover:text-brand">
                       {cert.title}
                     </a>
                   ) : (

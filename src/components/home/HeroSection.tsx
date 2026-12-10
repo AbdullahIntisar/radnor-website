@@ -15,7 +15,7 @@ export function HeroSection() {
         className="pointer-events-none absolute -right-40 -top-40 size-[36rem] rounded-full bg-brand/40 blur-3xl"
       />
 
-      <Container className="relative grid items-center gap-12 py-20 lg:grid-cols-2 lg:py-15">
+      <Container className="relative grid items-center gap-12 py-20 lg:grid-cols-2 lg:py-28">
         <div>
           <p className="mb-5 text-xs font-semibold uppercase tracking-[0.25em] text-gold">
             {eyebrow}
@@ -23,9 +23,7 @@ export function HeroSection() {
           <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-[3.4rem]">
             {title}
           </h1>
-          <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/75">
-            {text}
-          </p>
+          <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/75">{text}</p>
 
           <div className="mt-9 flex flex-wrap gap-3">
             <ButtonLink href="/products" variant="accent" size="lg">
@@ -48,14 +46,8 @@ export function HeroSection() {
 
         {/* Hero visual: replace with a real manufacturing or product photo */}
         <div className="relative">
-          <div
-            aria-hidden
-            className="absolute -left-3 -top-3 size-16 border-l-2 border-t-2 border-gold"
-          />
-          <div
-            aria-hidden
-            className="absolute -bottom-3 -right-3 size-16 border-b-2 border-r-2 border-gold"
-          />
+          <div aria-hidden className="absolute -left-3 -top-3 size-16 border-l-2 border-t-2 border-gold" />
+          <div aria-hidden className="absolute -bottom-3 -right-3 size-16 border-b-2 border-r-2 border-gold" />
           <ImagePlaceholder
             tone="dark"
             label="Hero image: manufacturing or product photography"

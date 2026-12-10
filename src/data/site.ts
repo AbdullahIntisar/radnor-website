@@ -14,8 +14,9 @@ export const siteConfig = {
 
   contact: {
     email: "info@radnor.ae", // PLACEHOLDER
-    phone: "+92 3224472322", // PLACEHOLDER
-    whatsapp: "923224472322", // PLACEHOLDER: digits only, used in wa.me links
+    phone: "+92 334 4455392", // PLACEHOLDER
+    whatsapp: "923344455392", // digits only (country code, no + or spaces), used in wa.me links
+    whatsappDisplay: "+92 334 4455392", // how the WhatsApp number is shown on the page
     address: "Sialkot, Pakistan", // PLACEHOLDER: full address later
   },
 

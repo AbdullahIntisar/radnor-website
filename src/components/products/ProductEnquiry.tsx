@@ -1,11 +1,12 @@
 "use client";
 
 import { useState } from "react";
-import { MessageCircle } from "lucide-react";
+
 import { AddToQuoteButton } from "@/components/quotation/AddToQuoteButton";
 import { QuantityInput } from "@/components/quotation/QuantityInput";
 import { whatsappUrl } from "@/lib/whatsapp";
 import type { ProductListItem } from "@/types/product";
+import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
 
 /** Quantity + Add to Quote box on the product page. Adding opens the quote list drawer. */
 export function ProductEnquiry({ item }: { item: ProductListItem }) {
@@ -28,7 +29,7 @@ export function ProductEnquiry({ item }: { item: ProductListItem }) {
         rel="noopener noreferrer"
         className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-[#128C7E] hover:underline"
       >
-        <MessageCircle className="size-4" aria-hidden />
+        <WhatsAppIcon className="size-4" />
         Ask about this product on WhatsApp
       </a>
     </div>

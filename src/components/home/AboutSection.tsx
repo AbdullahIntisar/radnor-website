@@ -25,10 +25,7 @@ export function AboutSection() {
           </div>
           <ul className="mt-6 space-y-3">
             {points.map((point) => (
-              <li
-                key={point}
-                className="flex items-center gap-3 font-medium text-ink"
-              >
+              <li key={point} className="flex items-center gap-3 font-medium text-ink">
                 <span className="flex size-6 items-center justify-center rounded-full bg-brand/10 text-brand">
                   <Check className="size-3.5" aria-hidden />
                 </span>

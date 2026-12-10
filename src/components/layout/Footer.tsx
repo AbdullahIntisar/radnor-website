@@ -1,8 +1,9 @@
 import NextLink from "next/link";
-import { Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import { Mail, MapPin, Phone } from "lucide-react";
 import { Container } from "@/components/common/Container";
 import { siteConfig } from "@/data/site";
 import { Logo } from "./Logo";
+import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
 
 async function getCopyrightYear() {
   "use cache";
@@ -90,8 +91,8 @@ export async function Footer() {
                 rel="noopener noreferrer"
                 className="flex gap-2.5 transition-colors hover:text-white"
               >
-                <MessageCircle className="mt-0.5 size-4 shrink-0 text-gold" aria-hidden />
-                WhatsApp us
+                <WhatsAppIcon className="mt-0.5 size-4 shrink-0 text-gold" />
+                WhatsApp {siteConfig.contact.whatsappDisplay}
               </a>
             </li>
             <li>

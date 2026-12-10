@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
-import { ClipboardList, FileText, Mail, MessageCircle, Package, Phone } from "lucide-react";
+import { ClipboardList, FileText, Mail, Package, Phone } from "lucide-react";
 import { Breadcrumbs } from "@/components/common/Breadcrumbs";
 import { Container } from "@/components/common/Container";
 import { QuoteRequestForm } from "@/components/quotation/QuoteRequestForm";
 import { siteConfig } from "@/data/site";
 import { whatsappUrl } from "@/lib/whatsapp";
+import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
 
 export const metadata: Metadata = {
   title: "Request a Quote",
@@ -79,8 +80,8 @@ export default function QuotePage() {
             <ul className="mt-4 space-y-3 text-sm">
               <li>
                 <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2.5 text-ink hover:text-brand">
-                  <MessageCircle className="size-4 text-[#128C7E]" aria-hidden />
-                  WhatsApp {phone}
+                  <WhatsAppIcon className="size-4 text-[#128C7E]" />
+                  WhatsApp {siteConfig.contact.whatsappDisplay}
                 </a>
               </li>
               <li>

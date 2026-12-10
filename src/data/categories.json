@@ -1,44 +1,44 @@
 [
   {
-    "id": "cat-diagnostic-instruments",
-    "name": "Diagnostic Instruments",
-    "slug": "diagnostic-instruments",
-    "description": "Percussion hammers, tongue depressors, laryngoscope sets, mallets and examination instruments.",
+    "id": "cat-diagnostics",
+    "name": "Diagnostics",
+    "slug": "diagnostics",
+    "description": "Percussion hammers, tongue depressors, mouth gags, laryngoscope sets, mallets and measuring instruments for examination and diagnosis.",
     "image": "",
     "featured": false,
     "subcategories": [
       {
-        "id": "diagnostic-instruments--percussion-hammers-and-aesthesiometers",
+        "id": "diagnostics--percussion-hammers-and-aesthesiometers",
         "name": "Percussion Hammers & Aesthesiometers",
         "slug": "percussion-hammers-and-aesthesiometers"
       },
       {
-        "id": "diagnostic-instruments--tongue-depressors",
+        "id": "diagnostics--tongue-depressors",
         "name": "Tongue Depressors",
         "slug": "tongue-depressors"
       },
       {
-        "id": "diagnostic-instruments--anaesthesia-instruments-and-tongue-forceps",
+        "id": "diagnostics--anaesthesia-instruments-and-tongue-forceps",
         "name": "Anaesthesia Instruments & Tongue Forceps",
         "slug": "anaesthesia-instruments-and-tongue-forceps"
       },
       {
-        "id": "diagnostic-instruments--preparation-instruments-and-diagnostic-sets",
+        "id": "diagnostics--preparation-instruments-and-diagnostic-sets",
         "name": "Preparation Instruments & Diagnostic Sets",
         "slug": "preparation-instruments-and-diagnostic-sets"
       },
       {
-        "id": "diagnostic-instruments--laryngoscope-sets",
+        "id": "diagnostics--laryngoscope-sets",
         "name": "Laryngoscope Sets",
         "slug": "laryngoscope-sets"
       },
       {
-        "id": "diagnostic-instruments--mallets",
+        "id": "diagnostics--mallets",
         "name": "Mallets",
         "slug": "mallets"
       },
       {
-        "id": "diagnostic-instruments--examination-and-measuring-instruments",
+        "id": "diagnostics--examination-and-measuring-instruments",
         "name": "Examination & Measuring Instruments",
         "slug": "examination-and-measuring-instruments"
       }
@@ -48,44 +48,44 @@
     "id": "cat-scalpels-and-knives",
     "name": "Scalpels & Knives",
     "slug": "scalpels-and-knives",
-    "description": "Scalpel handles, dissecting, amputating, cartilage and autopsy knives, dermatomes and grafting knives.",
+    "description": "Scalpels, scalpel handles, dissecting, amputating, autopsy and skin grafting knives, dermatomes and razor blade holders.",
     "image": "",
     "featured": false,
     "subcategories": [
-      {
-        "id": "scalpels-and-knives--scalpel-handles",
-        "name": "Scalpel Handles",
-        "slug": "scalpel-handles"
-      },
-      {
-        "id": "scalpels-and-knives--scalpels-and-tenotomes",
-        "name": "Scalpels & Tenotomes",
-        "slug": "scalpels-and-tenotomes"
-      },
       {
         "id": "scalpels-and-knives--dissecting-knives",
         "name": "Dissecting Knives",
         "slug": "dissecting-knives"
       },
       {
-        "id": "scalpels-and-knives--amputating-and-cartilage-knives",
-        "name": "Amputating & Cartilage Knives",
-        "slug": "amputating-and-cartilage-knives"
+        "id": "scalpels-and-knives--scalpels-tenotomes-and-resection-knives",
+        "name": "Scalpels, Tenotomes & Resection Knives",
+        "slug": "scalpels-tenotomes-and-resection-knives"
       },
       {
-        "id": "scalpels-and-knives--autopsy-and-post-mortem-knives",
-        "name": "Autopsy & Post-Mortem Knives",
-        "slug": "autopsy-and-post-mortem-knives"
+        "id": "scalpels-and-knives--amputating-cartilage-and-autopsy-knives",
+        "name": "Amputating, Cartilage & Autopsy Knives",
+        "slug": "amputating-cartilage-and-autopsy-knives"
       },
       {
-        "id": "scalpels-and-knives--cone-tonsil-and-trigeminal-knives",
-        "name": "Cone, Tonsil & Trigeminal Knives",
-        "slug": "cone-tonsil-and-trigeminal-knives"
+        "id": "scalpels-and-knives--cone-myomatome-trigeminal-and-tonsil-knives",
+        "name": "Cone, Myomatome, Trigeminal & Tonsil Knives",
+        "slug": "cone-myomatome-trigeminal-and-tonsil-knives"
       },
       {
-        "id": "scalpels-and-knives--dura-knives-and-comedone-extractors",
-        "name": "Dura Knives & Comedone Extractors",
-        "slug": "dura-knives-and-comedone-extractors"
+        "id": "scalpels-and-knives--scalpels-dura-knives-and-comedone-extractors",
+        "name": "Scalpels, Dura Knives & Comedone Extractors",
+        "slug": "scalpels-dura-knives-and-comedone-extractors"
+      },
+      {
+        "id": "scalpels-and-knives--scalpel-handles",
+        "name": "Scalpel Handles",
+        "slug": "scalpel-handles"
+      },
+      {
+        "id": "scalpels-and-knives--autopsy-post-mortem-and-brain-knives",
+        "name": "Autopsy, Post Mortem & Brain Knives",
+        "slug": "autopsy-post-mortem-and-brain-knives"
       },
       {
         "id": "scalpels-and-knives--razor-blade-holders-and-breakers",
@@ -98,6 +98,11 @@
         "slug": "dermatomes"
       },
       {
+        "id": "scalpels-and-knives--gum-phalangeal-and-skin-grafting-knives",
+        "name": "Gum, Phalangeal & Skin Grafting Knives",
+        "slug": "gum-phalangeal-and-skin-grafting-knives"
+      },
+      {
         "id": "scalpels-and-knives--skin-grafting-knives",
         "name": "Skin Grafting Knives",
         "slug": "skin-grafting-knives"
@@ -108,7 +113,7 @@
     "id": "cat-probes-and-applicators",
     "name": "Probes & Applicators",
     "slug": "probes-and-applicators",
-    "description": "Probes, spatulas, cotton applicators, clip applying forceps, Redon needles and vein strippers.",
+    "description": "Probes, cotton applicators, clip applying forceps, Redon guide needles and vein strippers.",
     "image": "",
     "featured": false,
     "subcategories": [
@@ -118,9 +123,14 @@
         "slug": "probes"
       },
       {
-        "id": "probes-and-applicators--spatulas-and-cotton-applicators",
-        "name": "Spatulas & Cotton Applicators",
-        "slug": "spatulas-and-cotton-applicators"
+        "id": "probes-and-applicators--probes-spatulas-and-cotton-applicators",
+        "name": "Probes, Spatulas & Cotton Applicators",
+        "slug": "probes-spatulas-and-cotton-applicators"
+      },
+      {
+        "id": "probes-and-applicators--cotton-applicators",
+        "name": "Cotton Applicators",
+        "slug": "cotton-applicators"
       },
       {
         "id": "probes-and-applicators--clip-applying-forceps",
@@ -143,10 +153,15 @@
     "id": "cat-anaesthesia-and-suction",
     "name": "Anaesthesia & Suction",
     "slug": "anaesthesia-and-suction",
-    "description": "Suction tubes and cannulas, combined suction-irrigation instruments and aspiration curettes.",
+    "description": "Suction tubes and cannulas, combined suction and irrigation cannulas and vacuum curettes for aspiration lipectomy.",
     "image": "",
     "featured": false,
     "subcategories": [
+      {
+        "id": "anaesthesia-and-suction--vacuum-curettes-for-aspiration-lipectomy",
+        "name": "Vacuum Curettes for Aspiration Lipectomy",
+        "slug": "vacuum-curettes-for-aspiration-lipectomy"
+      },
       {
         "id": "anaesthesia-and-suction--suction-instruments",
         "name": "Suction Instruments",
@@ -156,11 +171,6 @@
         "id": "anaesthesia-and-suction--suction-and-irrigation-cannulas",
         "name": "Suction & Irrigation Cannulas",
         "slug": "suction-and-irrigation-cannulas"
-      },
-      {
-        "id": "anaesthesia-and-suction--aspiration-lipectomy-curettes",
-        "name": "Aspiration Lipectomy Curettes",
-        "slug": "aspiration-lipectomy-curettes"
       }
     ]
   },
@@ -168,24 +178,29 @@
     "id": "cat-dissecting-and-tissue-forceps",
     "name": "Dissecting & Tissue Forceps",
     "slug": "dissecting-and-tissue-forceps",
-    "description": "Dissecting, tissue, micro, DeBakey, bayonet and tungsten carbide forceps.",
+    "description": "Dissecting, tissue, micro, bayonet, splinter and DeBakey forceps, including versions with tungsten carbide inserts.",
     "image": "",
     "featured": true,
     "subcategories": [
       {
-        "id": "dissecting-and-tissue-forceps--micro-and-jeweller-forceps",
-        "name": "Micro & Jeweller Forceps",
-        "slug": "micro-and-jeweller-forceps"
+        "id": "dissecting-and-tissue-forceps--jeweller-type-micro-forceps",
+        "name": "Jeweller Type Micro Forceps",
+        "slug": "jeweller-type-micro-forceps"
       },
       {
-        "id": "dissecting-and-tissue-forceps--ligature-forceps",
-        "name": "Ligature Forceps",
-        "slug": "ligature-forceps"
+        "id": "dissecting-and-tissue-forceps--ligature-and-micro-forceps-light-patterns",
+        "name": "Ligature & Micro Forceps (Light Patterns)",
+        "slug": "ligature-and-micro-forceps-light-patterns"
       },
       {
-        "id": "dissecting-and-tissue-forceps--dissecting-forceps",
-        "name": "Dissecting Forceps",
-        "slug": "dissecting-forceps"
+        "id": "dissecting-and-tissue-forceps--tissue-and-tumour-grasping-forceps",
+        "name": "Tissue & Tumour Grasping Forceps",
+        "slug": "tissue-and-tumour-grasping-forceps"
+      },
+      {
+        "id": "dissecting-and-tissue-forceps--delicate-microscopic-and-sterilizing-forceps",
+        "name": "Delicate, Microscopic & Sterilizing Forceps",
+        "slug": "delicate-microscopic-and-sterilizing-forceps"
       },
       {
         "id": "dissecting-and-tissue-forceps--delicate-dissecting-forceps",
@@ -193,14 +208,9 @@
         "slug": "delicate-dissecting-forceps"
       },
       {
-        "id": "dissecting-and-tissue-forceps--tissue-forceps",
-        "name": "Tissue Forceps",
-        "slug": "tissue-forceps"
-      },
-      {
-        "id": "dissecting-and-tissue-forceps--tissue-and-tumour-grasping-forceps",
-        "name": "Tissue & Tumour Grasping Forceps",
-        "slug": "tissue-and-tumour-grasping-forceps"
+        "id": "dissecting-and-tissue-forceps--dissecting-forceps",
+        "name": "Dissecting Forceps",
+        "slug": "dissecting-forceps"
       },
       {
         "id": "dissecting-and-tissue-forceps--debakey-forceps",
@@ -213,14 +223,34 @@
         "slug": "bayonet-forceps"
       },
       {
+        "id": "dissecting-and-tissue-forceps--delicate-tissue-forceps",
+        "name": "Delicate Tissue Forceps",
+        "slug": "delicate-tissue-forceps"
+      },
+      {
+        "id": "dissecting-and-tissue-forceps--tissue-forceps",
+        "name": "Tissue Forceps",
+        "slug": "tissue-forceps"
+      },
+      {
+        "id": "dissecting-and-tissue-forceps--tissue-and-lung-dissecting-forceps",
+        "name": "Tissue & Lung Dissecting Forceps",
+        "slug": "tissue-and-lung-dissecting-forceps"
+      },
+      {
         "id": "dissecting-and-tissue-forceps--splinter-and-cilia-forceps",
         "name": "Splinter & Cilia Forceps",
         "slug": "splinter-and-cilia-forceps"
       },
       {
-        "id": "dissecting-and-tissue-forceps--tungsten-carbide-forceps",
-        "name": "Tungsten Carbide Forceps",
-        "slug": "tungsten-carbide-forceps"
+        "id": "dissecting-and-tissue-forceps--tungsten-carbide-dissecting-forceps",
+        "name": "Tungsten Carbide Dissecting Forceps",
+        "slug": "tungsten-carbide-dissecting-forceps"
+      },
+      {
+        "id": "dissecting-and-tissue-forceps--tungsten-carbide-tissue-forceps",
+        "name": "Tungsten Carbide Tissue Forceps",
+        "slug": "tungsten-carbide-tissue-forceps"
       }
     ]
   },
@@ -228,14 +258,14 @@
     "id": "cat-scissors",
     "name": "Scissors",
     "slug": "scissors",
-    "description": "Operating, dissecting, delicate, vascular, gynaecology, ligature and bandage scissors, including TC and Super-Cut.",
+    "description": "Operating, dissecting, delicate, vessel, ligature, bandage and wire scissors, with tungsten carbide and Super-Cut versions.",
     "image": "",
     "featured": true,
     "subcategories": [
       {
-        "id": "scissors--operating-scissors",
-        "name": "Operating Scissors",
-        "slug": "operating-scissors"
+        "id": "scissors--delicate-scissors",
+        "name": "Delicate Scissors",
+        "slug": "delicate-scissors"
       },
       {
         "id": "scissors--dissecting-scissors",
@@ -243,9 +273,14 @@
         "slug": "dissecting-scissors"
       },
       {
-        "id": "scissors--delicate-scissors",
-        "name": "Delicate Scissors",
-        "slug": "delicate-scissors"
+        "id": "scissors--operating-and-gynaecology-scissors",
+        "name": "Operating & Gynaecology Scissors",
+        "slug": "operating-and-gynaecology-scissors"
+      },
+      {
+        "id": "scissors--vessel-scissors",
+        "name": "Vessel Scissors",
+        "slug": "vessel-scissors"
       },
       {
         "id": "scissors--surgical-scissors",
@@ -253,14 +288,9 @@
         "slug": "surgical-scissors"
       },
       {
-        "id": "scissors--vessel-and-cardiovascular-scissors",
-        "name": "Vessel & Cardiovascular Scissors",
-        "slug": "vessel-and-cardiovascular-scissors"
-      },
-      {
-        "id": "scissors--gynaecology-scissors",
-        "name": "Gynaecology Scissors",
-        "slug": "gynaecology-scissors"
+        "id": "scissors--cardiovascular-and-neurosurgery-scissors",
+        "name": "Cardiovascular & Neurosurgery Scissors",
+        "slug": "cardiovascular-and-neurosurgery-scissors"
       },
       {
         "id": "scissors--nasal-and-tonsil-scissors",
@@ -288,9 +318,19 @@
         "slug": "bandage-cloth-and-plaster-scissors"
       },
       {
-        "id": "scissors--tungsten-carbide-scissors",
-        "name": "Tungsten Carbide Scissors",
-        "slug": "tungsten-carbide-scissors"
+        "id": "scissors--tungsten-carbide-surgical-scissors",
+        "name": "Tungsten Carbide Surgical Scissors",
+        "slug": "tungsten-carbide-surgical-scissors"
+      },
+      {
+        "id": "scissors--tungsten-carbide-dissecting-scissors",
+        "name": "Tungsten Carbide Dissecting Scissors",
+        "slug": "tungsten-carbide-dissecting-scissors"
+      },
+      {
+        "id": "scissors--tungsten-carbide-gynaecology-and-vascular-scissors",
+        "name": "Tungsten Carbide Gynaecology & Vascular Scissors",
+        "slug": "tungsten-carbide-gynaecology-and-vascular-scissors"
       },
       {
         "id": "scissors--super-cut-scissors",
@@ -303,7 +343,7 @@
     "id": "cat-haemostatic-forceps",
     "name": "Haemostatic Forceps",
     "slug": "haemostatic-forceps",
-    "description": "Haemostatic, delicate, tonsil, ligature, peritoneum and hysterectomy forceps and tubing clamps.",
+    "description": "Haemostatic, delicate haemostatic, ligature, peritoneum and hysterectomy forceps, vaginal clamps and tubing clamps.",
     "image": "",
     "featured": true,
     "subcategories": [
@@ -318,9 +358,9 @@
         "slug": "delicate-haemostatic-forceps"
       },
       {
-        "id": "haemostatic-forceps--tonsil-and-special-pattern-forceps",
-        "name": "Tonsil & Special Pattern Forceps",
-        "slug": "tonsil-and-special-pattern-forceps"
+        "id": "haemostatic-forceps--special-pattern-and-tonsil-forceps",
+        "name": "Special Pattern & Tonsil Forceps",
+        "slug": "special-pattern-and-tonsil-forceps"
       },
       {
         "id": "haemostatic-forceps--dissecting-and-ligature-forceps",
@@ -348,7 +388,7 @@
     "id": "cat-needle-holders",
     "name": "Needle Holders",
     "slug": "needle-holders",
-    "description": "Standard and tungsten carbide insert needle holders in all common patterns.",
+    "description": "Needle holders in standard patterns and with tungsten carbide inserts, in a full range of lengths.",
     "image": "",
     "featured": true,
     "subcategories": [
@@ -365,95 +405,105 @@
     ]
   },
   {
-    "id": "cat-atraumatic-vascular-clamps",
-    "name": "Atraumatic Vascular Clamps",
-    "slug": "atraumatic-vascular-clamps",
-    "description": "DeBakey pattern bulldog, anastomosis, vena cava, aortic, aneurysm and multi-purpose clamps.",
+    "id": "cat-atraumatic-debakey-clamps",
+    "name": "Atraumatic DeBakey Clamps",
+    "slug": "atraumatic-debakey-clamps",
+    "description": "Atraumatic DeBakey clamps: bulldog, anastomosis, vena cava, aorta, aneurysm, peripheral vascular and multi-purpose clamps.",
     "image": "",
     "featured": false,
     "subcategories": [
       {
-        "id": "atraumatic-vascular-clamps--bulldog-clamps",
+        "id": "atraumatic-debakey-clamps--bulldog-clamps",
         "name": "Bulldog Clamps",
         "slug": "bulldog-clamps"
       },
       {
-        "id": "atraumatic-vascular-clamps--anastomosis-clamps",
+        "id": "atraumatic-debakey-clamps--neonatal-and-paediatric-clamps",
+        "name": "Neonatal & Paediatric Clamps",
+        "slug": "neonatal-and-paediatric-clamps"
+      },
+      {
+        "id": "atraumatic-debakey-clamps--atraumatic-haemostatic-forceps",
+        "name": "Atraumatic Haemostatic Forceps",
+        "slug": "atraumatic-haemostatic-forceps"
+      },
+      {
+        "id": "atraumatic-debakey-clamps--anastomosis-clamps",
         "name": "Anastomosis Clamps",
         "slug": "anastomosis-clamps"
       },
       {
-        "id": "atraumatic-vascular-clamps--multi-purpose-clamps",
-        "name": "Multi-Purpose Clamps",
-        "slug": "multi-purpose-clamps"
-      },
-      {
-        "id": "atraumatic-vascular-clamps--vena-cava-clamps",
+        "id": "atraumatic-debakey-clamps--vena-cava-clamps",
         "name": "Vena Cava Clamps",
         "slug": "vena-cava-clamps"
       },
       {
-        "id": "atraumatic-vascular-clamps--aortic-clamps",
-        "name": "Aortic Clamps",
-        "slug": "aortic-clamps"
+        "id": "atraumatic-debakey-clamps--multi-purpose-clamps",
+        "name": "Multi-Purpose Clamps",
+        "slug": "multi-purpose-clamps"
       },
       {
-        "id": "atraumatic-vascular-clamps--aneurysm-clamps",
-        "name": "Aneurysm Clamps",
-        "slug": "aneurysm-clamps"
+        "id": "atraumatic-debakey-clamps--peripheral-vascular-clamps",
+        "name": "Peripheral Vascular Clamps",
+        "slug": "peripheral-vascular-clamps"
       },
       {
-        "id": "atraumatic-vascular-clamps--peripheral-and-carotid-clamps",
-        "name": "Peripheral & Carotid Clamps",
-        "slug": "peripheral-and-carotid-clamps"
+        "id": "atraumatic-debakey-clamps--aorta-and-aneurysm-clamps",
+        "name": "Aorta & Aneurysm Clamps",
+        "slug": "aorta-and-aneurysm-clamps"
       },
       {
-        "id": "atraumatic-vascular-clamps--non-atraumatic-haemostatic-forceps",
-        "name": "Non-Atraumatic Haemostatic Forceps",
-        "slug": "non-atraumatic-haemostatic-forceps"
+        "id": "atraumatic-debakey-clamps--aorta-anastomosis-clamps",
+        "name": "Aorta Anastomosis Clamps",
+        "slug": "aorta-anastomosis-clamps"
       },
       {
-        "id": "atraumatic-vascular-clamps--bronchus-forceps",
+        "id": "atraumatic-debakey-clamps--vascular-and-carotid-clamps",
+        "name": "Vascular & Carotid Clamps",
+        "slug": "vascular-and-carotid-clamps"
+      },
+      {
+        "id": "atraumatic-debakey-clamps--bronchus-forceps",
         "name": "Bronchus Forceps",
         "slug": "bronchus-forceps"
       },
       {
-        "id": "atraumatic-vascular-clamps--ultra-light-dissecting-forceps",
-        "name": "Ultra-Light Dissecting Forceps",
-        "slug": "ultra-light-dissecting-forceps"
+        "id": "atraumatic-debakey-clamps--atraumatic-dissecting-forceps",
+        "name": "Atraumatic Dissecting Forceps",
+        "slug": "atraumatic-dissecting-forceps"
       },
       {
-        "id": "atraumatic-vascular-clamps--vessel-clips",
-        "name": "Vessel Clips",
-        "slug": "vessel-clips"
+        "id": "atraumatic-debakey-clamps--vessel-clips-and-bulldog-clamps",
+        "name": "Vessel Clips & Bulldog Clamps",
+        "slug": "vessel-clips-and-bulldog-clamps"
       }
     ]
   },
   {
-    "id": "cat-dressing-and-polypus-forceps",
-    "name": "Dressing & Polypus Forceps",
-    "slug": "dressing-and-polypus-forceps",
-    "description": "Sponge and dressing forceps, organ grasping forceps, towel clamps and tendon seizing forceps.",
+    "id": "cat-dressing-and-sponge-forceps",
+    "name": "Dressing & Sponge Forceps",
+    "slug": "dressing-and-sponge-forceps",
+    "description": "Sponge and dressing forceps, organ and tissue grasping forceps, towel clamps and tendon seizing forceps.",
     "image": "",
     "featured": false,
     "subcategories": [
       {
-        "id": "dressing-and-polypus-forceps--sponge-and-dressing-forceps",
+        "id": "dressing-and-sponge-forceps--sponge-and-dressing-forceps",
         "name": "Sponge & Dressing Forceps",
         "slug": "sponge-and-dressing-forceps"
       },
       {
-        "id": "dressing-and-polypus-forceps--organ-and-tissue-grasping-forceps",
+        "id": "dressing-and-sponge-forceps--organ-and-tissue-grasping-forceps",
         "name": "Organ & Tissue Grasping Forceps",
         "slug": "organ-and-tissue-grasping-forceps"
       },
       {
-        "id": "dressing-and-polypus-forceps--towel-clamps",
+        "id": "dressing-and-sponge-forceps--towel-clamps",
         "name": "Towel Clamps",
         "slug": "towel-clamps"
       },
       {
-        "id": "dressing-and-polypus-forceps--tendon-seizing-forceps",
+        "id": "dressing-and-sponge-forceps--tendon-seizing-forceps",
         "name": "Tendon Seizing Forceps",
         "slug": "tendon-seizing-forceps"
       }
@@ -463,19 +513,24 @@
     "id": "cat-micro-instruments",
     "name": "Micro Instruments",
     "slug": "micro-instruments",
-    "description": "Micro scissors, forceps, hooks, needle holders and eye instruments for microsurgery.",
+    "description": "Micro spring scissors, micro forceps, micro needle holders and micro eye instruments for fine and microsurgical work.",
     "image": "",
     "featured": false,
     "subcategories": [
       {
-        "id": "micro-instruments--micro-scissors",
-        "name": "Micro Scissors",
-        "slug": "micro-scissors"
+        "id": "micro-instruments--micro-spring-scissors",
+        "name": "Micro Spring Scissors",
+        "slug": "micro-spring-scissors"
       },
       {
-        "id": "micro-instruments--micro-eye-scissors",
-        "name": "Micro Eye Scissors",
-        "slug": "micro-eye-scissors"
+        "id": "micro-instruments--micro-eye-instruments",
+        "name": "Micro Eye Instruments",
+        "slug": "micro-eye-instruments"
+      },
+      {
+        "id": "micro-instruments--micro-scissors-and-forceps",
+        "name": "Micro Scissors & Forceps",
+        "slug": "micro-scissors-and-forceps"
       },
       {
         "id": "micro-instruments--micro-forceps",
@@ -483,24 +538,9 @@
         "slug": "micro-forceps"
       },
       {
-        "id": "micro-instruments--micro-eye-forceps",
-        "name": "Micro Eye Forceps",
-        "slug": "micro-eye-forceps"
-      },
-      {
-        "id": "micro-instruments--micro-hooks-and-eye-retractors",
-        "name": "Micro Hooks & Eye Retractors",
-        "slug": "micro-hooks-and-eye-retractors"
-      },
-      {
-        "id": "micro-instruments--lacrimal-probes-and-eye-specula",
-        "name": "Lacrimal Probes & Eye Specula",
-        "slug": "lacrimal-probes-and-eye-specula"
-      },
-      {
-        "id": "micro-instruments--micro-retractors",
-        "name": "Micro Retractors",
-        "slug": "micro-retractors"
+        "id": "micro-instruments--micro-self-retaining-retractors",
+        "name": "Micro Self-Retaining Retractors",
+        "slug": "micro-self-retaining-retractors"
       },
       {
         "id": "micro-instruments--micro-needle-holders",
@@ -513,7 +553,7 @@
     "id": "cat-ent-instruments",
     "name": "ENT Instruments",
     "slug": "ent-instruments",
-    "description": "Ear, nose and throat instruments: specula, curettes, forceps, elevators, rasps, mouth gags and mirrors.",
+    "description": "Ear, nose and throat instruments: specula, curettes, ear and nasal forceps, septum elevators, rasps, mouth gags, laryngeal mirrors and tonsil instruments.",
     "image": "",
     "featured": false,
     "subcategories": [
@@ -523,9 +563,14 @@
         "slug": "ear-specula"
       },
       {
-        "id": "ent-instruments--ear-curettes-and-hooks",
-        "name": "Ear Curettes & Hooks",
-        "slug": "ear-curettes-and-hooks"
+        "id": "ent-instruments--ear-curettes-and-sharp-spoons",
+        "name": "Ear Curettes & Sharp Spoons",
+        "slug": "ear-curettes-and-sharp-spoons"
+      },
+      {
+        "id": "ent-instruments--ear-loops-and-hooks",
+        "name": "Ear Loops & Hooks",
+        "slug": "ear-loops-and-hooks"
       },
       {
         "id": "ent-instruments--paracentesis-needles",
@@ -543,19 +588,34 @@
         "slug": "micro-ear-instruments"
       },
       {
+        "id": "ent-instruments--ent-bone-rongeurs",
+        "name": "ENT Bone Rongeurs",
+        "slug": "ent-bone-rongeurs"
+      },
+      {
         "id": "ent-instruments--nasal-specula",
         "name": "Nasal Specula",
         "slug": "nasal-specula"
       },
       {
-        "id": "ent-instruments--nasal-forceps",
-        "name": "Nasal Forceps",
-        "slug": "nasal-forceps"
+        "id": "ent-instruments--nasal-and-septum-forceps",
+        "name": "Nasal & Septum Forceps",
+        "slug": "nasal-and-septum-forceps"
       },
       {
-        "id": "ent-instruments--septum-elevators-and-forceps",
-        "name": "Septum Elevators & Forceps",
-        "slug": "septum-elevators-and-forceps"
+        "id": "ent-instruments--nasal-cutting-forceps",
+        "name": "Nasal Cutting Forceps",
+        "slug": "nasal-cutting-forceps"
+      },
+      {
+        "id": "ent-instruments--tonsil-instruments",
+        "name": "Tonsil Instruments",
+        "slug": "tonsil-instruments"
+      },
+      {
+        "id": "ent-instruments--septum-and-periosteal-elevators",
+        "name": "Septum & Periosteal Elevators",
+        "slug": "septum-and-periosteal-elevators"
       },
       {
         "id": "ent-instruments--nasal-rasps",
@@ -563,24 +623,14 @@
         "slug": "nasal-rasps"
       },
       {
-        "id": "ent-instruments--bone-rongeurs",
-        "name": "Bone Rongeurs",
-        "slug": "bone-rongeurs"
-      },
-      {
         "id": "ent-instruments--adenoid-curettes",
         "name": "Adenoid Curettes",
         "slug": "adenoid-curettes"
       },
       {
-        "id": "ent-instruments--tonsil-instruments-and-snares",
-        "name": "Tonsil Instruments & Snares",
-        "slug": "tonsil-instruments-and-snares"
-      },
-      {
-        "id": "ent-instruments--mouth-gags-and-cheek-retractors",
-        "name": "Mouth Gags & Cheek Retractors",
-        "slug": "mouth-gags-and-cheek-retractors"
+        "id": "ent-instruments--mouth-gags-and-retractors",
+        "name": "Mouth Gags & Retractors",
+        "slug": "mouth-gags-and-retractors"
       },
       {
         "id": "ent-instruments--laryngeal-mirrors",
@@ -588,9 +638,9 @@
         "slug": "laryngeal-mirrors"
       },
       {
-        "id": "ent-instruments--laryngo-bronchoscopy-instruments",
-        "name": "Laryngo-Bronchoscopy Instruments",
-        "slug": "laryngo-bronchoscopy-instruments"
+        "id": "ent-instruments--laryngo-broncho-oesophagoscopy-instruments",
+        "name": "Laryngo-Broncho-Oesophagoscopy Instruments",
+        "slug": "laryngo-broncho-oesophagoscopy-instruments"
       },
       {
         "id": "ent-instruments--cleft-palate-instruments",
@@ -608,7 +658,7 @@
     "id": "cat-trocars",
     "name": "Trocars",
     "slug": "trocars",
-    "description": "Trocars and cannulas in standard sizes.",
+    "description": "Trocars and antrum trocars for puncture and drainage.",
     "image": "",
     "featured": false,
     "subcategories": [
@@ -623,7 +673,7 @@
     "id": "cat-suture-instruments",
     "name": "Suture Instruments",
     "slug": "suture-instruments",
-    "description": "Reverdin needles, ligature needles and guiding probes.",
+    "description": "Reverdin and ligature needles and guiding probes for suturing.",
     "image": "",
     "featured": false,
     "subcategories": [
@@ -645,77 +695,82 @@
     ]
   },
   {
-    "id": "cat-orthopaedic-instruments",
-    "name": "Orthopaedic Instruments",
-    "slug": "orthopaedic-instruments",
-    "description": "Bone rongeurs, punches, saws, drills, levers, raspatories, curettes, bone holding forceps and osteotomes.",
+    "id": "cat-bone-surgery-and-orthopaedics",
+    "name": "Bone Surgery & Orthopaedics",
+    "slug": "bone-surgery-and-orthopaedics",
+    "description": "Bone punches and rongeurs, saws, hand drills, bone levers, raspatories, bone curettes, bone holding forceps, osteotomes, chisels and gouges.",
     "image": "",
     "featured": true,
     "subcategories": [
       {
-        "id": "orthopaedic-instruments--bone-rongeurs-and-punches",
-        "name": "Bone Rongeurs & Punches",
-        "slug": "bone-rongeurs-and-punches"
+        "id": "bone-surgery-and-orthopaedics--bone-punches",
+        "name": "Bone Punches",
+        "slug": "bone-punches"
       },
       {
-        "id": "orthopaedic-instruments--cranial-rongeurs",
-        "name": "Cranial Rongeurs",
-        "slug": "cranial-rongeurs"
+        "id": "bone-surgery-and-orthopaedics--bone-rongeurs",
+        "name": "Bone Rongeurs",
+        "slug": "bone-rongeurs"
       },
       {
-        "id": "orthopaedic-instruments--amputation-and-wire-saws",
-        "name": "Amputation & Wire Saws",
-        "slug": "amputation-and-wire-saws"
+        "id": "bone-surgery-and-orthopaedics--amputation-saws",
+        "name": "Amputation Saws",
+        "slug": "amputation-saws"
       },
       {
-        "id": "orthopaedic-instruments--skull-traction-tongs",
+        "id": "bone-surgery-and-orthopaedics--wire-saws-and-conductors",
+        "name": "Wire Saws & Conductors",
+        "slug": "wire-saws-and-conductors"
+      },
+      {
+        "id": "bone-surgery-and-orthopaedics--skull-traction-tongs",
         "name": "Skull Traction Tongs",
         "slug": "skull-traction-tongs"
       },
       {
-        "id": "orthopaedic-instruments--bone-hand-drills",
+        "id": "bone-surgery-and-orthopaedics--clips-and-applying-forceps",
+        "name": "Clips & Applying Forceps",
+        "slug": "clips-and-applying-forceps"
+      },
+      {
+        "id": "bone-surgery-and-orthopaedics--bone-hand-drills",
         "name": "Bone Hand Drills",
         "slug": "bone-hand-drills"
       },
       {
-        "id": "orthopaedic-instruments--elevators-and-bone-levers",
-        "name": "Elevators & Bone Levers",
-        "slug": "elevators-and-bone-levers"
+        "id": "bone-surgery-and-orthopaedics--bone-levers-and-elevators",
+        "name": "Bone Levers & Elevators",
+        "slug": "bone-levers-and-elevators"
       },
       {
-        "id": "orthopaedic-instruments--raspatories",
+        "id": "bone-surgery-and-orthopaedics--raspatories",
         "name": "Raspatories",
         "slug": "raspatories"
       },
       {
-        "id": "orthopaedic-instruments--bone-curettes",
+        "id": "bone-surgery-and-orthopaedics--bone-curettes",
         "name": "Bone Curettes",
         "slug": "bone-curettes"
       },
       {
-        "id": "orthopaedic-instruments--tendon-instruments",
-        "name": "Tendon Instruments",
-        "slug": "tendon-instruments"
+        "id": "bone-surgery-and-orthopaedics--tendon-forceps",
+        "name": "Tendon Forceps",
+        "slug": "tendon-forceps"
       },
       {
-        "id": "orthopaedic-instruments--bone-holding-and-repositioning-forceps",
+        "id": "bone-surgery-and-orthopaedics--bone-holding-and-repositioning-forceps",
         "name": "Bone Holding & Repositioning Forceps",
         "slug": "bone-holding-and-repositioning-forceps"
       },
       {
-        "id": "orthopaedic-instruments--meniscus-and-cartilage-forceps",
+        "id": "bone-surgery-and-orthopaedics--meniscus-and-cartilage-forceps",
         "name": "Meniscus & Cartilage Forceps",
         "slug": "meniscus-and-cartilage-forceps"
       },
       {
-        "id": "orthopaedic-instruments--osteotomes-chisels-and-gouges",
+        "id": "bone-surgery-and-orthopaedics--osteotomes-chisels-and-gouges",
         "name": "Osteotomes, Chisels & Gouges",
         "slug": "osteotomes-chisels-and-gouges"
-      },
-      {
-        "id": "orthopaedic-instruments--clips-and-applying-forceps",
-        "name": "Clips & Applying Forceps",
-        "slug": "clips-and-applying-forceps"
       }
     ]
   },
@@ -723,24 +778,34 @@
     "id": "cat-hand-held-retractors",
     "name": "Hand Held Retractors",
     "slug": "hand-held-retractors",
-    "description": "Wound, skin, vein, bone, deep surgery and abdominal retractors, spatulas and hooklets.",
+    "description": "Hand held wound, vein, bone, deep surgery and abdominal retractors, hooklets and intestinal spatulas.",
     "image": "",
     "featured": true,
     "subcategories": [
       {
-        "id": "hand-held-retractors--wound-and-skin-retractors",
-        "name": "Wound & Skin Retractors",
-        "slug": "wound-and-skin-retractors"
+        "id": "hand-held-retractors--fine-wound-dura-and-skin-retractors",
+        "name": "Fine Wound, Dura & Skin Retractors",
+        "slug": "fine-wound-dura-and-skin-retractors"
       },
       {
-        "id": "hand-held-retractors--tracheal-retractors",
-        "name": "Tracheal Retractors",
-        "slug": "tracheal-retractors"
+        "id": "hand-held-retractors--wound-and-tracheal-retractors",
+        "name": "Wound & Tracheal Retractors",
+        "slug": "wound-and-tracheal-retractors"
       },
       {
-        "id": "hand-held-retractors--vein-retractors",
-        "name": "Vein Retractors",
-        "slug": "vein-retractors"
+        "id": "hand-held-retractors--retractors-with-triangle-handle",
+        "name": "Retractors with Triangle Handle",
+        "slug": "retractors-with-triangle-handle"
+      },
+      {
+        "id": "hand-held-retractors--wound-retractors",
+        "name": "Wound Retractors",
+        "slug": "wound-retractors"
+      },
+      {
+        "id": "hand-held-retractors--wound-and-vein-retractors",
+        "name": "Wound & Vein Retractors",
+        "slug": "wound-and-vein-retractors"
       },
       {
         "id": "hand-held-retractors--bone-retractors",
@@ -753,74 +818,59 @@
         "slug": "deep-surgery-retractors"
       },
       {
-        "id": "hand-held-retractors--abdominal-retractors",
-        "name": "Abdominal Retractors",
-        "slug": "abdominal-retractors"
-      },
-      {
         "id": "hand-held-retractors--atrium-retractors",
         "name": "Atrium Retractors",
         "slug": "atrium-retractors"
       },
       {
-        "id": "hand-held-retractors--pelvis-retractors",
-        "name": "Pelvis Retractors",
-        "slug": "pelvis-retractors"
+        "id": "hand-held-retractors--abdominal-retractors",
+        "name": "Abdominal Retractors",
+        "slug": "abdominal-retractors"
       },
       {
         "id": "hand-held-retractors--abdominal-and-intestinal-spatulas",
         "name": "Abdominal & Intestinal Spatulas",
         "slug": "abdominal-and-intestinal-spatulas"
-      },
-      {
-        "id": "hand-held-retractors--hooklets",
-        "name": "Hooklets",
-        "slug": "hooklets"
       }
     ]
   },
   {
-    "id": "cat-self-retaining-retractors",
-    "name": "Self-Retaining Retractors",
-    "slug": "self-retaining-retractors",
-    "description": "Self-retaining, laminectomy, abdominal and cervical spine retractors and wound spreaders.",
+    "id": "cat-self-retaining-and-abdominal-retractors",
+    "name": "Self-Retaining & Abdominal Retractors",
+    "slug": "self-retaining-and-abdominal-retractors",
+    "description": "Self-retaining, abdominal, laminectomy and cervical spine retractors, wound spreaders and lamina spreaders.",
     "image": "",
     "featured": false,
     "subcategories": [
       {
-        "id": "self-retaining-retractors--self-retaining-retractors",
+        "id": "self-retaining-and-abdominal-retractors--self-retaining-retractors",
         "name": "Self-Retaining Retractors",
         "slug": "self-retaining-retractors"
       },
       {
-        "id": "self-retaining-retractors--laminectomy-retractors",
-        "name": "Laminectomy Retractors",
-        "slug": "laminectomy-retractors"
+        "id": "self-retaining-and-abdominal-retractors--laminectomy-retractors-and-spreaders",
+        "name": "Laminectomy Retractors & Spreaders",
+        "slug": "laminectomy-retractors-and-spreaders"
       },
       {
-        "id": "self-retaining-retractors--lamina-spreaders",
-        "name": "Lamina Spreaders",
-        "slug": "lamina-spreaders"
+        "id": "self-retaining-and-abdominal-retractors--special-retractors",
+        "name": "Special Retractors",
+        "slug": "special-retractors"
       },
       {
-        "id": "self-retaining-retractors--wound-spreaders",
+        "id": "self-retaining-and-abdominal-retractors--self-retaining-abdominal-retractors",
+        "name": "Self-Retaining Abdominal Retractors",
+        "slug": "self-retaining-abdominal-retractors"
+      },
+      {
+        "id": "self-retaining-and-abdominal-retractors--wound-spreaders",
         "name": "Wound Spreaders",
         "slug": "wound-spreaders"
       },
       {
-        "id": "self-retaining-retractors--abdominal-retractors",
-        "name": "Abdominal Retractors",
-        "slug": "abdominal-retractors"
-      },
-      {
-        "id": "self-retaining-retractors--cervical-spine-retractors",
+        "id": "self-retaining-and-abdominal-retractors--cervical-spine-retractors",
         "name": "Cervical Spine Retractors",
         "slug": "cervical-spine-retractors"
-      },
-      {
-        "id": "self-retaining-retractors--special-retractors",
-        "name": "Special Retractors",
-        "slug": "special-retractors"
       }
     ]
   },
@@ -828,7 +878,7 @@
     "id": "cat-obstetrics",
     "name": "Obstetrics",
     "slug": "obstetrics",
-    "description": "Pelvimeters, obstetric forceps, placenta and ovum forceps, scoops and umbilical cord clamps.",
+    "description": "Pelvimeters, obstetric forceps, placenta and ovum forceps, cranioclasts, placenta scoops and umbilical cord clamps.",
     "image": "",
     "featured": false,
     "subcategories": [
@@ -843,19 +893,19 @@
         "slug": "obstetric-forceps"
       },
       {
+        "id": "obstetrics--cranioclasts-and-perforators",
+        "name": "Cranioclasts & Perforators",
+        "slug": "cranioclasts-and-perforators"
+      },
+      {
         "id": "obstetrics--placenta-and-ovum-forceps",
         "name": "Placenta & Ovum Forceps",
         "slug": "placenta-and-ovum-forceps"
       },
       {
-        "id": "obstetrics--cranioclasts-and-basiotribes",
-        "name": "Cranioclasts & Basiotribes",
-        "slug": "cranioclasts-and-basiotribes"
-      },
-      {
-        "id": "obstetrics--placenta-scoops-and-cord-clamps",
-        "name": "Placenta Scoops & Cord Clamps",
-        "slug": "placenta-scoops-and-cord-clamps"
+        "id": "obstetrics--placenta-scoops-and-umbilical-cord-clamps",
+        "name": "Placenta Scoops & Umbilical Cord Clamps",
+        "slug": "placenta-scoops-and-umbilical-cord-clamps"
       }
     ]
   },
@@ -863,19 +913,14 @@
     "id": "cat-tracheal-hooks-and-dilators",
     "name": "Tracheal Hooks & Dilators",
     "slug": "tracheal-hooks-and-dilators",
-    "description": "Tracheal hooks and tracheal dilators.",
+    "description": "Tracheal hooks, tracheal dilators and cleaning brushes for tracheotomy.",
     "image": "",
     "featured": false,
     "subcategories": [
       {
-        "id": "tracheal-hooks-and-dilators--tracheal-hooks",
-        "name": "Tracheal Hooks",
-        "slug": "tracheal-hooks"
-      },
-      {
-        "id": "tracheal-hooks-and-dilators--tracheal-dilators",
-        "name": "Tracheal Dilators",
-        "slug": "tracheal-dilators"
+        "id": "tracheal-hooks-and-dilators--tracheal-hooks-and-dilators",
+        "name": "Tracheal Hooks & Dilators",
+        "slug": "tracheal-hooks-and-dilators"
       }
     ]
   },
@@ -883,7 +928,7 @@
     "id": "cat-vaginal-specula",
     "name": "Vaginal Specula",
     "slug": "vaginal-specula",
-    "description": "Vaginal specula, blades and sets, paediatric specula and vaginal retractors.",
+    "description": "Vaginal specula, speculum blades and sets, and vaginal retractors.",
     "image": "",
     "featured": false,
     "subcategories": [
@@ -893,14 +938,9 @@
         "slug": "vaginal-specula"
       },
       {
-        "id": "vaginal-specula--specula-sets-and-blades",
-        "name": "Specula Sets & Blades",
-        "slug": "specula-sets-and-blades"
-      },
-      {
-        "id": "vaginal-specula--paediatric-specula",
-        "name": "Paediatric Specula",
-        "slug": "paediatric-specula"
+        "id": "vaginal-specula--vaginal-specula-blades-and-sets",
+        "name": "Vaginal Specula Blades & Sets",
+        "slug": "vaginal-specula-blades-and-sets"
       },
       {
         "id": "vaginal-specula--vaginal-retractors",
@@ -910,62 +950,37 @@
     ]
   },
   {
-    "id": "cat-uterine-and-biopsy-instruments",
-    "name": "Uterine & Biopsy Instruments",
-    "slug": "uterine-and-biopsy-instruments",
-    "description": "Uterine dilators, probes, tenaculum and dressing forceps, curettes and biopsy forceps.",
+    "id": "cat-uterine-dilators-and-biopsy",
+    "name": "Uterine Dilators & Biopsy",
+    "slug": "uterine-dilators-and-biopsy",
+    "description": "Uterine dilators, probes, tenaculum and dressing forceps, uterine curettes and biopsy forceps.",
     "image": "",
     "featured": false,
     "subcategories": [
       {
-        "id": "uterine-and-biopsy-instruments--uterine-dilators",
+        "id": "uterine-dilators-and-biopsy--uterine-dilators",
         "name": "Uterine Dilators",
         "slug": "uterine-dilators"
       },
       {
-        "id": "uterine-and-biopsy-instruments--endospecula",
-        "name": "Endospecula",
-        "slug": "endospecula"
+        "id": "uterine-dilators-and-biopsy--uterine-probes-and-endospecula",
+        "name": "Uterine Probes & Endospecula",
+        "slug": "uterine-probes-and-endospecula"
       },
       {
-        "id": "uterine-and-biopsy-instruments--uterine-probes-and-holders",
-        "name": "Uterine Probes & Holders",
-        "slug": "uterine-probes-and-holders"
+        "id": "uterine-dilators-and-biopsy--uterine-forceps",
+        "name": "Uterine Forceps",
+        "slug": "uterine-forceps"
       },
       {
-        "id": "uterine-and-biopsy-instruments--uterine-dressing-forceps",
-        "name": "Uterine Dressing Forceps",
-        "slug": "uterine-dressing-forceps"
+        "id": "uterine-dilators-and-biopsy--biopsy-forceps-and-curettes",
+        "name": "Biopsy Forceps & Curettes",
+        "slug": "biopsy-forceps-and-curettes"
       },
       {
-        "id": "uterine-and-biopsy-instruments--tenaculum-forceps",
-        "name": "Tenaculum Forceps",
-        "slug": "tenaculum-forceps"
-      },
-      {
-        "id": "uterine-and-biopsy-instruments--uterine-elevating-forceps",
-        "name": "Uterine Elevating Forceps",
-        "slug": "uterine-elevating-forceps"
-      },
-      {
-        "id": "uterine-and-biopsy-instruments--uterine-curettes-and-scoops",
+        "id": "uterine-dilators-and-biopsy--uterine-curettes-and-scoops",
         "name": "Uterine Curettes & Scoops",
         "slug": "uterine-curettes-and-scoops"
-      },
-      {
-        "id": "uterine-and-biopsy-instruments--biopsy-curettes",
-        "name": "Biopsy Curettes",
-        "slug": "biopsy-curettes"
-      },
-      {
-        "id": "uterine-and-biopsy-instruments--biopsy-forceps",
-        "name": "Biopsy Forceps",
-        "slug": "biopsy-forceps"
-      },
-      {
-        "id": "uterine-and-biopsy-instruments--cervical-biopsy-forceps",
-        "name": "Cervical Biopsy Forceps",
-        "slug": "cervical-biopsy-forceps"
       }
     ]
   },
@@ -973,19 +988,14 @@
     "id": "cat-gall-bladder-kidney-and-urology",
     "name": "Gall Bladder, Kidney & Urology",
     "slug": "gall-bladder-kidney-and-urology",
-    "description": "Gall stone and kidney stone forceps, bladder and prostatic retractors, gall duct probes and dilators.",
+    "description": "Gall stone and kidney stone forceps, bladder and prostatic retractors, gall duct probes, dilators and scoops.",
     "image": "",
     "featured": false,
     "subcategories": [
       {
-        "id": "gall-bladder-kidney-and-urology--gall-stone-forceps",
-        "name": "Gall Stone Forceps",
-        "slug": "gall-stone-forceps"
-      },
-      {
-        "id": "gall-bladder-kidney-and-urology--kidney-stone-and-nephrostomy-forceps",
-        "name": "Kidney Stone & Nephrostomy Forceps",
-        "slug": "kidney-stone-and-nephrostomy-forceps"
+        "id": "gall-bladder-kidney-and-urology--gall-and-kidney-stone-forceps",
+        "name": "Gall & Kidney Stone Forceps",
+        "slug": "gall-and-kidney-stone-forceps"
       },
       {
         "id": "gall-bladder-kidney-and-urology--bladder-and-prostatic-retractors",
@@ -993,19 +1003,9 @@
         "slug": "bladder-and-prostatic-retractors"
       },
       {
-        "id": "gall-bladder-kidney-and-urology--rectal-spreaders",
-        "name": "Rectal Spreaders",
-        "slug": "rectal-spreaders"
-      },
-      {
-        "id": "gall-bladder-kidney-and-urology--gall-duct-probes",
-        "name": "Gall Duct Probes",
-        "slug": "gall-duct-probes"
-      },
-      {
-        "id": "gall-bladder-kidney-and-urology--gall-duct-dilators-and-scoops",
-        "name": "Gall Duct Dilators & Scoops",
-        "slug": "gall-duct-dilators-and-scoops"
+        "id": "gall-bladder-kidney-and-urology--gall-duct-probes-dilators-and-scoops",
+        "name": "Gall Duct Probes, Dilators & Scoops",
+        "slug": "gall-duct-probes-dilators-and-scoops"
       }
     ]
   },
@@ -1013,34 +1013,24 @@
     "id": "cat-plaster-instruments",
     "name": "Plaster Instruments",
     "slug": "plaster-instruments",
-    "description": "Plaster shears, spreaders and breakers, wire cutters and pliers.",
+    "description": "Wire cutters and pliers, plaster shears, rib shears, plaster spreaders and breakers.",
     "image": "",
     "featured": false,
     "subcategories": [
       {
-        "id": "plaster-instruments--plaster-shears",
-        "name": "Plaster Shears",
-        "slug": "plaster-shears"
+        "id": "plaster-instruments--wire-cutters-and-pliers",
+        "name": "Wire Cutters & Pliers",
+        "slug": "wire-cutters-and-pliers"
+      },
+      {
+        "id": "plaster-instruments--plaster-and-rib-shears",
+        "name": "Plaster & Rib Shears",
+        "slug": "plaster-and-rib-shears"
       },
       {
         "id": "plaster-instruments--plaster-spreaders-and-breakers",
         "name": "Plaster Spreaders & Breakers",
         "slug": "plaster-spreaders-and-breakers"
-      },
-      {
-        "id": "plaster-instruments--wire-cutters",
-        "name": "Wire Cutters",
-        "slug": "wire-cutters"
-      },
-      {
-        "id": "plaster-instruments--wire-cutting-pliers",
-        "name": "Wire Cutting Pliers",
-        "slug": "wire-cutting-pliers"
-      },
-      {
-        "id": "plaster-instruments--rib-shears",
-        "name": "Rib Shears",
-        "slug": "rib-shears"
       }
     ]
   },
@@ -1048,34 +1038,34 @@
     "id": "cat-neurosurgery-and-laminectomy",
     "name": "Neurosurgery & Laminectomy",
     "slug": "neurosurgery-and-laminectomy",
-    "description": "Nerve and dura hooks, brain retractors and spatulas, laminectomy rongeurs and skull instruments.",
+    "description": "Nerve and dura hooks, dura dissectors, nerve root and brain retractors, brain spatulas, cervical spine instruments and the Leyla fixation system.",
     "image": "",
     "featured": false,
     "subcategories": [
       {
-        "id": "neurosurgery-and-laminectomy--nerve-and-vessel-hooks",
-        "name": "Nerve & Vessel Hooks",
-        "slug": "nerve-and-vessel-hooks"
+        "id": "neurosurgery-and-laminectomy--nerve-and-dura-hooks",
+        "name": "Nerve & Dura Hooks",
+        "slug": "nerve-and-dura-hooks"
       },
       {
-        "id": "neurosurgery-and-laminectomy--dura-hooks-and-dissectors",
-        "name": "Dura Hooks & Dissectors",
-        "slug": "dura-hooks-and-dissectors"
+        "id": "neurosurgery-and-laminectomy--dura-dissectors",
+        "name": "Dura Dissectors",
+        "slug": "dura-dissectors"
       },
       {
-        "id": "neurosurgery-and-laminectomy--nerve-root-retractors",
-        "name": "Nerve Root Retractors",
-        "slug": "nerve-root-retractors"
+        "id": "neurosurgery-and-laminectomy--nerve-root-and-brain-retractors",
+        "name": "Nerve Root & Brain Retractors",
+        "slug": "nerve-root-and-brain-retractors"
       },
       {
-        "id": "neurosurgery-and-laminectomy--brain-retractors-and-spatulas",
-        "name": "Brain Retractors & Spatulas",
-        "slug": "brain-retractors-and-spatulas"
+        "id": "neurosurgery-and-laminectomy--brain-spatulas",
+        "name": "Brain Spatulas",
+        "slug": "brain-spatulas"
       },
       {
-        "id": "neurosurgery-and-laminectomy--laminectomy-rongeurs",
-        "name": "Laminectomy Rongeurs",
-        "slug": "laminectomy-rongeurs"
+        "id": "neurosurgery-and-laminectomy--cervical-spine-instruments",
+        "name": "Cervical Spine Instruments",
+        "slug": "cervical-spine-instruments"
       },
       {
         "id": "neurosurgery-and-laminectomy--skull-instruments",
@@ -1093,29 +1083,24 @@
     "id": "cat-intestinal-and-rectal",
     "name": "Intestinal & Rectal",
     "slug": "intestinal-and-rectal",
-    "description": "Intestinal and stomach clamps, grasping forceps, rectal specula, anoscopes and haemorrhoidal ligators.",
+    "description": "Intestinal and tissue grasping forceps, intestinal, stomach and kidney clamps, anastomosis forceps, rectal specula, anuscopes and gall duct forceps.",
     "image": "",
     "featured": false,
     "subcategories": [
       {
-        "id": "intestinal-and-rectal--intestinal-grasping-forceps",
-        "name": "Intestinal Grasping Forceps",
-        "slug": "intestinal-grasping-forceps"
+        "id": "intestinal-and-rectal--intestinal-and-tissue-grasping-forceps",
+        "name": "Intestinal & Tissue Grasping Forceps",
+        "slug": "intestinal-and-tissue-grasping-forceps"
       },
       {
-        "id": "intestinal-and-rectal--organ-and-tissue-grasping-forceps",
-        "name": "Organ & Tissue Grasping Forceps",
-        "slug": "organ-and-tissue-grasping-forceps"
+        "id": "intestinal-and-rectal--ultra-light-dissecting-forceps",
+        "name": "Ultra-Light Dissecting Forceps",
+        "slug": "ultra-light-dissecting-forceps"
       },
       {
         "id": "intestinal-and-rectal--intestinal-clamps",
         "name": "Intestinal Clamps",
         "slug": "intestinal-clamps"
-      },
-      {
-        "id": "intestinal-and-rectal--paediatric-intestinal-clamps",
-        "name": "Paediatric Intestinal Clamps",
-        "slug": "paediatric-intestinal-clamps"
       },
       {
         "id": "intestinal-and-rectal--stomach-and-pylorus-clamps",
@@ -1128,9 +1113,9 @@
         "slug": "sigmoid-anastomosis-forceps"
       },
       {
-        "id": "intestinal-and-rectal--rectal-specula-and-anoscopes",
-        "name": "Rectal Specula & Anoscopes",
-        "slug": "rectal-specula-and-anoscopes"
+        "id": "intestinal-and-rectal--rectal-specula-and-anuscopes",
+        "name": "Rectal Specula & Anuscopes",
+        "slug": "rectal-specula-and-anuscopes"
       },
       {
         "id": "intestinal-and-rectal--haemorrhoidal-ligators",
@@ -1155,32 +1140,27 @@
     ]
   },
   {
-    "id": "cat-cardiovascular-instruments",
-    "name": "Cardiovascular Instruments",
-    "slug": "cardiovascular-instruments",
-    "description": "Vascular dilators and spatulas, intima spatulas, tourniquets and aortic dilators.",
+    "id": "cat-cardiovascular-and-aortic",
+    "name": "Cardiovascular & Aortic",
+    "slug": "cardiovascular-and-aortic",
+    "description": "Vascular and aortic dilators, vascular and intima spatulas, hooklets and tourniquets.",
     "image": "",
     "featured": false,
     "subcategories": [
       {
-        "id": "cardiovascular-instruments--vascular-dilators",
-        "name": "Vascular Dilators",
-        "slug": "vascular-dilators"
+        "id": "cardiovascular-and-aortic--vascular-and-aortic-dilators",
+        "name": "Vascular & Aortic Dilators",
+        "slug": "vascular-and-aortic-dilators"
       },
       {
-        "id": "cardiovascular-instruments--vascular-and-intima-spatulas",
+        "id": "cardiovascular-and-aortic--vascular-and-intima-spatulas",
         "name": "Vascular & Intima Spatulas",
         "slug": "vascular-and-intima-spatulas"
       },
       {
-        "id": "cardiovascular-instruments--nerve-hooklets-and-tourniquets",
-        "name": "Nerve Hooklets & Tourniquets",
-        "slug": "nerve-hooklets-and-tourniquets"
-      },
-      {
-        "id": "cardiovascular-instruments--aortic-dilators",
-        "name": "Aortic Dilators",
-        "slug": "aortic-dilators"
+        "id": "cardiovascular-and-aortic--hooklets-and-tourniquets",
+        "name": "Hooklets & Tourniquets",
+        "slug": "hooklets-and-tourniquets"
       }
     ]
   },
@@ -1188,14 +1168,14 @@
     "id": "cat-rib-and-thoracic",
     "name": "Rib & Thoracic",
     "slug": "rib-and-thoracic",
-    "description": "Rib and sternum spreaders, thoracic retractors, rib shears, contractors and raspatories.",
+    "description": "Rib spreaders, sternum spreaders, rib and thoracic retractors, rib shears, rib holding forceps and rib raspatories.",
     "image": "",
     "featured": false,
     "subcategories": [
       {
-        "id": "rib-and-thoracic--rib-spreaders",
-        "name": "Rib Spreaders",
-        "slug": "rib-spreaders"
+        "id": "rib-and-thoracic--rib-spreaders-and-thoracic-retractors",
+        "name": "Rib Spreaders & Thoracic Retractors",
+        "slug": "rib-spreaders-and-thoracic-retractors"
       },
       {
         "id": "rib-and-thoracic--sternum-spreaders",
@@ -1203,29 +1183,14 @@
         "slug": "sternum-spreaders"
       },
       {
-        "id": "rib-and-thoracic--rib-and-thoracic-retractors",
-        "name": "Rib & Thoracic Retractors",
-        "slug": "rib-and-thoracic-retractors"
-      },
-      {
-        "id": "rib-and-thoracic--rib-contractors",
-        "name": "Rib Contractors",
-        "slug": "rib-contractors"
-      },
-      {
-        "id": "rib-and-thoracic--rib-shears",
-        "name": "Rib Shears",
-        "slug": "rib-shears"
+        "id": "rib-and-thoracic--rib-shears-and-bone-cutting-forceps",
+        "name": "Rib Shears & Bone Cutting Forceps",
+        "slug": "rib-shears-and-bone-cutting-forceps"
       },
       {
         "id": "rib-and-thoracic--rib-holding-forceps",
         "name": "Rib Holding Forceps",
         "slug": "rib-holding-forceps"
-      },
-      {
-        "id": "rib-and-thoracic--bone-cutting-forceps",
-        "name": "Bone Cutting Forceps",
-        "slug": "bone-cutting-forceps"
       },
       {
         "id": "rib-and-thoracic--rib-raspatories",
@@ -1235,47 +1200,42 @@
     ]
   },
   {
-    "id": "cat-hollowware",
-    "name": "Hollowware",
-    "slug": "hollowware",
-    "description": "Stainless steel kidney trays, bowls, instrument trays and boxes, boilers, mesh baskets and sterilising drums.",
+    "id": "cat-holloware",
+    "name": "Holloware",
+    "slug": "holloware",
+    "description": "Stainless steel holloware: kidney trays, bowls, dressing jars, instrument trays and boxes, boilers, sterilizing drums and baskets.",
     "image": "",
     "featured": false,
     "subcategories": [
       {
-        "id": "hollowware--kidney-trays-bowls-and-cups",
-        "name": "Kidney Trays, Bowls & Cups",
-        "slug": "kidney-trays-bowls-and-cups"
+        "id": "holloware--jars-bowls-and-dressing-holloware",
+        "name": "Jars, Bowls & Dressing Holloware",
+        "slug": "jars-bowls-and-dressing-holloware"
       },
       {
-        "id": "hollowware--forceps-jars",
-        "name": "Forceps Jars",
-        "slug": "forceps-jars"
-      },
-      {
-        "id": "hollowware--sputum-mugs-bins-and-enema-cans",
-        "name": "Sputum Mugs, Bins & Enema Cans",
-        "slug": "sputum-mugs-bins-and-enema-cans"
-      },
-      {
-        "id": "hollowware--instrument-boilers",
-        "name": "Instrument Boilers",
-        "slug": "instrument-boilers"
-      },
-      {
-        "id": "hollowware--instrument-trays-and-boxes",
+        "id": "holloware--instrument-trays-and-boxes",
         "name": "Instrument Trays & Boxes",
         "slug": "instrument-trays-and-boxes"
       },
       {
-        "id": "hollowware--mesh-baskets",
-        "name": "Mesh Baskets",
-        "slug": "mesh-baskets"
+        "id": "holloware--patient-care-holloware",
+        "name": "Patient Care Holloware",
+        "slug": "patient-care-holloware"
       },
       {
-        "id": "hollowware--sterilising-drums",
-        "name": "Sterilising Drums",
-        "slug": "sterilising-drums"
+        "id": "holloware--instrument-boilers",
+        "name": "Instrument Boilers",
+        "slug": "instrument-boilers"
+      },
+      {
+        "id": "holloware--sterilization-baskets",
+        "name": "Sterilization Baskets",
+        "slug": "sterilization-baskets"
+      },
+      {
+        "id": "holloware--sterilizing-drums",
+        "name": "Sterilizing Drums",
+        "slug": "sterilizing-drums"
       }
     ]
   }

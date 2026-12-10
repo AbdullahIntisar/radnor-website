@@ -1,11 +1,12 @@
 "use client";
 
 import { useState } from "react";
-import { MessageCircle } from "lucide-react";
+
 import { AddToQuoteButton } from "@/components/quotation/AddToQuoteButton";
 import { QuantityInput } from "@/components/quotation/QuantityInput";
 import { whatsappUrl } from "@/lib/whatsapp";
 import type { ProductListItem, ProductVariant } from "@/types/product";
+import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
 
 type ItemCodeTableProps = {
   product: ProductListItem;
@@ -67,7 +68,7 @@ export function ItemCodeTable({ product, variants }: ItemCodeTableProps) {
           rel="noopener noreferrer"
           className="mt-2 inline-flex items-center gap-1.5 text-sm font-semibold text-[#128C7E] hover:underline"
         >
-          <MessageCircle className="size-4" aria-hidden />
+          <WhatsAppIcon className="size-4" />
           Ask about this product on WhatsApp
         </a>
       </div>

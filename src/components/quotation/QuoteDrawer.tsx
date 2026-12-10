@@ -2,7 +2,7 @@
 
 import NextLink from "next/link";
 import { useEffect, useRef } from "react";
-import { ArrowRight, ClipboardList, MessageCircle, X } from "lucide-react";
+import { ArrowRight, ClipboardList, X } from "lucide-react";
 import { ButtonLink } from "@/components/common/Button";
 import { ProductImage } from "@/components/media/ProductImage";
 import { useHydrated, useQuote, useQuoteDrawer } from "@/hooks/useQuote";
@@ -10,6 +10,7 @@ import { quoteWhatsappMessage } from "@/lib/quotation";
 import { cn } from "@/lib/utils";
 import { whatsappUrl } from "@/lib/whatsapp";
 import { QuantityInput } from "./QuantityInput";
+import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
 
 /** Slide-in quote list opened from the header icon or after "Add to Quote" on a product page. */
 export function QuoteDrawer() {
@@ -143,7 +144,7 @@ export function QuoteDrawer() {
                 rel="noopener noreferrer"
                 className="flex h-11 w-full items-center justify-center gap-2 rounded-md border border-[#25D366]/50 bg-white text-sm font-semibold text-[#128C7E] transition-colors hover:bg-[#25D366]/10"
               >
-                <MessageCircle className="size-4" aria-hidden />
+                <WhatsAppIcon className="size-4" />
                 Send list on WhatsApp
               </a>
               <p className="text-xs leading-relaxed text-muted">

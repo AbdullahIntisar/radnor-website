@@ -17,7 +17,7 @@ const catalogueConfig = {
     code: ["item code", "code", "item no", "item number", "sku", "article no", "ref"],
     category: ["category", "main category"],
     subcategory: ["sub-category", "subcategory", "sub category"],
-    name: ["name", "item name", "product name", "title"],
+    name: ["product name", "name", "item name", "title"],
     description: ["description", "desc", "details", "size", "specification"],
     // Optional: rows with the same value here share one picture / product page.
     group: ["group", "image", "image code", "picture", "photo"],
@@ -28,6 +28,12 @@ const catalogueConfig = {
    * become one product with several item codes.
    */
   groupBySameName: true,
+
+  /**
+   * Columns that are read by people but not shown on the website.
+   * "Catalogue Page" stays in the sheet to match product photos to pages later.
+   */
+  ignoreColumns: ["catalogue page", "section no", "page"],
 
   /** Excel spelling → website category name, when they differ. */
   categoryAliases: {

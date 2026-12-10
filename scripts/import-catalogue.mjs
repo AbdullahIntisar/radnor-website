@@ -97,9 +97,10 @@ for (const { sheet, data } of sheets) {
     col[field] = headers.findIndex((h) => config.columns[field].some((alias) => headerKey(alias) === h));
   }
   // Any other column with a header (Finish, Material, Pattern…) becomes a specification.
+  const ignored = new Set((config.ignoreColumns ?? []).map(headerKey));
   const extraCols = [];
   data[headerIndex].forEach((h, i) => {
-    if (clean(h) && !Object.values(col).includes(i)) {
+    if (clean(h) && !Object.values(col).includes(i) && !ignored.has(headerKey(h))) {
       extraCols.push({ index: i, label: tidyName(clean(h)) });
       report.extraColumns.add(clean(h));
     }

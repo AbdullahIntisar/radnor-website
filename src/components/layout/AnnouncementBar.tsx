@@ -9,19 +9,21 @@ export function AnnouncementBar() {
   return (
     <div className="hidden bg-navy text-xs text-white/80 md:block">
       <Container className="flex h-9 items-center justify-between">
-        <p>Manufacturer &amp; B2B supplier · Worldwide export</p>
+        <p>World-focused. Emirates-based. · Surgical instruments for B2B buyers</p>
         <div className="flex items-center gap-6">
           <span className="inline-flex items-center gap-1.5">
             <MapPin className="size-3.5 text-gold" aria-hidden />
             {address}
           </span>
-          <a
-            href={`tel:${phone.replace(/\s/g, "")}`}
-            className="inline-flex items-center gap-1.5 transition-colors hover:text-white"
-          >
-            <Phone className="size-3.5 text-gold" aria-hidden />
-            {phone}
-          </a>
+          {phone && (
+            <a
+              href={`tel:${phone.replace(/\s/g, "")}`}
+              className="inline-flex items-center gap-1.5 transition-colors hover:text-white"
+            >
+              <Phone className="size-3.5 text-gold" aria-hidden />
+              {phone}
+            </a>
+          )}
           <a
             href={`mailto:${email}`}
             className="inline-flex items-center gap-1.5 transition-colors hover:text-white"

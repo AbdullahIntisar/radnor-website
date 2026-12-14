@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import NextLink from "next/link";
-import { FileText, Globe2, PenLine, Tag, Factory } from "lucide-react";
+import { FileText, Globe2, PenLine, Tag, ShieldCheck } from "lucide-react";
 import { Breadcrumbs } from "@/components/common/Breadcrumbs";
 import { Container } from "@/components/common/Container";
 import { CustomOrderCTA } from "@/components/common/CustomOrderCTA";
@@ -10,6 +10,7 @@ import { ItemCodeTable } from "@/components/products/ItemCodeTable";
 import { ProductCard } from "@/components/products/ProductCard";
 import { ProductEnquiry } from "@/components/products/ProductEnquiry";
 import { ProductGallery } from "@/components/products/ProductGallery";
+import { ProductSelectionProvider } from "@/components/products/ProductSelection";
 import { ProductVariants } from "@/components/products/ProductVariants";
 import { ProductPageSkeleton } from "@/components/products/Skeletons";
 import {
@@ -20,12 +21,13 @@ import {
   getProducts,
   getRelatedProducts,
   getSiblingProducts,
+  getVariantImageIndex,
   toListItem,
 } from "@/lib/products";
 
 // Short promises under the quote box. Edit when the client confirms certifications.
 const productAssurances = [
-  { icon: Factory, text: "Manufactured and inspected in Sialkot, Pakistan" },
+  { icon: ShieldCheck, text: "Made in ISO 13485 and CE certified facilities" },
   { icon: Tag, text: "OEM and private-label marking available" },
   { icon: Globe2, text: "Worldwide shipping with export documents" },
 ];
@@ -89,69 +91,73 @@ async function ProductDetail({ params }: { params: Params }) {
           ]}
         />
 
-        <div className="mt-8 grid gap-10 lg:grid-cols-2 lg:gap-14">
-          <div className="lg:sticky lg:top-28 lg:self-start">
-            <ProductGallery images={product.images} name={product.name} sku={product.sku} />
-          </div>
+        <ProductSelectionProvider>
+          <div className="mt-8 grid gap-10 lg:grid-cols-2 lg:gap-14">
+            <div className="lg:sticky lg:top-28 lg:self-start">
+              <ProductGallery images={product.images} name={product.name} sku={product.sku} />
+            </div>
 
-          <div>
-            <h1 className="text-3xl font-bold tracking-tight text-ink sm:text-4xl">{product.name}</h1>
+            <div>
+              <h1 className="text-3xl font-bold tracking-tight text-ink sm:text-4xl">{product.name}</h1>
 
-            <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm">
-              <span className="rounded-md bg-surface px-2.5 py-1 text-muted ring-1 ring-line">
-                {hasVariants ? (
-                  <>
-                    <span className="font-semibold text-ink">{variants.length}</span> item codes
-                  </>
-                ) : (
-                  <>
-                    Item code <span className="font-semibold text-ink">{product.sku}</span>
-                  </>
+              <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm">
+                <span className="rounded-md bg-surface px-2.5 py-1 text-muted ring-1 ring-line">
+                  {hasVariants ? (
+                    <>
+                      <span className="font-semibold text-ink">{variants.length}</span> item codes
+                    </>
+                  ) : (
+                    <>
+                      Item code <span className="font-semibold text-ink">{product.sku}</span>
+                    </>
+                  )}
+                </span>
+                {category && (
+                  <NextLink href={getCategoryHref(category)} className="text-muted underline underline-offset-2 hover:text-brand">
+                    {category.name}
+                  </NextLink>
                 )}
-              </span>
-              {category && (
-                <NextLink href={getCategoryHref(category)} className="text-muted underline underline-offset-2 hover:text-brand">
-                  {category.name}
-                </NextLink>
+                {subcategory && <span className="text-muted">{subcategory.name}</span>}
+              </div>
+
+              {product.shortDescription && (
+                <p className="mt-5 leading-relaxed text-muted">{product.shortDescription}</p>
               )}
-              {subcategory && <span className="text-muted">{subcategory.name}</span>}
+
+              <div className="mt-6">
+                {hasVariants ? (
+                  <ItemCodeTable product={toListItem(product)} variants={variants} imageIndex={getVariantImageIndex(product)}
+                    images={product.images}
+                  />
+                ) : (
+                  <ProductEnquiry item={toListItem(product)} />
+                )}
+              </div>
+
+              <ProductVariants items={siblings} />
+
+              <div className="mt-8 flex gap-3 rounded-lg border border-line p-4">
+                <PenLine className="mt-0.5 size-5 shrink-0 text-brand" aria-hidden />
+                <p className="text-sm leading-relaxed text-muted">
+                  <span className="block font-semibold text-ink">Need a different size, finish or your own logo?</span>
+                  We can make a variant of this instrument to your specification.{" "}
+                  <NextLink href="/contact" className="font-semibold text-brand underline underline-offset-2">
+                    Request a variant
+                  </NextLink>
+                </p>
+              </div>
+
+              <ul className="mt-6 space-y-2.5 text-sm text-muted">
+                {productAssurances.map(({ icon: Icon, text }) => (
+                  <li key={text} className="flex items-center gap-2.5">
+                    <Icon className="size-4 shrink-0 text-brand" aria-hidden />
+                    {text}
+                  </li>
+                ))}
+              </ul>
             </div>
-
-            {product.shortDescription && (
-              <p className="mt-5 leading-relaxed text-muted">{product.shortDescription}</p>
-            )}
-
-            <div className="mt-6">
-              {hasVariants ? (
-                <ItemCodeTable product={toListItem(product)} variants={variants} />
-              ) : (
-                <ProductEnquiry item={toListItem(product)} />
-              )}
-            </div>
-
-            <ProductVariants items={siblings} />
-
-            <div className="mt-8 flex gap-3 rounded-lg border border-line p-4">
-              <PenLine className="mt-0.5 size-5 shrink-0 text-brand" aria-hidden />
-              <p className="text-sm leading-relaxed text-muted">
-                <span className="block font-semibold text-ink">Need a different size, finish or your own logo?</span>
-                We can make a variant of this instrument to your specification.{" "}
-                <NextLink href="/contact" className="font-semibold text-brand underline underline-offset-2">
-                  Request a variant
-                </NextLink>
-              </p>
-            </div>
-
-            <ul className="mt-6 space-y-2.5 text-sm text-muted">
-              {productAssurances.map(({ icon: Icon, text }) => (
-                <li key={text} className="flex items-center gap-2.5">
-                  <Icon className="size-4 shrink-0 text-brand" aria-hidden />
-                  {text}
-                </li>
-              ))}
-            </ul>
           </div>
-        </div>
+        </ProductSelectionProvider>
 
         {/* Details */}
         <section className="mt-16 border-t border-line pt-10 lg:mt-20">

@@ -69,3 +69,27 @@
 @media (prefers-reduced-motion: reduce) {
   .loader-diamond, .loader-square, .loader-letter, .loader-bar { animation: none; }
 }
+
+/* Header search: expands from the search icon */
+@keyframes search-in {
+  from {
+    opacity: 0;
+    transform: scaleX(0.6);
+    transform-origin: right;
+  }
+  to {
+    opacity: 1;
+    transform: scaleX(1);
+    transform-origin: right;
+  }
+}
+
+/* Product gallery: picture swap */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

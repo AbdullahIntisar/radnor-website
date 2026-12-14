@@ -81,7 +81,7 @@ export default function QuotePage() {
               <li>
                 <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2.5 text-ink hover:text-brand">
                   <WhatsAppIcon className="size-4 text-[#128C7E]" />
-                  WhatsApp {siteConfig.contact.whatsappDisplay}
+                  Chat on WhatsApp
                 </a>
               </li>
               <li>
@@ -90,12 +90,14 @@ export default function QuotePage() {
                   {email}
                 </a>
               </li>
-              <li>
-                <a href={`tel:${phone.replace(/\s/g, "")}`} className="flex items-center gap-2.5 text-ink hover:text-brand">
-                  <Phone className="size-4 text-brand" aria-hidden />
-                  {phone}
-                </a>
-              </li>
+              {phone && (
+                <li>
+                  <a href={`tel:${phone.replace(/\s/g, "")}`} className="flex items-center gap-2.5 text-ink hover:text-brand">
+                    <Phone className="size-4 text-brand" aria-hidden />
+                    {phone}
+                  </a>
+                </li>
+              )}
             </ul>
           </div>
         </aside>

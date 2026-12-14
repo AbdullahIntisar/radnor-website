@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { FileCheck2 } from "lucide-react";
 import { Container } from "@/components/common/Container";
-import { ImagePlaceholder } from "@/components/common/ImagePlaceholder";
 import { PageHeader } from "@/components/common/PageHeader";
 import { SectionHeading } from "@/components/common/SectionHeading";
 import { CTASection } from "@/components/home/CTASection";
@@ -10,11 +9,11 @@ import { aboutContent } from "@/data/about";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Radnor General Trading is a Sialkot-based manufacturer and B2B supplier of surgical and medical instruments.",
+    "Radnor General Trading LLC is a UAE-based trading house supplying surgical instruments to distributors, hospitals and healthcare professionals across the Middle East and worldwide.",
 };
 
 export default function AboutPage() {
-  const { intro, facts, capabilities, certifications } = aboutContent;
+  const { intro, mission, vision, facts, capabilities, certifications } = aboutContent;
 
   return (
     <main className="flex-1">
@@ -34,10 +33,16 @@ export default function AboutPage() {
               ))}
             </div>
           </div>
-          <ImagePlaceholder
-            label="Company / facility photo"
-            className="aspect-[4/3] rounded-lg border border-line"
-          />
+          <div className="divide-y divide-line rounded-lg border border-line bg-surface p-8">
+            <div className="pb-6">
+              <h3 className="text-lg font-semibold text-ink">Our Mission</h3>
+              <p className="mt-2 leading-relaxed text-muted">{mission}</p>
+            </div>
+            <div className="pt-6">
+              <h3 className="text-lg font-semibold text-ink">Our Vision</h3>
+              <p className="mt-2 leading-relaxed text-muted">{vision}</p>
+            </div>
+          </div>
         </Container>
       </section>
 
@@ -80,11 +85,11 @@ export default function AboutPage() {
           <SectionHeading
             eyebrow={certifications.eyebrow}
             title={certifications.title}
-            text={certifications.items.length === 0 ? certifications.text : undefined}
+            text={certifications.text}
             align="left"
           />
           {certifications.items.length > 0 && (
-            <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {certifications.items.map((cert) => (
                 <li
                   key={cert.title}

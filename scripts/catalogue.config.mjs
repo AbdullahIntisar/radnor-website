@@ -43,7 +43,7 @@ const catalogueConfig = {
   /** Local copy of the product photos, named by item code (e.g. 01-101.webp, 01-101-2.webp). */
   imagesFolder: "catalogue/images",
   /** Same folder structure is uploaded to ImageKit under this path. */
-  imagekitRoot: "/products",
+  imagekitRoot: "/catalogue",
 
   /** Keep categories that end up with no products (false = hide them from the site). */
   keepEmptyCategories: false,

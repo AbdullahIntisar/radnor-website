@@ -1,23 +1,19 @@
-import {
-  getCategories,
-  getCategoryHref,
-  getFeaturedCategories,
-} from "@/lib/products";
+import { getCategories, getCategoryHref, getFeaturedCategories } from "@/lib/products";
 
 // Site-wide settings. Replace every "PLACEHOLDER" value with client-provided details.
 export const siteConfig = {
-  name: "Radnor General Trading",
+  name: "Radnor General Trading LLC",
   shortName: "Radnor",
   url: "https://radnor.ae",
   description:
-    "Manufacturer and B2B supplier of surgical and medical products from Sialkot, Pakistan.",
+    "UAE-based trading house supplying surgical instruments to distributors, hospitals and healthcare professionals worldwide.",
 
   contact: {
-    email: "info@radnor.ae", // PLACEHOLDER
-    phone: "+92 334 4455392", // PLACEHOLDER
-    whatsapp: "923344455392", // digits only (country code, no + or spaces), used in wa.me links
+    email: "info@radnor.ae", // general contact; form submissions go to QUOTE_RECEIVER_EMAIL (sales@radnor.ae)
+    phone: "", // empty = phone line hidden; add the UAE number when it is ready
+    whatsapp: "923344455392", // TEMPORARY: client will send the UAE WhatsApp number. Digits only, used in wa.me links
     whatsappDisplay: "+92 334 4455392", // how the WhatsApp number is shown on the page
-    address: "Sialkot, Pakistan", // PLACEHOLDER: full address later
+    address: "United Arab Emirates",
   },
 
   nav: [

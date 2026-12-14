@@ -19,7 +19,7 @@ export async function Footer() {
       <Container className="grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
         {/* Brand */}
         <div className="space-y-4">
-          <Logo variant="light" className="h-16" />
+          <Logo variant="slogan" className="h-20" />
           <p className="max-w-xs leading-relaxed">{siteConfig.description}</p>
         </div>
 
@@ -75,24 +75,27 @@ export async function Footer() {
               <MapPin className="mt-0.5 size-4 shrink-0 text-gold" aria-hidden />
               {address}
             </li>
-            <li>
-              <a
-                href={`tel:${phone.replace(/\s/g, "")}`}
-                className="flex gap-2.5 transition-colors hover:text-white"
-              >
-                <Phone className="mt-0.5 size-4 shrink-0 text-gold" aria-hidden />
-                {phone}
-              </a>
-            </li>
+            {phone && (
+              <li>
+                <a
+                  href={`tel:${phone.replace(/\s/g, "")}`}
+                  className="flex gap-2.5 transition-colors hover:text-white"
+                >
+                  <Phone className="mt-0.5 size-4 shrink-0 text-gold" aria-hidden />
+                  {phone}
+                </a>
+              </li>
+            )}
             <li>
               <a
                 href={`https://wa.me/${whatsapp}`}
+                aria-label="Chat with us on WhatsApp"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex gap-2.5 transition-colors hover:text-white"
               >
                 <WhatsAppIcon className="mt-0.5 size-4 shrink-0 text-gold" />
-                WhatsApp {siteConfig.contact.whatsappDisplay}
+                WhatsApp
               </a>
             </li>
             <li>

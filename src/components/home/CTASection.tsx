@@ -28,7 +28,7 @@ export function CTASection() {
 
           <div className="relative grid items-center gap-10 lg:grid-cols-[1fr_auto]">
             <div className="max-w-2xl">
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-gold">Direct from Sialkot</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-gold">World-focused. Emirates-based.</p>
               <h2 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">{title}</h2>
               <p className="mt-4 leading-relaxed text-white/75">{text}</p>
             </div>

@@ -11,8 +11,8 @@ export default function HomePage() {
     <main className="flex-1">
       <HeroSection />
       <CategorySection />
-      <FeaturedProducts />
       <AboutSection />
+      <FeaturedProducts />
       <WhyChooseUs />
       <ManufacturingSection />
       <CTASection />

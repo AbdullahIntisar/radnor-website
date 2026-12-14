@@ -4,13 +4,15 @@ import { EMAIL_COLORS as c, detailRows, emailShell, esc, formatEmailDate } from 
 
 type ContactEmailInput = {
   contact: ContactInput;
+  /** File name of the optional drawing/photo, sent as an email attachment. */
+  attachmentName?: string;
   submittedAt: Date;
   siteUrl?: string;
 };
 
-export function buildContactEmail({ contact, submittedAt, siteUrl }: ContactEmailInput) {
+export function buildContactEmail({ contact, attachmentName, submittedAt, siteUrl }: ContactEmailInput) {
   const from = contact.companyName ? `${contact.fullName} (${contact.companyName})` : contact.fullName;
-  const subject = `Website Enquiry — ${from}`;
+  const subject = `Website Enquiry — ${from}${attachmentName ? " (with attachment)" : ""}`;
   const when = formatEmailDate(submittedAt);
 
   const rows: [string, string][] = [
@@ -19,6 +21,7 @@ export function buildContactEmail({ contact, submittedAt, siteUrl }: ContactEmai
     ["Email", contact.email],
     ...(contact.phone ? [["Phone", contact.phone] as [string, string]] : []),
     ...(contact.country ? [["Country", contact.country] as [string, string]] : []),
+    ...(attachmentName ? [["Attachment", `${attachmentName} (attached to this email)`] as [string, string]] : []),
   ];
 
   const html = emailShell({

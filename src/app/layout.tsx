@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     template: "%s | Radnor General Trading",
   },
   description:
-    "Manufacturer and B2B supplier of surgical and medical products from Sialkot, Pakistan, serving buyers in the UAE, Europe and worldwide.",
+    "Radnor General Trading LLC is a UAE-based trading house supplying precision surgical instruments to distributors, hospitals and healthcare professionals across the Middle East and worldwide.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

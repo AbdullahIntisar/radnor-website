@@ -1,6 +1,7 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { Suspense, useMemo, useState } from "react";
+import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { PackageSearch, Search, X } from "lucide-react";
 import { Button } from "@/components/common/Button";
 import { EmptyState } from "@/components/common/EmptyState";
@@ -17,20 +18,83 @@ type ProductBrowserProps = {
 };
 
 const ALL = "all";
+const NO_PARAMS = new URLSearchParams();
 
-/** Search, category/subcategory filters and "show more" for the product grid. */
-export function ProductBrowser({
+/**
+ * Search, category/subcategory filters and "show more" for the product grid.
+ * The chosen category and subcategory live in the URL (?category=…&sub=…), so the header
+ * "Products" link (plain /products) always opens on all products, while Back from a
+ * product page returns to the same filter.
+ */
+export function ProductBrowser(props: ProductBrowserProps) {
+  return (
+    <Suspense fallback={<Browser {...props} params={NO_PARAMS} />}>
+      <BrowserWithUrl {...props} />
+    </Suspense>
+  );
+}
+
+function BrowserWithUrl(props: ProductBrowserProps) {
+  const params = useSearchParams();
+  return <Browser {...props} params={params} />;
+}
+
+/** Builds the address for a filter combination, keeping any other query parameters. */
+function filtersHref(pathname: string, params: URLSearchParams, category: string, sub: string): string {
+  const next = new URLSearchParams(params.toString());
+  next.delete("category");
+  next.delete("sub");
+  next.delete("q");
+  if (category !== ALL) next.set("category", category);
+  if (sub !== ALL) next.set("sub", sub);
+  const search = next.toString();
+  return search ? `${pathname}?${search}` : pathname;
+}
+
+function Browser({
   items,
   categories,
   lockedCategoryId,
   pageSize = 12,
-}: ProductBrowserProps) {
-  const [query, setQuery] = useState("");
-  const [categoryId, setCategoryId] = useState(lockedCategoryId ?? ALL);
-  const [subcategoryId, setSubcategoryId] = useState(ALL);
-  const [visible, setVisible] = useState(pageSize);
+  params,
+}: ProductBrowserProps & { params: URLSearchParams | ReturnType<typeof useSearchParams> }) {
+  // Filters are local state so a click updates the list instantly; the URL (?category=…&sub=…)
+  // is synced afterwards. When the URL changes from outside (header link, Back), state follows it.
+  const urlCategory = params.get("category") ?? ALL;
+  const urlSub = params.get("sub") ?? ALL;
+  const urlKey = `${urlCategory}|${urlSub}`;
+  const [filters, setFilters] = useState({ category: urlCategory, sub: urlSub });
+  const [prevUrlKey, setPrevUrlKey] = useState(urlKey);
+  if (urlKey !== prevUrlKey) {
+    setPrevUrlKey(urlKey);
+    setFilters({ category: urlCategory, sub: urlSub });
+  }
 
+  const categoryId =
+    lockedCategoryId ?? (categories.some((c) => c.id === filters.category) ? filters.category : ALL);
   const activeCategory = categories.find((c) => c.id === categoryId);
+  const subcategoryId = activeCategory?.subcategories.some((s) => s.id === filters.sub) ? filters.sub : ALL;
+
+  const router = useRouter();
+  const pathname = usePathname();
+  const applyFilters = (category: string, sub: string) => {
+    setFilters({ category, sub }); // instant
+    // Then record it in the address (router navigation, so the header "Products" link and Back work).
+    router.replace(filtersHref(pathname, new URLSearchParams(params.toString()), category, sub), { scroll: false });
+  };
+
+  // ?q= comes from the header search ("See all results"). A new ?q replaces what was typed here.
+  const urlQuery = params.get("q") ?? "";
+  const [query, setQuery] = useState(urlQuery);
+  const [seenUrlQuery, setSeenUrlQuery] = useState(urlQuery);
+  if (urlQuery !== seenUrlQuery) {
+    setSeenUrlQuery(urlQuery);
+    setQuery(urlQuery);
+  }
+  // "Show more" count belongs to one filter combination; any filter change starts at page one.
+  const filterKey = `${categoryId}|${subcategoryId}|${query}`;
+  const [page, setPage] = useState({ key: filterKey, visible: pageSize });
+  const visible = page.key === filterKey ? page.visible : pageSize;
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -42,29 +106,21 @@ export function ProductBrowser({
     });
   }, [items, query, categoryId, subcategoryId]);
 
-  const countFor = (id: string) =>
-    id === ALL ? items.length : items.filter((i) => i.categoryId === id).length;
+  const counts = useMemo(() => {
+    const map = new Map<string, number>();
+    for (const item of items) map.set(item.categoryId, (map.get(item.categoryId) ?? 0) + 1);
+    return map;
+  }, [items]);
+  const countFor = (id: string) => (id === ALL ? items.length : (counts.get(id) ?? 0));
 
-  // Every filter change starts again from the first page of results.
-  const changeCategory = (id: string) => {
-    setCategoryId(id);
-    setSubcategoryId(ALL);
-    setVisible(pageSize);
-  };
-  const changeSubcategory = (id: string) => {
-    setSubcategoryId(id);
-    setVisible(pageSize);
-  };
-  const changeQuery = (value: string) => {
-    setQuery(value);
-    setVisible(pageSize);
-  };
+  const changeCategory = (id: string) => applyFilters(id, ALL);
+  const changeSubcategory = (id: string) => applyFilters(lockedCategoryId ? ALL : categoryId, id);
+  const changeQuery = (value: string) => setQuery(value);
   const clearAll = () => {
     setQuery("");
-    setCategoryId(lockedCategoryId ?? ALL);
-    setSubcategoryId(ALL);
-    setVisible(pageSize);
+    applyFilters(ALL, ALL);
   };
+  const showMore = () => setPage({ key: filterKey, visible: visible + pageSize });
 
   const hasFilters = query !== "" || subcategoryId !== ALL || (!lockedCategoryId && categoryId !== ALL);
   const shown = filtered.slice(0, visible);
@@ -213,7 +269,7 @@ export function ProductBrowser({
         {/* Show more */}
         {filtered.length > visible && (
           <div className="mt-10 text-center">
-            <Button variant="outline" onClick={() => setVisible((v) => v + pageSize)}>
+            <Button variant="outline" onClick={showMore}>
               Show more products ({filtered.length - visible} more)
             </Button>
           </div>

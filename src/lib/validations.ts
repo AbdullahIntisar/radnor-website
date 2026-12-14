@@ -74,11 +74,53 @@ export const contactSchema = z.object({
     .max(3000, "Message is too long (3,000 characters max)"),
 });
 
+/* ---------- Optional attachment (drawing, photo) on the contact form ---------- */
+
+/** 3 MB: base64 adds a third, and Vercel functions accept request bodies up to 4.5 MB. */
+export const ATTACHMENT_MAX_BYTES = 3 * 1024 * 1024;
+export const ATTACHMENT_EXTENSIONS = ["pdf", "jpg", "jpeg", "png", "webp", "dwg", "dxf"] as const;
+export const ATTACHMENT_ACCEPT = ATTACHMENT_EXTENSIONS.map((ext) => `.${ext}`).join(",");
+
+export function attachmentExtension(filename: string): string {
+  return filename.toLowerCase().split(".").pop() ?? "";
+}
+
+/** Browser-side check; the API repeats it on the decoded bytes. Returns an error message or null. */
+export function checkAttachment(file: { name: string; size: number }): string | null {
+  if (!(ATTACHMENT_EXTENSIONS as readonly string[]).includes(attachmentExtension(file.name))) {
+    return "Please attach a PDF, JPG, PNG, WEBP, DWG or DXF file.";
+  }
+  if (file.size === 0) return "The selected file is empty.";
+  if (file.size > ATTACHMENT_MAX_BYTES) return "The file is larger than 3 MB. Please compress it or send it by email.";
+  return null;
+}
+
+export const attachmentSchema = z.object({
+  filename: z
+    .string()
+    .trim()
+    .min(1)
+    .max(150, "File name is too long")
+    .refine(
+      (name) => (ATTACHMENT_EXTENSIONS as readonly string[]).includes(attachmentExtension(name)),
+      "Please attach a PDF, JPG, PNG, WEBP, DWG or DXF file.",
+    ),
+  /** File bytes as base64 (no data: prefix). */
+  content: z
+    .string()
+    .min(1)
+    .max(Math.ceil((ATTACHMENT_MAX_BYTES * 4) / 3) + 8, "The file is larger than 3 MB.")
+    .regex(/^[A-Za-z0-9+/]+={0,2}$/, "Invalid file."),
+});
+
 export const contactRequestSchema = z.object({
   contact: contactSchema,
+  attachment: attachmentSchema.optional(),
   submissionId: z.uuid(),
   fax: z.string().max(200).optional(),
 });
+
+export type AttachmentInput = z.infer<typeof attachmentSchema>;
 
 export type ContactInput = z.infer<typeof contactSchema>;
 

@@ -125,3 +125,26 @@ export function getQuoteLine(id: string): { name: string; sku: string } | undefi
   }
   return undefined;
 }
+
+const compareCodes = (a: string, b: string) => a.localeCompare(b, "en", { numeric: true });
+
+/**
+ * Which product image shows each item code. Catalogue photos are named after the first
+ * code of the run they show (e.g. R06-101.webp covers R06-101…R06-104), so a code uses the
+ * photo with the highest starting code at or below it. Page-level fallback images are skipped.
+ */
+export function getVariantImageIndex(product: Product): Record<string, number> {
+  const starts = product.images
+    .map((src, index) => ({ index, code: src.split("/").pop()?.replace(/\.webp$/i, "").match(/^[A-Z]\d+-\d+/i)?.[0] }))
+    .filter((s): s is { index: number; code: string } => Boolean(s.code))
+    .sort((a, b) => compareCodes(a.code, b.code));
+  if (starts.length === 0) return {};
+
+  const map: Record<string, number> = {};
+  for (const { sku } of getItemCodes(product)) {
+    let match: { index: number; code: string } | undefined;
+    for (const s of starts) if (compareCodes(s.code, sku) <= 0) match = s;
+    map[sku] = (match ?? starts[0]).index;
+  }
+  return map;
+}

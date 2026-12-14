@@ -17,8 +17,8 @@ export default function ContactPage() {
 
   const details = [
     { icon: Mail, label: "Email", value: email, href: `mailto:${email}` },
-    { icon: Phone, label: "Phone", value: phone, href: `tel:${phone.replace(/\s/g, "")}` },
-    { icon: WhatsAppIcon, label: "WhatsApp", value: siteConfig.contact.whatsappDisplay, href: whatsappUrl() },
+    ...(phone ? [{ icon: Phone, label: "Phone", value: phone, href: `tel:${phone.replace(/\s/g, "")}` }] : []),
+    { icon: WhatsAppIcon, label: "WhatsApp", value: "Chat with us on WhatsApp", href: whatsappUrl() },
     { icon: MapPin, label: "Address", value: address },
   ];
 
@@ -60,7 +60,7 @@ export default function ContactPage() {
           </ul>
         </div>
 
-        <div className="rounded-lg border border-line p-6 sm:p-8 lg:col-span-7">
+        <div id="contact-form" className="scroll-mt-28 rounded-lg border border-line p-6 sm:p-8 lg:col-span-7">
           <h2 className="text-xl font-semibold text-ink">Send us a message</h2>
           <div className="mt-6">
             <ContactForm />

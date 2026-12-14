@@ -10,9 +10,11 @@ import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
 
 /** Quantity + Add to Quote box on the product page. Adding opens the quote list drawer. */
 export function ProductEnquiry({ item }: { item: ProductListItem }) {
-  const [quantity, setQuantity] = useState(100);
+  const [quantity, setQuantity] = useState(1);
 
-  const message = `Hello Radnor, I would like a quotation for:\n\n${item.name} (Item code: ${item.sku})\nQuantity: ${quantity}\n\nPlease share price and lead time.`;
+  // Only the product name (plus the code when there is just one): long code lists make the chat unreadable.
+  const name = item.codeCount > 1 ? item.name : `${item.name} (${item.sku})`;
+  const message = `Hello Radnor, I would like to ask about:\n\n${name}\nQuantity: ${quantity}\n\nPlease share price and lead time.`;
 
   return (
     <div className="rounded-lg border border-line bg-surface p-5">

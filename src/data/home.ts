@@ -1,145 +1,77 @@
-// Homepage copy. Everything here is PLACEHOLDER text until the client approves it.
-// Do not publish claims (years, certifications, numbers) the client has not confirmed.
+// Homepage copy, based on the client's own catalogue text (Radnor Surgical Instruments Catalogue).
 
 export const homeContent = {
   hero: {
-    eyebrow: "Surgical & Medical Instruments · Sialkot, Pakistan",
-    title: "Precision Manufacturing. Reliable Global Supply.",
-    text: "Delivering quality-engineered products and dependable manufacturing solutions to businesses worldwide.",
-    highlights: [
-      "B2B & bulk orders",
-      "Worldwide export",
-      "Quote within 24 hours",
-    ],
+    eyebrow: "Surgical Instruments · United Arab Emirates",
+    title: "World-Focused. Emirates-Based.",
+    text: "A UAE-based trading house supplying precision surgical instruments to distributors, hospitals and healthcare professionals across the Middle East and worldwide.",
+    highlights: ["5,300+ item codes", "Bulk & private-label orders", "Quote within 24 hours"],
   },
 
   categories: {
     eyebrow: "Our Range",
     title: "Product Categories",
-    text: "Browse our main product lines. Every item is available for bulk and B2B quotation.",
+    text: "28 categories from our surgical instruments catalogue. Every item is available for bulk and B2B quotation.",
   },
 
   featured: {
     eyebrow: "Featured",
     title: "Popular Products",
-    text: "A selection of products frequently requested by our international buyers.",
+    text: "A selection of instruments frequently requested by our buyers.",
   },
 
   about: {
     eyebrow: "About Radnor",
-    title: "A manufacturing partner built for international buyers",
+    title: "One accountable point of supply",
     paragraphs: [
-      "Radnor General Trading manufactures and supplies surgical and medical products from Sialkot, Pakistan, one of the world's leading centres for instrument manufacturing.",
-      "We work with distributors, hospitals and businesses across the UAE, Europe and worldwide, combining skilled craftsmanship with consistent quality and dependable delivery.",
+      "Radnor General Trading LLC is a UAE-based trading house specialising in surgical instruments, serving distributors, hospitals and healthcare professionals across the Middle East and around the world.",
+      "Every Radnor instrument is produced by our long-standing specialist manufacturing partner. Combining a dependable UAE base with deep manufacturing expertise, we offer consistent quality, responsive service and a single, accountable point of supply.",
     ],
-    points: [
-      "Direct from manufacturer",
-      "Custom branding on request",
-      "Export documentation support",
-    ],
+    points: ["Emirates-based trading house", "Custom & private-label supply", "ISO · CE · cGMP certified manufacture"],
   },
-
-  // whyUs: {
-  //   eyebrow: "Why Radnor",
-  //   title: "Why buyers choose us",
-  //   items: [
-  //     {
-  //       icon: "factory",
-  //       title: "Manufacturing expertise",
-  //       text: "Products made by skilled craftsmen using proven manufacturing processes.",
-  //     },
-  //     {
-  //       icon: "shield",
-  //       title: "Consistent quality",
-  //       text: "Every batch is inspected before it is packed and shipped.",
-  //     },
-  //     {
-  //       icon: "truck",
-  //       title: "Reliable supply",
-  //       text: "Dependable lead times and delivery for repeat and bulk orders.",
-  //     },
-  //     {
-  //       icon: "globe",
-  //       title: "International support",
-  //       text: "Responsive communication for buyers in the UAE, Europe and worldwide.",
-  //     },
-  //   ],
-  // },
-
-  // manufacturing: {
-  //   eyebrow: "Manufacturing & Quality",
-  //   title: "From raw material to final inspection",
-  //   text: "A controlled process keeps every product consistent, batch after batch.",
-  //   steps: [
-  //     {
-  //       title: "Material selection",
-  //       text: "Medical-grade stainless steel sourced from trusted suppliers.",
-  //     },
-  //     {
-  //       title: "Forging & machining",
-  //       text: "Shaped and machined by experienced technicians.",
-  //     },
-  //     {
-  //       title: "Finishing",
-  //       text: "Polished, satin or mirror finish to customer requirements.",
-  //     },
-  //     {
-  //       title: "Inspection & packing",
-  //       text: "Checked for function and finish, then packed for export.",
-  //     },
-  //   ],
-  // },
 
   whyUs: {
     eyebrow: "Why Radnor",
-    title: "What our buyers can expect",
-    text: "We work directly with distributors and procurement teams, so you deal with the people who make and inspect your order.",
+    title: "Our quality promise",
+    text: "Each Radnor instrument is made to the exact standard of the samples approved by our buyers.",
     items: [
       {
-        title: "Direct from the workshop",
-        text: "No middlemen. Orders are produced and finished in Sialkot and shipped from source.",
+        title: "Premium stainless steel",
+        text: "Only stainless steel of the correct specification is used, and every batch is tested for hardening and tempering.",
       },
       {
-        title: "Inspected before dispatch",
-        text: "Each batch is checked for function and finish before it is packed.",
+        title: "Precise action",
+        text: "Ratchets, serrations and joints are adjusted for smooth, secure action, with a flawless finish on every piece.",
       },
       {
-        title: "Bulk and repeat orders",
-        text: "Consistent lead times for distributors who reorder the same lines.",
+        title: "Inspected at every stage",
+        text: "Quality-control inspection at every stage in line with ISO requirements. Any quality claim is settled promptly.",
       },
       {
-        title: "Clear communication",
-        text: "Quotes, samples and updates by email or WhatsApp, in English.",
+        title: "Bulk, custom & OEM",
+        text: "Volume pricing for distributors, hospitals and tenders, custom patterns to your drawings, and private labelling.",
       },
     ],
   },
 
   manufacturing: {
-    eyebrow: "Manufacturing & Quality",
-    title: "How our products are made",
-    text: "Every instrument passes through the same controlled steps in our Sialkot facility.",
+    eyebrow: "Manufacturing Partner",
+    title: "Excellence at source",
+    text: "Radnor instruments are made by our specialist partner, where almost every stage of production is completed in-house, from raw steel to the finished, inspected instrument.",
     steps: [
-      {
-        title: "Forging",
-        text: "Stainless steel blanks shaped to the instrument pattern.",
-      },
-      {
-        title: "Machining & assembly",
-        text: "Joints, serrations and ratchets cut and fitted by hand.",
-      },
-      {
-        title: "Finishing",
-        text: "Satin, mirror or matte finish to your requirement.",
-      },
-      {
-        title: "Inspection & packing",
-        text: "Function and finish checked, then packed for export.",
-      },
+      { title: "Forging", text: "Premium D-2 steel drop-forged, then trimmed, acid-cleaned and pickled." },
+      { title: "Milling & machining", text: "Joints, ratchets and serrations cut with precision milling and grinding machines." },
+      { title: "Heat treatment", text: "Vacuum-furnace hardening for strength and durability." },
+      { title: "Polishing & grinding", text: "Electro-polishing and grinding for a flawless finish." },
+      { title: "Tungsten carbide", text: "T.C. inserts fitted on dedicated machinery." },
+      { title: "Passivation", text: "A 24-hour passivation cycle protects against corrosion." },
+      { title: "Surface finishing", text: "Sandblasting for uniform satin and matt surfaces." },
+      { title: "Marking", text: "Stamping and laser etching for branding and traceability." },
     ],
   },
 
   cta: {
-    title: "Looking for reliable manufacturing supply?",
-    text: "Explore our product catalogue and send us your requirements for a customised quotation.",
+    title: "Looking for a dependable instrument supplier?",
+    text: "Explore our catalogue and send us your item codes and quantities for a customised quotation.",
   },
 } as const;

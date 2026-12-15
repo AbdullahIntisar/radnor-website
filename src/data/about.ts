@@ -33,6 +33,21 @@ export const aboutContent = {
     ],
   },
 
+  // "The Manufacturing Process" (from the client's company profile), shown after Capabilities.
+  process: {
+    eyebrow: "The Manufacturing Process",
+    steps: [
+      { title: "Forging", text: "Premium D-2 steel is drop-forged by skilled workers, then trimmed, acid-cleaned and pickled." },
+      { title: "Milling & Machining", text: "Imported milling and grinding machines cut joints, ratchets and serrations with precision." },
+      { title: "Heat Treatment", text: "Vacuum-furnace hardening, managed by qualified specialists, for strength and durability." },
+      { title: "Polishing & Grinding", text: "Electro-polishing and grinding with imported compounds give a flawless finish." },
+      { title: "Tungsten Carbide", text: "T.C. inserts are fitted on dedicated machinery using German technology." },
+      { title: "Passivation", text: "A 24-hour passivation cycle, repeated where required, protects against corrosion." },
+      { title: "Surface Finishing", text: "Sandblasting with high-grade media creates uniform satin and matt surfaces." },
+      { title: "Marking", text: "Stamping and laser etching meet global standards for branding and traceability." },
+    ],
+  },
+
   certifications: {
     eyebrow: "Quality & Compliance",
     title: "Certified manufacture",

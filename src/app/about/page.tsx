@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ManufacturingProcess } from "@/components/about/ManufacturingProcess";
 import { FileCheck2 } from "lucide-react";
 import { Container } from "@/components/common/Container";
 import { PageHeader } from "@/components/common/PageHeader";
@@ -78,6 +79,9 @@ export default function AboutPage() {
           </dl>
         </Container>
       </section>
+
+      {/* Manufacturing process */}
+      <ManufacturingProcess />
 
       {/* Certifications */}
       <section className="bg-surface py-16 lg:py-20">

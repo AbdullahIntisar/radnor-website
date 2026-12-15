@@ -2,6 +2,7 @@ import NextLink from "next/link";
 import { Mail, MapPin, Phone } from "lucide-react";
 import { Container } from "@/components/common/Container";
 import { siteConfig } from "@/data/site";
+import { policies } from "@/data/policies";
 import { Logo } from "./Logo";
 import { WhatsAppIcon } from "@/components/icons/WhatsAppIcon";
 
@@ -117,9 +118,15 @@ export async function Footer() {
           <p>
             © {year} {siteConfig.name}. All rights reserved.
           </p>
-          <NextLink href="/privacy-policy" className="transition-colors hover:text-white">
-            Privacy Policy
-          </NextLink>
+          <ul className="flex flex-wrap gap-x-5 gap-y-1">
+            {policies.map((p) => (
+              <li key={p.slug}>
+                <NextLink href={`/${p.slug}`} className="transition-colors hover:text-white">
+                  {p.title}
+                </NextLink>
+              </li>
+            ))}
+          </ul>
         </Container>
       </div>
     </footer>

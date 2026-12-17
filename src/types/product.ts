@@ -15,6 +15,12 @@ export type ProductVariant = {
   description?: string;
 };
 
+/** What an instrument is used for, and the item codes that text applies to. */
+export type ProductUse = {
+  text: string;
+  codes: string[];
+};
+
 export type Product = {
   id: string;
   slug: string;
@@ -24,6 +30,8 @@ export type Product = {
   subcategoryId?: string;
   shortDescription?: string;
   description?: string;
+  /** From the Excel "Uses" column; shown in place of the description. */
+  uses?: ProductUse[];
   /** Short bullet points shown as "Key features". */
   features?: string[];
   images: string[];

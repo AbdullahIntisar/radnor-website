@@ -19,6 +19,8 @@ const catalogueConfig = {
     subcategory: ["sub-category", "subcategory", "sub category"],
     name: ["product name", "name", "item name", "title"],
     description: ["description", "desc", "details", "size", "specification"],
+    // What the instrument is used for; shown in the "Uses" section of the product page.
+    uses: ["uses", "use", "usage", "application", "applications", "indication"],
     // Optional: rows with the same value here share one picture / product page.
     group: ["group", "image", "image code", "picture", "photo"],
   },

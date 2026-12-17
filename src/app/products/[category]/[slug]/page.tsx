@@ -23,6 +23,7 @@ import {
   getSiblingProducts,
   getVariantImageIndex,
   toListItem,
+  formatCodeRanges,
 } from "@/lib/products";
 
 // Short promises under the quote box. Edit when the client confirms certifications.
@@ -48,7 +49,9 @@ export async function generateMetadata({
   return {
     title: product.name,
     description:
-      product.shortDescription ?? `${product.name} (SKU ${product.sku}), available for B2B quotation.`,
+      product.uses?.length === 1
+        ? `${product.name}. ${product.uses[0].text}`
+        : (product.shortDescription ?? `${product.name} (SKU ${product.sku}), available for B2B quotation.`),
   };
 }
 
@@ -76,6 +79,7 @@ async function ProductDetail({ params }: { params: Params }) {
   const related = getRelatedProducts(product);
   const specs = product.specifications ?? [];
   const features = product.features ?? [];
+  const uses = product.uses ?? [];
   const variants = product.variants ?? [];
   const hasVariants = variants.length > 0;
 
@@ -162,11 +166,32 @@ async function ProductDetail({ params }: { params: Params }) {
         {/* Details */}
         <section className="mt-16 border-t border-line pt-10 lg:mt-20">
           <div className="max-w-3xl space-y-10">
-            {product.description && (
+            {uses.length === 1 ? (
               <div>
-                <h2 className="text-xl font-semibold text-ink">Description</h2>
-                <p className="mt-4 whitespace-pre-line leading-relaxed text-muted">{product.description}</p>
+                <h2 className="text-xl font-semibold text-ink">Uses</h2>
+                <p className="mt-4 leading-relaxed text-muted">{uses[0].text}</p>
               </div>
+            ) : uses.length > 1 ? (
+              <div>
+                <h2 className="text-xl font-semibold text-ink">Uses</h2>
+                <ul className="mt-4 space-y-4">
+                  {uses.map((use) => (
+                    <li key={use.text} className="border-l-2 border-gold pl-4">
+                      <span className="block text-xs font-semibold tracking-wide text-gold-text">
+                        {formatCodeRanges(use.codes)}
+                      </span>
+                      <span className="mt-1 block leading-relaxed text-muted">{use.text}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ) : (
+              product.description && (
+                <div>
+                  <h2 className="text-xl font-semibold text-ink">Description</h2>
+                  <p className="mt-4 whitespace-pre-line leading-relaxed text-muted">{product.description}</p>
+                </div>
+              )
             )}
 
             {features.length > 0 && (

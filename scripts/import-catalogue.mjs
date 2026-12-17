@@ -76,7 +76,7 @@ const fields = Object.keys(config.columns);
 const allSheets = await readExcelFile(excelPath);
 const sheets = config.sheets.length ? allSheets.filter((s) => config.sheets.includes(s.sheet)) : allSheets;
 
-/** @type {{sheet:string,row:number,code:string,category:string,subcategory:string,name:string,description:string,group:string}[]} */
+/** @type {{sheet:string,row:number,code:string,category:string,subcategory:string,name:string,description:string,uses:string,group:string}[]} */
 const rows = [];
 
 for (const { sheet, data } of sheets) {
@@ -128,6 +128,7 @@ for (const { sheet, data } of sheets) {
       subcategory,
       name: tidyName(get("name")),
       description: get("description"),
+      uses: get("uses"),
       group: get("group"),
       extras: extraCols
         .map(({ index, label }) => ({ label, value: clean(data[r][index]) }))
@@ -268,6 +269,11 @@ for (const groupRows of groups.values()) {
 
   const id = first.code;
   const old = oldProducts.get(id) ?? {};
+
+  // Uses: one entry per distinct text, with the codes it applies to (most products have one).
+  const usesMap = new Map();
+  for (const r of groupRows) if (r.uses) usesMap.set(r.uses, [...(usesMap.get(r.uses) ?? []), r.code]);
+  const uses = [...usesMap].map(([text, codes]) => ({ text, codes }));
   products.push({
     id,
     slug,
@@ -279,6 +285,7 @@ for (const groupRows of groups.values()) {
     // Text written by hand in products.json survives a re-import.
     ...(old.description ? { description: old.description } : {}),
     ...(old.features ? { features: old.features } : {}),
+    ...(uses.length ? { uses } : old.uses ? { uses: old.uses } : {}),
     images: images.length ? images : (old.images ?? []),
     ...(multi ? { variants: groupRows.map((r) => ({ sku: r.code, ...(variantText(r) ? { description: variantText(r) } : {}) })) } : {}),
     ...(specs.length ? { specifications: specs } : old.specifications ? { specifications: old.specifications } : {}),

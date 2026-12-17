@@ -148,3 +148,23 @@ export function getVariantImageIndex(product: Product): Record<string, number> {
   }
   return map;
 }
+
+/** "R12-101, R12-102, R12-103, R12-110" → "R12-101 to R12-103, R12-110" for compact display. */
+export function formatCodeRanges(codes: string[]): string {
+  const parts: string[] = [];
+  let start = 0;
+  const parse = (code: string) => {
+    const m = /^(.*?)(\d+)$/.exec(code);
+    return m ? { prefix: m[1], n: Number(m[2]) } : null;
+  };
+  for (let i = 1; i <= codes.length; i++) {
+    const prev = parse(codes[i - 1]);
+    const cur = i < codes.length ? parse(codes[i]) : null;
+    const continues = prev && cur && cur.prefix === prev.prefix && cur.n === prev.n + 1;
+    if (!continues) {
+      parts.push(i - 1 === start ? codes[start] : `${codes[start]} to ${codes[i - 1]}`);
+      start = i;
+    }
+  }
+  return parts.join(", ");
+}

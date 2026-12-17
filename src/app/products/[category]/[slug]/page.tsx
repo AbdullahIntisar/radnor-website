@@ -80,6 +80,7 @@ async function ProductDetail({ params }: { params: Params }) {
   const specs = product.specifications ?? [];
   const features = product.features ?? [];
   const uses = product.uses ?? [];
+  const describedVariants = (product.variants ?? []).filter((v) => v.description);
   const variants = product.variants ?? [];
   const hasVariants = variants.length > 0;
 
@@ -166,6 +167,25 @@ async function ProductDetail({ params }: { params: Params }) {
         {/* Details */}
         <section className="mt-16 border-t border-line pt-10 lg:mt-20">
           <div className="max-w-3xl space-y-10">
+            {(product.shortDescription || describedVariants.length > 0) && (
+              <div>
+                <h2 className="text-xl font-semibold text-ink">Description</h2>
+                {product.shortDescription && (
+                  <p className="mt-4 leading-relaxed text-muted">{product.shortDescription}</p>
+                )}
+                {describedVariants.length > 0 && (
+                  <dl className="mt-4 divide-y divide-line border-y border-line">
+                    {describedVariants.map((v) => (
+                      <div key={v.sku} className="grid gap-1 py-2.5 sm:grid-cols-[8rem_1fr] sm:gap-4">
+                        <dt className="text-sm font-semibold text-ink">{v.sku}</dt>
+                        <dd className="text-sm leading-relaxed text-muted">{v.description}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                )}
+              </div>
+            )}
+
             {uses.length === 1 ? (
               <div>
                 <h2 className="text-xl font-semibold text-ink">Uses</h2>
@@ -185,14 +205,7 @@ async function ProductDetail({ params }: { params: Params }) {
                   ))}
                 </ul>
               </div>
-            ) : (
-              product.description && (
-                <div>
-                  <h2 className="text-xl font-semibold text-ink">Description</h2>
-                  <p className="mt-4 whitespace-pre-line leading-relaxed text-muted">{product.description}</p>
-                </div>
-              )
-            )}
+            ) : null}
 
             {features.length > 0 && (
               <div>
